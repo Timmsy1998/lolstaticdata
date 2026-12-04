@@ -101007,7 +101007,7 @@
           "projectile": null,
           "onHitEffects": null,
           "occurrence": null,
-          "notes": "Hecarim can cast any of his abilities while  dashing.\n Onslaught of Shadows will interrupt the dash.\nIf the target does not remain nearby during the dash, Devastating Charge's effect will not be consumed.\nThe bonus movement speed  stacks multiplicatively with other sources of movement speed boosts.\nThe bonus attack range stacks additively with  Rapid Firecannon.\nDevastating Charge will still apply its effects to the target even if the  dash is  interrupted, but not if he goes into  resurrection.\nDevastating Charge's damage will apply  life steal and will affect structures.\n\"Distance traveled\" can be simple movement as well as  dashing and  blinking.\nDevastating Charge's damage will not bypass  block or  dodge but the  knock back will still be applied.\nDevastating Charge will still deal damage while  blinded.\nWhile  grounded or  rooted, Hecarim loses the  bonus attack range from Devastating Charge.\nHecarim will not use the empowered attack while  rooted.\nThe  dash does not follow targets. The target's position at the time of the enhanced attack is the direction Hecarim will leap to.\n Displacement immunity will not resist the application of the  stun.",
+          "notes": "Hecarim can cast any of his abilities while  dashing.\n Onslaught of Shadows will interrupt the dash.\nIf the target does not remain nearby during the dash, Devastating Charge's effect will not be consumed.\nThe bonus movement speed  stacks multiplicatively with other sources of movement speed boosts.\nThe bonus attack range stacks additively with  Rapid Firecannon.\nDevastating Charge will still apply its effects to the target even if the  dash is  interrupted, but not if he goes into  resurrection.\nDevastating Charge's damage will apply  life steal and will affect structures.\n\"Distance traveled\" can be simple movement as well as  dashing and  blinking.\nDevastating Charge's damage will not bypass  block or  dodge but the  knock back will still be applied.\nDevastating Charge will still deal damage while  blinded.\nWhile  grounded or  rooted, Hecarim loses the  bonus attack range from Devastating Charge, but can still perform the attack.\nThe  dash does not follow targets. The target's position at the time of the enhanced attack is the direction Hecarim will leap to.\n Displacement immunity will not resist the application of the  stun.",
           "blurb": "Active:  Hecarim becomes  ghosted and builds up  bonus movement speed over a short time.",
           "missileSpeed": null,
           "rechargeRate": null,
@@ -246068,7 +246068,7 @@
               ]
             },
             {
-              "description": "Rell will not lunge forward after the cast time if she was immobilized, grounded, or silenced during it. She is also unable to act for 0.35 seconds after the cast time.",
+              "description": "Rell is unable to act for 0.35 seconds after the cast time.",
               "leveling": []
             }
           ],
@@ -246122,7 +246122,7 @@
           "projectile": "FALSE",
           "onHitEffects": null,
           "occurrence": null,
-          "notes": "This ability will cast from wherever the caster is at the end of the cast time.",
+          "notes": "This ability will cast from wherever the caster is at the end of the cast time.\nRell will not  lunge forward after the cast time if she was  immobilized,  grounded, or  silenced during it, effectively decreasing Shattering Strike's range.",
           "blurb": "Active:  Rell thrusts her lance in the target direction that destroys damage  shields of enemies hit before dealing magic damage and  stunning.",
           "missileSpeed": null,
           "rechargeRate": null,
@@ -251926,7 +251926,7 @@
               "leveling": []
             },
             {
-              "description": "Unseen Predator: Rengar's next basic attack on-attack generates 1 Ferocity if none of his current Ferocity was generated this way. The attack also has massively increased range and causes him to leap to the target's location if they are beyond his normal basic attack range, attacking the target upon arrival and landing 50 units in front of them.Rengar can cast any of his abilities during the dash. The start of the leap is the end of Rengar's attack windup, putting the attack timer on cooldown, triggering on-attack effects and additionally refreshing the Ferocity duration.",
+              "description": "Unseen Predator: Rengar's next basic attack on-attack generates 1 Ferocity if none of his current Ferocity was generated this way. If they are beyond his normal basic attack range, the attack also has massively increased range and causes him to leap to the target's location, attacking the target upon arrival and landing 50 units in front of them.Rengar can cast any of his abilities during the dash. The start of the leap is the end of Rengar's attack windup, putting the attack timer on cooldown, triggering on-attack effects and additionally refreshing the Ferocity duration.",
               "leveling": []
             },
             {
@@ -328811,7 +328811,7 @@
           "projectile": null,
           "onHitEffects": null,
           "occurrence": null,
-          "notes": "Udyr cannot dash while  grounded or  rooted, but he will still declare the empowered attack.\nThe empowered attack will still apply its effects even if the dash is interrupted.\nThe empowered attacks will not trigger nor be consumed if they hit a structure or ward or are parried.\nEach empowered attack is considered to belong to its own cast instance.\nThe immunity to the stun is not applied in any case.",
+          "notes": "Udyr cannot dash while  grounded or  rooted, but he will still declare the empowered attack and stun the target.\nThe empowered attack will still apply its effects even if the dash is interrupted.\nThe empowered attacks will not trigger nor be consumed if they hit a structure or ward or are parried.\nEach empowered attack is considered to belong to its own cast instance.\nThe immunity to the stun is not applied in any case.",
           "blurb": "Stampede Stance:  Udyr gains  ghosting and a burst of  movement speed that decays over a few seconds. His attacks in this stance briefly  stun his target, but this cannot affect them more than once every few seconds.",
           "missileSpeed": null,
           "rechargeRate": null,
