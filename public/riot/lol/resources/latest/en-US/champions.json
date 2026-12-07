@@ -32965,7 +32965,7 @@
           "projectile": "FALSE",
           "onHitEffects": null,
           "occurrence": null,
-          "notes": "Clones are counted as champions for this ability's effects and can access the portal, but other  pets cannot.\nTerrain also includes structures.\nMagical Journey's tunnel has a max range of 2600 units (about two screens long)[3].\nMagical Journey will score assists for Bard if an ally that uses it scores a kill or assist shortly after.\nBard can cast Magical Journey while  grounded or  rooted.\nThere is no limit to how many times a given instance of Magical Journey may be used.\nMagical Journey cannot interact with player-created terrain due to its short lifespan.[4]\nAny abilities that continue during normal movement, such as point blank area of effects and various forms of  stealth, will continue during the travel within Magical Journey.\nIf a champion's  dash is  interrupted while inside terrain using Magical Journey, they will be immediately displaced out to the nearest open space, but are not rendered  airborne.\nTaking Magical Journey is considered a  dash, and so will interact with effects such as  Sudden Impact and  knockdown.",
+          "notes": "Clones are counted as champions for this ability's effects and can access the portal, but other  pets cannot.\nTerrain also includes structures.\nMagical Journey's corridor has a maximum length of 2600 units (approximately two screens long).[3]\nMagical Journey will score assists for Bard if an ally that uses it scores a kill or assist shortly after.\nBard can cast Magical Journey while  grounded or  rooted.\nThere is no limit to how many times a given instance of Magical Journey may be used.\nMagical Journey does not interact with player-generated terrain.\nDeveloper's Note: This is intended due to the terrain's potentially short lifespan.[4]\nAny abilities that continue during normal movement, such as point blank area of effects and various forms of  stealth, will continue during the travel within Magical Journey.\nIf a champion's  dash is  interrupted while inside terrain using Magical Journey, they will be immediately displaced out to the nearest open space, but are not rendered  airborne.\nTaking Magical Journey is considered a  dash, and so will interact with effects such as  Sudden Impact and  knockdown.",
           "blurb": "Active:  Bard opens a one-way portal through nearby terrain. Champions can enter by moving into the portal, however allies will be faster.",
           "missileSpeed": null,
           "rechargeRate": null,
@@ -53922,7 +53922,7 @@
           "projectile": null,
           "onHitEffects": null,
           "occurrence": null,
-          "notes": "The mixed damage is dealt in two simultaneous instances of damage, but will pretend to be a single instance for most effects (such as  Conqueror's stacking).\nThe true damage is dealt in an instance before the physical damage.\nBoth instances deal  basic damage and thus natively apply  life steal.\nThe attack applies  on-hit effects only once, right at the start.\nEven if the target dies from the true damage, the physical damage will still be applied to it.\nIf the target dies from  on-hit damage, the true damage portion will be skipped and only the physical damage applied.(bug)",
+          "notes": "The mixed damage is dealt in two simultaneous instances of damage, but will pretend to be a single instance for most effects (such as  Conqueror's stacking).\nThe true damage is dealt in an instance before the physical damage.\nBoth instances deal  basic damage and thus natively apply  life steal.\nThe attack applies  on-hit effects only once, right at the start.\nEven if the target dies from the true damage, the physical damage will still be applied to it.\nIf the target dies from  on-hit damage, the true damage portion will be skipped and only the physical damage applied.(bug)\nThe true damage does not benefit from the effects of  Shadowflame's Cinderbloom.(bug)",
           "blurb": "Innate:  Corki's  basic attacks deal bonus true damage.",
           "missileSpeed": null,
           "rechargeRate": null,
@@ -103493,7 +103493,7 @@
           "onHitEffects": null,
           "occurrence": null,
           "notes": "Toggled abilities do not count as ability activations for the purposes of on-cast effects such as  Spellblade and triggering  Force Pulse's passive.\nConsuming the buff for an empowered basic ability does.\nNo compensations for  mana are made if UPGRADE!!! is toggled off; Heimerdinger will lose 100 mana each time he toggles the ability on and off.",
-          "blurb": "Active:  Heimerdinger can empower his next ability to apply an additional effect. These empowered abilities have the same cooldowns as their basic forms, deal modified damage, and do not cost mana.",
+          "blurb": "Toggle:  Heimerdinger can empower his next ability to apply an additional effect. These empowered abilities have the same cooldowns as their basic forms, deal modified damage, and do not cost mana.",
           "missileSpeed": null,
           "rechargeRate": null,
           "collisionRadius": null,
@@ -104536,7 +104536,7 @@
           "onHitEffects": null,
           "occurrence": null,
           "notes": "Toggled abilities do not count as ability activations for the purposes of on-cast effects such as  Spellblade and triggering  Force Pulse's passive.\nHwei cannot rank up this ability while he is in a mood.",
-          "blurb": "Active:  Hwei enters a disastrous mood, gaining access to its abilities as well as  Wash Brush. He will exit the mood upon casting any of them.\n Devastating Fire (QQ)\n Severing Bolt (QW)\n Molten Fissure (QE)",
+          "blurb": "Toggle:  Hwei enters a disastrous mood, gaining access to its abilities as well as  Wash Brush. He will exit the mood upon casting any of them.\n Devastating Fire (QQ)\n Severing Bolt (QW)\n Molten Fissure (QE)",
           "missileSpeed": null,
           "rechargeRate": null,
           "collisionRadius": null,
@@ -105001,7 +105001,7 @@
           "onHitEffects": null,
           "occurrence": null,
           "notes": "Toggled abilities do not count as ability activations for the purposes of on-cast effects such as  Spellblade and triggering  Force Pulse's passive.\nHwei cannot rank up this ability while he is in a mood.",
-          "blurb": "Active:  Hwei enters a serene mood, gaining access to its abilities as well as  Wash Brush. He will exit the mood upon casting any of them.\n Fleeting Current (WQ)\n Pool of Reflection (WW)\n Stirring Lights (WE)",
+          "blurb": "Toggle:  Hwei enters a serene mood, gaining access to its abilities as well as  Wash Brush. He will exit the mood upon casting any of them.\n Fleeting Current (WQ)\n Pool of Reflection (WW)\n Stirring Lights (WE)",
           "missileSpeed": null,
           "rechargeRate": null,
           "collisionRadius": null,
@@ -105632,7 +105632,7 @@
           "onHitEffects": null,
           "occurrence": null,
           "notes": "Toggled abilities do not count as ability activations for the purposes of on-cast effects such as  Spellblade and triggering  Force Pulse's passive.\nHwei cannot rank up this ability while he is in a mood.",
-          "blurb": "Active:  Hwei enters a tumultuous mood, gaining access to its abilities as well as  Wash Brush. He will exit the mood upon casting any of them.\n Grim Visage (EQ)\n Gaze of the Abyss (EW)\n Crushing Maw (EE)",
+          "blurb": "Toggle:  Hwei enters a tumultuous mood, gaining access to its abilities as well as  Wash Brush. He will exit the mood upon casting any of them.\n Grim Visage (EQ)\n Gaze of the Abyss (EW)\n Crushing Maw (EE)",
           "missileSpeed": null,
           "rechargeRate": null,
           "collisionRadius": null,
@@ -106159,7 +106159,7 @@
           "onHitEffects": null,
           "occurrence": null,
           "notes": "Toggled abilities do not count as ability activations for the purposes of on-cast effects such as  Spellblade and triggering  Force Pulse's passive.",
-          "blurb": "Active:  Hwei exits his current mood without incurring its ability cost or cooldown.",
+          "blurb": "Toggle:  Hwei exits his current mood without incurring its ability cost or cooldown, toggling it off.",
           "missileSpeed": null,
           "rechargeRate": null,
           "collisionRadius": null,
@@ -188211,120 +188211,8 @@
               ]
             },
             {
-              "description": "Alpha Strike's primary and lesser damage can critically strike for[ (200% + 30%) damage. ][ 100% + 100% of bonus critical damage. ]",
-              "leveling": [
-                {
-                  "attribute": "Critical Primary Physical Damage",
-                  "modifiers": [
-                    {
-                      "values": [
-                        40,
-                        80,
-                        120,
-                        160,
-                        200
-                      ],
-                      "units": [
-                        "",
-                        "",
-                        "",
-                        "",
-                        ""
-                      ]
-                    },
-                    {
-                      "values": [
-                        120,
-                        120,
-                        120,
-                        120,
-                        120
-                      ],
-                      "units": [
-                        "% AD",
-                        "% AD",
-                        "% AD",
-                        "% AD",
-                        "% AD"
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "attribute": "Critical Reduced Damage per hit",
-                  "modifiers": [
-                    {
-                      "values": [
-                        10,
-                        20,
-                        30,
-                        40,
-                        50
-                      ],
-                      "units": [
-                        "",
-                        "",
-                        "",
-                        "",
-                        ""
-                      ]
-                    },
-                    {
-                      "values": [
-                        30,
-                        30,
-                        30,
-                        30,
-                        30
-                      ],
-                      "units": [
-                        "% AD",
-                        "% AD",
-                        "% AD",
-                        "% AD",
-                        "% AD"
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "attribute": "Maximum Critical Single-Target Damage",
-                  "modifiers": [
-                    {
-                      "values": [
-                        70,
-                        140,
-                        210,
-                        280,
-                        350
-                      ],
-                      "units": [
-                        "",
-                        "",
-                        "",
-                        "",
-                        ""
-                      ]
-                    },
-                    {
-                      "values": [
-                        210,
-                        210,
-                        210,
-                        210,
-                        210
-                      ],
-                      "units": [
-                        "% AD",
-                        "% AD",
-                        "% AD",
-                        "% AD",
-                        "% AD"
-                      ]
-                    }
-                  ]
-                }
-              ]
+              "description": "Alpha Strike's primary and lesser damage is affected by critical strike modifiers.",
+              "leveling": []
             },
             {
               "description": "Basic attacks on-hit reduce Alpha Strike's current cooldown by 1 second.",
