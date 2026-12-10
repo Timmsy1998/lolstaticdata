@@ -35239,7 +35239,7 @@
           "projectile": null,
           "onHitEffects": null,
           "occurrence": null,
-          "notes": "Applies  proc damage on the bonus true damage and deals  area damage on the explosion.\nEndless Banquet's  takedown effect will not trigger against monsters if they were slain by an enemy.\nEndless Banquet's true damage based on the target's missing health is calculated before the base damage is dealt.\nTrue Form's duration is displayed in Bel'Veth's resource bar, in seconds.\nThe resource bar's color is white. It is purple when Bel'Veth has the enhanced Void Coral bonus.\nBel'Veth's True Form at 80  Lavender stacks will last indefinitely, but is still lost upon death.\nBel'Veth will consume all existing Void Corals at once, therefore she is able to acquire the enhanced effects of True Form even if she does not physically consume an enhanced Void Coral.\nThe Void Coral that Bel'Veth consumes herself will not expire in the process of her doing so.\nBel'Veth will consume all other Void Corals upon consumption regardless of range.\nRanking up Endless Banquet will update the bonuses dynamically; if Bel'Veth has True Form upon the level-up, she will receive the upgraded stats.\nBel'Veth gains the bonus health and heal from Endless Banquet at the start of the cast time.\nBel'Veth will be able to consume the target Void Coral even if her dash is interrupted.\nShe dashes at the start of the cast time.\nA Void Coral will not spawn when scoring a  takedown against a summoned  Rift Herald.\nThis ability will cast from wherever the caster is at the start of the cast time.\nThe following table refers for interactions while Bel'Veth is in cast time:\nMovement summoner spells can be buffered to cast after the cast time completes if permitted.\nShe is locked out of movement and attack actions for 0.25 seconds after the cast time completes and no buffering of them is permitted for the entirety of her lockout.\n\n\nAttacking\n\nDisabled\n\n\nAbilities\n\nDisabled\n\n\nMovement\n\nDisabled\n\n\nItems\n\nUsable\n\nN/A\n\n\nDisabled\n\nAll items are disabled\n\n\nInterrupted by\n\nN/A\n\n\nConsumables\n\nDisabled\n\n\nSpells\n\nUsable\n\n Barrier  Clarity  Cleanse  Exhaust  Ghost  Heal  Ignite  Smite  Mark\n\n\nDisabled\n\n Flash  Teleport  Recall  Hexflash  Dash\n\n\nInterrupted by\n\nN/A\n\n\nInterrupted by\n\nDeath, unless protected by  Resurrection",
+          "notes": "The hp gained in True Form doesn't scale with ability power from  Riftmaker's Void Infusion, or with ability power and attack damage from  adaptive force,  Infernal Might and mid lane quest's multiplier.\nThe hp gained in True Form creates a recursive stat loop with  Overlord's Bloodmail's two passives:\nTyranny grants bonus attack damage based on bonus hp from True Form, which scales with bonus ad.\nRetribution increases in strength with missing health, giving her more bonus attack damage, which feeds back into her max hp, increasing her missing hp percentage even further.\nBel'Veth gains the bonus health and heal from Endless Banquet at the start of the cast time.\nRanking up Endless Banquet will update the bonuses dynamically; if Bel'Veth has True Form upon the level-up, she will receive the upgraded stats.\nApplies  proc damage on the bonus true damage and deals  area damage on the explosion.\nEndless Banquet's  takedown effect will not trigger against monsters if they were slain by an enemy.\nEndless Banquet's true damage based on the target's missing health is calculated before the base damage is dealt.\nTrue Form's duration is displayed in Bel'Veth's resource bar, in seconds.\nThe resource bar's color is white. It is purple when Bel'Veth has the enhanced Void Coral bonus.\nBel'Veth's True Form at 80  Lavender stacks will last indefinitely, but is still lost upon death.\nBel'Veth will consume all existing Void Corals at once, therefore she is able to acquire the enhanced effects of True Form even if she does not physically consume an enhanced Void Coral.\nThe Void Coral that Bel'Veth consumes herself will not expire in the process of her doing so.\nBel'Veth will consume all other Void Corals upon consumption regardless of range.\nBel'Veth will be able to consume the target Void Coral even if her dash is interrupted.\nShe dashes at the start of the cast time.\nA Void Coral will not spawn when scoring a  takedown against a summoned  Rift Herald.\nThis ability will cast from wherever the caster is at the start of the cast time.\nThe following table refers for interactions while Bel'Veth is in cast time:\nMovement summoner spells can be buffered to cast after the cast time completes if permitted.\nShe is locked out of movement and attack actions for 0.25 seconds after the cast time completes and no buffering of them is permitted for the entirety of her lockout.\n\n\nAttacking\n\nDisabled\n\n\nAbilities\n\nDisabled\n\n\nMovement\n\nDisabled\n\n\nItems\n\nUsable\n\nN/A\n\n\nDisabled\n\nAll items are disabled\n\n\nInterrupted by\n\nN/A\n\n\nConsumables\n\nDisabled\n\n\nSpells\n\nUsable\n\n Barrier  Clarity  Cleanse  Exhaust  Ghost  Heal  Ignite  Smite  Mark\n\n\nDisabled\n\n Flash  Teleport  Recall  Hexflash  Dash\n\n\nInterrupted by\n\nN/A\n\n\nInterrupted by\n\nDeath, unless protected by  Resurrection",
           "blurb": "Passive: Bel'Veth's  basic attacks deal bonus true damage and generates a  stack that increases this damage against the same target. This effect can stack infinitely.",
           "missileSpeed": null,
           "rechargeRate": null,
@@ -36118,10 +36118,10 @@
         "set": [
           "Faerie Court"
         ],
-        "splashPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/belveth/skins/skin29/images/belveth_splash_centered_29.skins_belveth_skin29.jpg",
-        "uncenteredSplashPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/belveth/skins/skin29/images/belveth_splash_uncentered_29.skins_belveth_skin29.jpg",
-        "tilePath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/belveth/skins/skin29/images/belveth_splash_tile_29.skins_belveth_skin29.jpg",
-        "loadScreenPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/belveth/skins/skin29/belvethloadscreen_29.skins_belveth_skin29.jpg",
+        "splashPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/belveth/skins/skin29/images/belveth_splash_centered_29.jpg",
+        "uncenteredSplashPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/belveth/skins/skin29/images/belveth_splash_uncentered_29.jpg",
+        "tilePath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/belveth/skins/skin29/images/belveth_splash_tile_29.jpg",
+        "loadScreenPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/belveth/skins/skin29/belvethloadscreen_29.jpg",
         "loadScreenVintagePath": null,
         "newEffects": true,
         "newAnimations": true,
@@ -44146,10 +44146,10 @@
                     {
                       "values": [
                         200,
-                        214.5,
-                        229,
-                        243.5,
-                        258
+                        300,
+                        400,
+                        500,
+                        600
                       ],
                       "units": [
                         "",
@@ -100279,10 +100279,10 @@
         "set": [
           "Faerie Court"
         ],
-        "splashPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/gwen/skins/skin48/images/gwen_splash_centered_48.skins_gwen_skin48.jpg",
-        "uncenteredSplashPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/gwen/skins/skin48/images/gwen_splash_uncentered_48.skins_gwen_skin48.jpg",
-        "tilePath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/gwen/skins/skin48/images/gwen_splash_tile_48.skins_gwen_skin48.jpg",
-        "loadScreenPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/gwen/skins/skin48/gwenloadscreen_48.skins_gwen_skin48.jpg",
+        "splashPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/gwen/skins/skin48/images/gwen_splash_centered_48.jpg",
+        "uncenteredSplashPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/gwen/skins/skin48/images/gwen_splash_uncentered_48.jpg",
+        "tilePath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/gwen/skins/skin48/images/gwen_splash_tile_48.jpg",
+        "loadScreenPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/gwen/skins/skin48/gwenloadscreen_48.jpg",
         "loadScreenVintagePath": null,
         "newEffects": true,
         "newAnimations": true,
@@ -147548,7 +147548,120 @@
           "targetRange": null
         }
       ],
-      "R": []
+      "R": [
+        {
+          "name": "Umbral Trespass",
+          "icon": "https://cdn.communitydragon.org/latest/champion/Kayn/ability-icon/r",
+          "effects": [
+            {
+              "description": "Passive: Kayn marks enemy champions he damaged in the last 3.15 seconds.",
+              "leveling": []
+            },
+            {
+              "description": "Active: Kayn vanishes and dashes to a marked enemy champion over 0.25 seconds, attaching himself to them at the end of the dash. After 0.5 seconds of his arrival, he channels for up to 2 seconds, during which the target is revealed. Umbral Trespass can be recast during the channel after 0.1 seconds have elapsed, and does so automatically after the duration or if it is interrupted.",
+              "leveling": []
+            },
+            {
+              "description": "Recast: After a delay of 0.5 seconds to 0.75 seconds, Kayn deals physical damage to the target and dashes out from their body in the target direction, detaching himself from them and becoming targetable again at the end of the dash.",
+              "leveling": [
+                {
+                  "attribute": "Physical Damage",
+                  "modifiers": [
+                    {
+                      "values": [
+                        150,
+                        250,
+                        350
+                      ],
+                      "units": [
+                        "",
+                        "",
+                        ""
+                      ]
+                    },
+                    {
+                      "values": [
+                        150,
+                        150,
+                        150
+                      ],
+                      "units": [
+                        "% bonus AD",
+                        "% bonus AD",
+                        "% bonus AD"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "description": "Shadow Assassin Bonus: Umbral Trespass gains 200 bonus cast range and emerge range. Additionally, emerging will reset The Darkin Scythe's cooldown.",
+              "leveling": []
+            },
+            {
+              "description": "Darkin Slayer Bonus: Umbral Trespass is modified to deal physical damage equal to 15% (+ 10% per 100 bonus AD) of the target's maximum health, and also heals Rhaast for 11.25% (+ 7.5% per 100 bonus AD) of the target's maximum health after the recast's delay.",
+              "leveling": []
+            }
+          ],
+          "cost": {
+            "modifiers": [
+              {
+                "values": [
+                  100,
+                  100,
+                  100
+                ],
+                "units": [
+                  "",
+                  "",
+                  ""
+                ]
+              }
+            ]
+          },
+          "cooldown": {
+            "modifiers": [
+              {
+                "values": [
+                  120,
+                  100,
+                  80
+                ],
+                "units": [
+                  "",
+                  "",
+                  ""
+                ]
+              }
+            ],
+            "affectedByCdr": true
+          },
+          "targeting": "Unit / Direction",
+          "affects": "Enemies, Self",
+          "spellshieldable": "Special",
+          "resource": "MANA",
+          "damageType": "PHYSICAL_DAMAGE",
+          "spellEffects": "spell",
+          "projectile": null,
+          "onHitEffects": null,
+          "occurrence": null,
+          "notes": "Umbral Trespass'  recast delay lasts for an inconsistent period of time.(bug)\nThe initial cast counts as an ability activation for the purposes of on-cast effects such as  Spellblade.\nThe recast (both manual and automatic) does not.\nThe ability activation happens when Kayn is attached to his target and the channel starts.\n Kassadin cannot reduce  Force Pulse's cooldown because Kayn is untargetable during the activation.\nThe ability will recast if Kayn is ordered a movement command.\nKayn will reappear from being  vanished as soon as the recast is cast, while remaining untargetable.\nUpon recast, Kayn will always damage his target from the east, regardless of the direction he chooses to dash in.\nKayn will arrive to the target after 0.25 seconds regardless of how far they move away from him during the dash.\nIf Umbral Trespass is targeted on an enemy with a  spell shield or a  Fiora with her  Riposte active, the ability will fail to cast entirely, being placed on full cooldown without triggering the active's effects (as well as on-cast effects).\nSpell shield will not block the damage from the recast.\nIf the target  dies, enters  resurrection, or is sent to the  Death Realm while Kayn is  attached, the channel will be cancelled and he will instantly detach and reappear on top of the target's location. This does not occur if Kayn is in the process of emerging from the target.\nIf those same conditions occur before the attachment, Kayn will reappear at the target's location at the end of his dash.\nUmbral Trespass'  cooldown will sometimes be refunded at the end of the  channel if any of these conditions occur during it.(bug)\nIf the target is a  clone that expires while Kayn is attached, Umbral Trespass will recast automatically.\nIf Kayn dies while  attached and the recast is available, Umbral Trespass'  damage is dealt immediately. If the recast is not available, Umbral Trespass'  damage is not dealt at all.\nEntering  resurrection while  attached does not deal Umbral Trespass'  damage regardless of if the recast is available or not.\nKayn will detach immediately in both cases.\nUmbral Trespass'  interactions with  crowd control:\nAll forms of  cast-inhibiting crowd control will interrupt the channel.\nUpon being cast, Kayn is  cleansed of  drowsiness effects.\nDuring Umbral Trespass, Kayn is immune to  fear.\nDespite being a movement channel, Umbral Trespass is not interrupted by  root.\n Root will not disable Umbral Trespass'  recast, despite it being a dash.\nAs  Rhaast, Umbral Trespass will grant the  heal automatically if the target dies during the channel.\nThe heal is not granted if the target dies before the channel starts.\nKayn will draw  turret aggro after the recast's dash, despite the damage being dealt to the enemy while he was untargetable.\nUntil the recast or after the duration, the ability will have had no effect on the target for the purposes of  Electrocute or the 'in-combat' status.\nThe damage is not blocked if the target is  untargetable at the time of the recast.\nWhile  dismounting,  Kled blocks the damage of Umbral Trespass.(bug)\nUmbral Trespass cannot be cast on  Sion during  Glory in Death.\nDuring Umbral Trespass, Kayn will not take the self-inflicted damage from  Death's Dance's Ignore Pain if the damage was sourced from a  turret.\nKayn will copy his target's total size for Umbral Trespass'  duration, even if their size is smaller than his.\nThe player's screen will direct to the target's position upon attaching.\nAs  Rhaast, an  alternate icon is used for the initial activation of Umbral Trespass.\nThe following table refers for interactions while Kayn is  channeling and dashing out of the victim:\nThe dash out is not interrupted by  cast-inhibiting crowd control.\n\n\nAttacking\n\nDisabled\n\n\nAbilities\n\nDisabled\n\n\nMovement\n\nDisabled\n\n\nItems\n\nUsable\n\nN/A\n\n\nDisabled\n\nAll items are disabled\n\n\nInterrupted by\n\nN/A\n\n\nConsumables\n\nDisabled\n\n\nSpells\n\nUsable\n\n Barrier  Clarity  Cleanse  Exhaust  Ghost  Heal  Ignite  Smite\n\n\nDisabled\n\n Flash  Teleport  Recall\n\n\nInterrupted by\n\n Hexflash\n\n\nInterrupted by\n\nDeath Channel-interrupting effects",
+          "blurb": "Passive:  Kayn marks enemy champions he has damaged for a few seconds.",
+          "missileSpeed": null,
+          "rechargeRate": null,
+          "collisionRadius": null,
+          "tetherRadius": null,
+          "onTargetCdStatic": null,
+          "innerRadius": null,
+          "speed": null,
+          "width": null,
+          "angle": null,
+          "castTime": "none",
+          "effectRadius": "300 • 300 - 500",
+          "targetRange": "550 • 750"
+        }
+      ]
     },
     "releaseDate": "2017-07-12",
     "releasePatch": "7.14",
@@ -148991,7 +149104,7 @@
           "projectile": "FALSE",
           "onHitEffects": null,
           "occurrence": null,
-          "notes": "The empowered basic attack applies bonus  spell damage, while the electrical surge deals  area damage.\nElectrical Surge's enhanced attack will be consumed and the bonus damage will not be applied if Kennen is  blinded.\nElectrical Surge's enhanced attack cannot be  dodged or  blocked.\nUniquely to Electrical Surge,  on-hit effects triggered by the enhanced attack's cast instance (e.g.  Runaan's Hurricane's Wind's Fury,  Dusk and Dawn's Spellblade) will apply the bonus damage and  Mark of the Storm to targets hit.\nThis is not the case with any other effects applied  on-hit.\nDeveloper's Note: This is intentional.\nThe empowered attack will trigger but not be consumed nor apply its effects against  structures and  wards.",
+          "notes": "The empowered basic attack applies bonus  spell damage, while the electrical surge deals  area damage.\nElectrical Surge's enhanced attack will be consumed and the bonus damage will not be applied if Kennen is  blinded.\nElectrical Surge's enhanced attack cannot be  dodged or  blocked.\nUniquely to Electrical Surge,  on-hit effects triggered by the enhanced attack's cast instance (e.g.  Runaan's Hurricane's Wind's Fury,  Dusk and Dawn's Spellblade,  Statikk Shiv) will apply the bonus damage and  Mark of the Storm to targets hit.\nThis is not the case with any other effects applied  on-hit.\nDeveloper's Note: This is intentional.\nThe empowered attack will trigger but not be consumed nor apply its effects against  structures and  wards.",
           "blurb": "Passive:  Kennen's basic attacks  on-attack generate a stack of Electrical Surge, which stacks up to a cap. At max stacks, his next basic attack consumes them all to deal bonus magic damage and apply a stack of  Mark of the Storm.",
           "missileSpeed": null,
           "rechargeRate": null,
@@ -177944,10 +178057,10 @@
         "set": [
           "Faerie Court"
         ],
-        "splashPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/lulu/skins/skin56/images/lulu_splash_centered_56.skins_lulu_skin56.jpg",
-        "uncenteredSplashPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/lulu/skins/skin56/images/lulu_splash_uncentered_56.skins_lulu_skin56.jpg",
-        "tilePath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/lulu/skins/skin56/images/lulu_splash_tile_56.skins_lulu_skin56.jpg",
-        "loadScreenPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/lulu/skins/skin56/lululoadscreen_56.skins_lulu_skin56.jpg",
+        "splashPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/lulu/skins/skin56/images/lulu_splash_centered_56.jpg",
+        "uncenteredSplashPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/lulu/skins/skin56/images/lulu_splash_uncentered_56.jpg",
+        "tilePath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/lulu/skins/skin56/images/lulu_splash_tile_56.jpg",
+        "loadScreenPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/lulu/skins/skin56/lululoadscreen_56.jpg",
         "loadScreenVintagePath": null,
         "newEffects": true,
         "newAnimations": true,
@@ -206581,7 +206694,7 @@
         "name": "Winter Wonder",
         "id": 267069,
         "isBase": false,
-        "availability": "Upcoming",
+        "availability": "Available",
         "formatName": "Winter Wonder",
         "lootEligible": true,
         "cost": 1350,
@@ -206759,7 +206872,7 @@
           }
         ],
         "lore": "An adept sorceress wielding powerful ice magic, Nami watches over the Poro King's lands, guiding icy tides along its frozen shores. She sends unwelcome visitors out with the tide, but happily conjures nice warm baths for any poros - or friendly adventurers - washed ashore.",
-        "release": "0000-00-00",
+        "release": "2026-12-09",
         "set": [
           "Winter Wonder"
         ],
@@ -352892,7 +353005,7 @@
         "name": "Snow Day",
         "id": 106038,
         "isBase": false,
-        "availability": "Upcoming",
+        "availability": "Available",
         "formatName": "Snow Day",
         "lootEligible": true,
         "cost": 1350,
@@ -353070,7 +353183,7 @@
           }
         ],
         "lore": "Despite his love for a roaring fireplace, Volibear isn't known for his holiday cheer. He really did put forth an effort for the ugly sweater contest this year, though - and came in first, to thunderous applause. Even the runners-up unanimously—and very enthusiastically—agreed Volibear was the clear winner.",
-        "release": "0000-00-00",
+        "release": "2026-12-09",
         "set": [
           "Snow Day"
         ],
@@ -372481,7 +372594,7 @@
         "name": "Santa",
         "id": 83059,
         "isBase": false,
-        "availability": "Upcoming",
+        "availability": "Available",
         "formatName": "Santa",
         "lootEligible": true,
         "cost": 1350,
@@ -372659,7 +372772,7 @@
           }
         ],
         "lore": "'Tis the night before Snowdown, and Santa Yorick and his little Mist helpers are hard at work. Naughty or nice, everyone's getting coal. It's grave work, but the stockings won't fill themselves. So leave out the milk and cookies, and whatever you do... don't peek!",
-        "release": "0000-00-00",
+        "release": "2026-12-09",
         "set": [
           "Snowdown Showdown"
         ],
