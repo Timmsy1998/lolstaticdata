@@ -53705,10 +53705,181 @@
         "sale": 0,
         "distribution": null,
         "rarity": "Epic",
-        "chromas": [],
+        "chromas": [
+          {
+            "name": "Citrine",
+            "id": 31052,
+            "chromaPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/chogath/skins/skin52/chromapreview.chroma_chogath_twistedtreelinevilemaw.png",
+            "colors": [
+              "#DF9117",
+              "#DF9117"
+            ],
+            "descriptions": [
+              {
+                "description": null,
+                "region": null
+              }
+            ],
+            "rarities": [
+              {
+                "rarity": null,
+                "region": null
+              }
+            ]
+          },
+          {
+            "name": "Emerald",
+            "id": 31053,
+            "chromaPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/chogath/skins/skin53/chromapreview.chroma_chogath_twistedtreelinevilemaw.png",
+            "colors": [
+              "#2DA130",
+              "#2DA130"
+            ],
+            "descriptions": [
+              {
+                "description": null,
+                "region": null
+              }
+            ],
+            "rarities": [
+              {
+                "rarity": null,
+                "region": null
+              }
+            ]
+          },
+          {
+            "name": "Obsidian",
+            "id": 31058,
+            "chromaPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/chogath/skins/skin58/chromapreview.chroma_chogath_twistedtreelinevilemaw.png",
+            "colors": [
+              "#27211C",
+              "#27211C"
+            ],
+            "descriptions": [
+              {
+                "description": null,
+                "region": null
+              }
+            ],
+            "rarities": [
+              {
+                "rarity": null,
+                "region": null
+              }
+            ]
+          },
+          {
+            "name": "Pearl",
+            "id": 31057,
+            "chromaPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/chogath/skins/skin57/chromapreview.chroma_chogath_twistedtreelinevilemaw.png",
+            "colors": [
+              "#ECF9F8",
+              "#ECF9F8"
+            ],
+            "descriptions": [
+              {
+                "description": null,
+                "region": null
+              }
+            ],
+            "rarities": [
+              {
+                "rarity": null,
+                "region": null
+              }
+            ]
+          },
+          {
+            "name": "Rose Quartz",
+            "id": 31054,
+            "chromaPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/chogath/skins/skin54/chromapreview.chroma_chogath_twistedtreelinevilemaw.png",
+            "colors": [
+              "#E58BA5",
+              "#E58BA5"
+            ],
+            "descriptions": [
+              {
+                "description": null,
+                "region": null
+              }
+            ],
+            "rarities": [
+              {
+                "rarity": null,
+                "region": null
+              }
+            ]
+          },
+          {
+            "name": "Ruby",
+            "id": 31051,
+            "chromaPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/chogath/skins/skin51/chromapreview.chroma_chogath_twistedtreelinevilemaw.png",
+            "colors": [
+              "#D33528",
+              "#D33528"
+            ],
+            "descriptions": [
+              {
+                "description": "This chroma was released as a bundle exclusive in 2026.",
+                "region": "riot"
+              }
+            ],
+            "rarities": [
+              {
+                "rarity": 1,
+                "region": "riot"
+              }
+            ]
+          },
+          {
+            "name": "Tanzanite",
+            "id": 31056,
+            "chromaPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/chogath/skins/skin56/chromapreview.chroma_chogath_twistedtreelinevilemaw.png",
+            "colors": [
+              "#54209B",
+              "#54209B"
+            ],
+            "descriptions": [
+              {
+                "description": null,
+                "region": null
+              }
+            ],
+            "rarities": [
+              {
+                "rarity": null,
+                "region": null
+              }
+            ]
+          },
+          {
+            "name": "Turquoise",
+            "id": 31055,
+            "chromaPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/chogath/skins/skin55/chromapreview.chroma_chogath_twistedtreelinevilemaw.png",
+            "colors": [
+              "#73BFBE",
+              "#73BFBE"
+            ],
+            "descriptions": [
+              {
+                "description": null,
+                "region": null
+              }
+            ],
+            "rarities": [
+              {
+                "rarity": null,
+                "region": null
+              }
+            ]
+          }
+        ],
         "lore": "Those unfortunate enough to land on the Twisted Treeline's shores can immediately hear a steady clacking from afar; slavering, chitinous jaws decimating the remains of some other hapless adventurer. Cho'Gath is as eager and ravenous, paying homage to and bearing the semblance of Vilemaw, the great spider that has hungrily ended so many lives.",
         "release": "0000-00-00",
-        "set": [],
+        "set": [
+          "Classic"
+        ],
         "splashPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/chogath/skins/skin50/images/chogath_splash_centered_50.skins_chogath_skin50.jpg",
         "uncenteredSplashPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/chogath/skins/skin50/images/chogath_splash_uncentered_50.skins_chogath_skin50.jpg",
         "tilePath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/chogath/skins/skin50/images/chogath_splash_tile_50.skins_chogath_skin50.jpg",
@@ -206889,7 +207060,10 @@
         "voiceActor": [
           "Cassandra Lee Morris"
         ],
-        "splashArtist": []
+        "splashArtist": [
+          "Marie Magny",
+          "West Studio"
+        ]
       }
     ]
   },
@@ -218227,7 +218401,176 @@
         "sale": 0,
         "distribution": null,
         "rarity": "Epic",
-        "chromas": [],
+        "chromas": [
+          {
+            "name": "Aquamarine",
+            "id": 895032,
+            "chromaPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/nilah/skins/skin32/chromapreview.chroma_nilah_darkcosmic.png",
+            "colors": [
+              "#6ABBEE",
+              "#6ABBEE"
+            ],
+            "descriptions": [
+              {
+                "description": null,
+                "region": null
+              }
+            ],
+            "rarities": [
+              {
+                "rarity": null,
+                "region": null
+              }
+            ]
+          },
+          {
+            "name": "Catseye",
+            "id": 895036,
+            "chromaPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/nilah/skins/skin36/chromapreview.chroma_nilah_darkcosmic.png",
+            "colors": [
+              "#FFEE59",
+              "#FFEE59"
+            ],
+            "descriptions": [
+              {
+                "description": null,
+                "region": null
+              }
+            ],
+            "rarities": [
+              {
+                "rarity": null,
+                "region": null
+              }
+            ]
+          },
+          {
+            "name": "Emerald",
+            "id": 895038,
+            "chromaPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/nilah/skins/skin38/chromapreview.chroma_nilah_darkcosmic.png",
+            "colors": [
+              "#2DA130",
+              "#2DA130"
+            ],
+            "descriptions": [
+              {
+                "description": null,
+                "region": null
+              }
+            ],
+            "rarities": [
+              {
+                "rarity": null,
+                "region": null
+              }
+            ]
+          },
+          {
+            "name": "Obsidian",
+            "id": 895033,
+            "chromaPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/nilah/skins/skin33/chromapreview.chroma_nilah_darkcosmic.png",
+            "colors": [
+              "#27211C",
+              "#27211C"
+            ],
+            "descriptions": [
+              {
+                "description": null,
+                "region": null
+              }
+            ],
+            "rarities": [
+              {
+                "rarity": null,
+                "region": null
+              }
+            ]
+          },
+          {
+            "name": "Pearl",
+            "id": 895034,
+            "chromaPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/nilah/skins/skin34/chromapreview.chroma_nilah_darkcosmic.png",
+            "colors": [
+              "#ECF9F8",
+              "#ECF9F8"
+            ],
+            "descriptions": [
+              {
+                "description": null,
+                "region": null
+              }
+            ],
+            "rarities": [
+              {
+                "rarity": null,
+                "region": null
+              }
+            ]
+          },
+          {
+            "name": "Rose Quartz",
+            "id": 895035,
+            "chromaPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/nilah/skins/skin35/chromapreview.chroma_nilah_darkcosmic.png",
+            "colors": [
+              "#E58BA5",
+              "#E58BA5"
+            ],
+            "descriptions": [
+              {
+                "description": null,
+                "region": null
+              }
+            ],
+            "rarities": [
+              {
+                "rarity": null,
+                "region": null
+              }
+            ]
+          },
+          {
+            "name": "Ruby",
+            "id": 895031,
+            "chromaPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/nilah/skins/skin31/chromapreview.chroma_nilah_darkcosmic.png",
+            "colors": [
+              "#D33528",
+              "#D33528"
+            ],
+            "descriptions": [
+              {
+                "description": "This chroma was released as a bundle exclusive in 2026.",
+                "region": "riot"
+              }
+            ],
+            "rarities": [
+              {
+                "rarity": 1,
+                "region": "riot"
+              }
+            ]
+          },
+          {
+            "name": "Turquoise",
+            "id": 895037,
+            "chromaPath": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/nilah/skins/skin37/chromapreview.chroma_nilah_darkcosmic.png",
+            "colors": [
+              "#73BFBE",
+              "#73BFBE"
+            ],
+            "descriptions": [
+              {
+                "description": null,
+                "region": null
+              }
+            ],
+            "rarities": [
+              {
+                "rarity": null,
+                "region": null
+              }
+            ]
+          }
+        ],
         "lore": "Nilah served as Queen Ashe's lady-in-waiting when the Cosmic Court fell to the Dark Star. She sought vengeance, and struck a deal with an unknown interstellar force, pledging her emotions in exchange for power. Now devoid of feeling entirely, Nilah seeks to destroy those which she did not have the power to save.",
         "release": "0000-00-00",
         "set": [
@@ -221051,7 +221394,7 @@
               ]
             },
             {
-              "description": "After 3 seconds from the first cast, Snowbound enemies near Willump take magic damage and are rooted for 0.5 : 1.62 (based on level) seconds.",
+              "description": "After 3 seconds from the first cast, Snowbound enemies near Willump take magic damage and are rooted for 0.5 : 1.5 (based on level) seconds.",
               "leveling": [
                 {
                   "attribute": "Magic Damage",
@@ -256386,7 +256729,7 @@
         "name": "Victorious",
         "id": 92073,
         "isBase": false,
-        "availability": "Upcoming",
+        "availability": "Limited",
         "formatName": "Victorious",
         "lootEligible": false,
         "cost": "Special",
@@ -256585,7 +256928,7 @@
           }
         ],
         "lore": "Victorious Riven was earned by players who accumulated enough split points in Ranked. Exiled for refusing to follow a ruthless dictator, Riven has returned home, wielding a blade bound in ancient magic. Whatever deal was struck to grant her this power, her task is clear: reforge her nation under a banner of strength and solidarity.",
-        "release": "0000-00-00",
+        "release": "2026-12-09",
         "set": [
           "Victorious"
         ],
@@ -257133,7 +257476,7 @@
                       "values": [
                         1.05,
                         1.14,
-                        1.23,
+                        1.22,
                         1.31,
                         1.4
                       ],
@@ -257668,7 +258011,7 @@
                       "values": [
                         0.525,
                         0.569,
-                        0.613,
+                        0.612,
                         0.656,
                         0.7
                       ],
@@ -290866,11 +291209,11 @@
         ]
       },
       {
-        "name": "Dark Star",
+        "name": "Prestige Dark Star",
         "id": 901020,
         "isBase": false,
         "availability": "Upcoming",
-        "formatName": "Dark Star",
+        "formatName": "Prestige Dark Star",
         "lootEligible": true,
         "cost": "Battle Pass",
         "sale": 0,
@@ -316578,7 +316921,7 @@
           "icon": "https://cdn.communitydragon.org/latest/champion/Tristana/ability-icon/p",
           "effects": [
             {
-              "description": "Innate: Tristana's basic attacks, Explosive Charge and Buster Shot gain 0 : 167.65 (based on level) bonus range, for a total of 550 : 717.65 (based on level).",
+              "description": "Innate: Tristana's basic attacks, Explosive Charge and Buster Shot gain 0 : 150 (based on level) bonus range, for a total of 550 : 700 (based on level).",
               "leveling": []
             }
           ],
@@ -353200,7 +353543,10 @@
         "voiceActor": [
           "David Sobolov"
         ],
-        "splashArtist": []
+        "splashArtist": [
+          "Augusto Quirino",
+          "West Studio"
+        ]
       }
     ]
   },
@@ -353433,7 +353779,7 @@
           "icon": "https://cdn.communitydragon.org/latest/champion/Warwick/ability-icon/p",
           "effects": [
             {
-              "description": "Innate: Warwick deals 6 : 60.76 (based on level) (+ 15% bonus AD) (+ 10% AP) bonus magic damage on-hit.\nWhile below 50% maximum health, Warwick also heals for 100% of the post-mitigation damage dealt by Eternal Hunger, increased to 250% while below 25% maximum health.",
+              "description": "Innate: Warwick deals 6 : 55 (based on level) (+ 15% bonus AD) (+ 10% AP) bonus magic damage on-hit.\nWhile below 50% maximum health, Warwick also heals for 100% of the post-mitigation damage dealt by Eternal Hunger, increased to 250% while below 25% maximum health.",
               "leveling": []
             }
           ],
@@ -372789,7 +373135,10 @@
         "voiceActor": [
           "Daniel Riordan"
         ],
-        "splashArtist": []
+        "splashArtist": [
+          "Ina Wong",
+          "West Studio"
+        ]
       }
     ]
   },
