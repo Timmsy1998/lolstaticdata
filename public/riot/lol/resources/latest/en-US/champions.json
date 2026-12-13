@@ -21865,7 +21865,7 @@
               "leveling": []
             },
             {
-              "description": "Healing from Severum in excess of Aphelios' maximum health is converted into a shield for an amount of up to 10 : 160 (based on level) (+ 6% maximum health), lingering for up to 30 seconds.",
+              "description": "Healing from Severum in excess of Aphelios' maximum health is converted into a shield for an amount of up to 10 : 140 (based on level) (+ 6% maximum health), lingering for up to 30 seconds.",
               "leveling": []
             }
           ],
@@ -43407,7 +43407,7 @@
               "leveling": []
             },
             {
-              "description": "Briar has no base health regeneration, but she increases healing from all sources by 0% : 40% (based on missing health) (+ 0% : 2.5% (based on missing health) per 100 bonus health).",
+              "description": "Briar has no base health regeneration, but she gains 0% : 40% (based on missing health) (+ 0% : 2.5% (based on missing health) per 100 bonus health) increased self- healing.",
               "leveling": []
             }
           ],
@@ -43422,7 +43422,7 @@
           "projectile": null,
           "onHitEffects": null,
           "occurrence": null,
-          "notes": "The bleed always heals Briar for 25% of the pre-mitigation damage dealt.\nBecause of this, Briar will not heal on  invulnerable targets.\n Blood Frenzy's area of effect damage around the target does not apply bleed stacks.",
+          "notes": "The bleed always heals Briar for 25% of the pre-mitigation damage dealt.\nBecause of this, Briar will not heal on  invulnerable targets.\n Blood Frenzy's area of effect damage around the target does not apply bleed stacks.\nThe healing increase works only on the heals Briar herself generates. Ally heals do not benefit from her passive (unexpected).",
           "blurb": "Innate:  Briar has no  base health regeneration but she gains increased healing from other sources based on her missing health.",
           "missileSpeed": null,
           "rechargeRate": null,
@@ -47808,7 +47808,7 @@
           "onHitEffects": null,
           "occurrence": null,
           "notes": "Adaptive Defenses goes on cooldown after the shield expires or is destroyed.\nThe shield-typing is determined based on the total damage the target has dealt to champions that game (as a percentage) versus Camille's current  armor and  magic resistance.\nFor example, with little bonus resistances Camille would likely gain the most obvious shield-typing - i.e. physical shield versus champions primarily dealing physical damage and magic shield versus champions primarily dealing magic damage. However, if she has a sufficient amount of armor against a champion dealing both alternates of physical damage and magic damage, she will receive a magic shield as the physical damage threat is already being mitigated by her armor, and vice versa.\nThe type of shield that will be granted to Camille when she attacks any one enemy champion is shown as an icon beneath their health bar: orange for physical shield and blue for magic shield.\nAdaptive Defenses takes priority over all other  shields except  Black Shield.\nAdaptive Defenses will not trigger or go on cooldown if the attack is  dodged,  blocked, or if Camille is  blinded.",
-          "blurb": "Innate: Periodically,  Camille's next basic attack against a champion will  on-hit grant her a  shield against their damage type (physical or magical) for a short time.",
+          "blurb": "Innate: Periodically,  Camille's next basic attack  on-hit against a champion will grant her a  shield against their damage type (physical or magical) for a short time.",
           "missileSpeed": null,
           "rechargeRate": null,
           "collisionRadius": null,
@@ -66412,7 +66412,7 @@
           "icon": "https://cdn.communitydragon.org/latest/champion/Ekko/ability-icon/p",
           "effects": [
             {
-              "description": "Innate - Resonance: Ekko's basic attacks on-hit and damaging abilities apply a stack of Resonance to enemies hit for 4 seconds, refreshing on subsequent hits and stacking up to 3 times. The third stack consumes them all to deal 30 : 150 (based on level) (+ 80% AP) bonus magic damage. Z-Drive Resonance deals 270% damage against monsters.",
+              "description": "Innate - Resonance: Ekko's basic attacks on-hit and damaging abilities apply a stack of Resonance to enemies hit for 4 seconds, refreshing on subsequent hits and stacking up to 3 times. The third stack consumes them all to deal 30 : 140 (based on level) (+ 80% AP) bonus magic damage. Z-Drive Resonance deals 270% damage against monsters.",
               "leveling": []
             },
             {
@@ -159217,7 +159217,7 @@
         "name": "Prestige Classic Baron",
         "id": 96065,
         "isBase": false,
-        "availability": "Upcoming",
+        "availability": "Rare",
         "formatName": "Prestige Classic Baron",
         "lootEligible": true,
         "cost": "Special",
@@ -168441,7 +168441,7 @@
           "projectile": "TRUE",
           "onHitEffects": null,
           "occurrence": null,
-          "notes": "Spell shield will not prevent falling  asleep nor block the wake-up damage.\nThe lullaby's  drowsy application will be blocked.\nThe additional magic damage dealt is accredited to Lillia and benefits from her  magic penetration.\nLilting Lullaby's missile will not hit a target that becomes  untargetable during the cast time or while it is travelling, or is in another realm.\nLilting Lullaby's application does not trigger aggro from  turrets, only its triggering damage does.\n Dream Dust's persistent damage will still cause Lillia to trigger turret aggro, unless she casts Lilting Lullaby right before it runs out.\n Dream Dust will mark targets if Lilting Lullaby is learned.",
+          "notes": "Spell shield will not prevent falling  asleep nor block the wake-up damage.\nThe lullaby's  drowsy application will be blocked.\nThe additional magic damage dealt is accredited to Lillia and benefits from her  magic penetration.\nLilting Lullaby's missile will not hit a target that becomes  untargetable during the cast time or while it is travelling.\nLilting Lullaby's missile will not hit targets if Lillia  switches realms during the cast time.(unexpected)\nLilting Lullaby's application does not trigger aggro from  turrets, only its triggering damage does.\n Dream Dust's persistent damage will still cause Lillia to trigger turret aggro, unless she casts Lilting Lullaby right before it runs out.\n Dream Dust will mark targets if Lilting Lullaby is learned.",
           "blurb": "Active:  Lillia casts a magical lullaby over all enemy  champions affected by  Dream Dust, making them  drowsy before falling  asleep for a few seconds.",
           "missileSpeed": null,
           "rechargeRate": null,
@@ -197517,23 +197517,23 @@
                     {
                       "values": [
                         0.0,
-                        4.529411764705882,
-                        9.058823529411764,
-                        13.588235294117647,
-                        18.11764705882353,
-                        22.647058823529413,
-                        27.176470588235293,
-                        31.705882352941174,
-                        36.23529411764706,
+                        3.7058823529411766,
+                        7.411764705882353,
+                        11.117647058823529,
+                        14.823529411764707,
+                        18.529411764705884,
+                        22.235294117647058,
+                        25.941176470588236,
+                        29.647058823529413,
+                        33.35294117647059,
+                        37.05882352941177,
                         40.76470588235294,
-                        45.294117647058826,
-                        49.8235294117647,
-                        54.35294117647059,
-                        58.88235294117647,
-                        63.41176470588235,
-                        67.94117647058823,
-                        72.47058823529412,
-                        77.0
+                        44.470588235294116,
+                        48.1764705882353,
+                        51.88235294117647,
+                        55.58823529411765,
+                        59.294117647058826,
+                        63.0
                       ],
                       "units": [
                         "",
@@ -197661,7 +197661,7 @@
           "projectile": "FALSE",
           "onHitEffects": null,
           "occurrence": null,
-          "notes": "This ability always employs Quick cast.\nThis ability will cast from wherever the caster is at the end of the cast time.\nThe ability will cast to wherever the caster's cursor was at the start of the cast time.\nIf Mordekaiser's location changes during the cast time, the visual effects of Obliterate will be divided into three sections: one forming toward the caster's cursor at the start of the cast, one forming toward the original cast direction, and one following Mordekaiser's facing direction. Only the first will portray the spell's effect accurately.(bug)[2]\nApplies  spell damage if it hits one target and  area damage to multiple targets.\nObliterate's damage against isolated enemies at:\nRank 1: 104 : 204.1 (based on level) (+ 156% bonus AD) (+ 91% AP)\nRank 2: 155.25 : 259.2 (based on level) (+ 162% bonus AD) (+ 94.5% AP)\nRank 3: 210 : 317.8 (based on level) (+ 168% bonus AD) (+ 98% AP)\nRank 4: 268.25 : 379.9 (based on level) (+ 174% bonus AD) (+ 101.5% AP)\nRank 5: 330 : 445.5 (based on level) (+ 180% bonus AD) (+ 105% AP)",
+          "notes": "This ability always employs Quick cast.\nThis ability will cast from wherever the caster is at the end of the cast time.\nThe ability will cast to wherever the caster's cursor was at the start of the cast time.\nIf Mordekaiser's location changes during the cast time, the visual effects of Obliterate will be divided into three sections: one forming toward the caster's cursor at the start of the cast, one forming toward the original cast direction, and one following Mordekaiser's facing direction. Only the first will portray the spell's effect accurately.(bug)[2]\nApplies  spell damage if it hits one target and  area damage to multiple targets.\nObliterate's damage against isolated enemies at:\nRank 1: 104 : 185.9 (based on level) (+ 156% bonus AD) (+ 91% AP)\nRank 2: 155.25 : 240.3 (based on level) (+ 162% bonus AD) (+ 94.5% AP)\nRank 3: 210 : 298.2 (based on level) (+ 168% bonus AD) (+ 98% AP)\nRank 4: 268.25 : 359.6 (based on level) (+ 174% bonus AD) (+ 101.5% AP)\nRank 5: 330 : 424.5 (based on level) (+ 180% bonus AD) (+ 105% AP)",
           "blurb": "Active:  Mordekaiser smashes the area in the target direction, dealing magic damage to enemies within,  increased if it hits only one enemy.",
           "missileSpeed": null,
           "rechargeRate": null,
@@ -197930,7 +197930,7 @@
           "projectile": null,
           "onHitEffects": null,
           "occurrence": null,
-          "notes": "Mordekaiser's Realm of Death. Champions outside of the death realm are seen as spirits. Blue spirits (above Mordekaiser) are allied champions while red spirits (below Mordekaiser) are enemy champions.\nAlly spirit\nEnemy spirit\nRealm of Death's notes and interactions with other elements/abilities (This list might be incomplete, last updated on patch V26.24)\nDeath Realm General Notes\nThe Death Realm is a battlefield that exists outside of the normal realm, in an alternate \"dimension\". It consists of an arena that has a radius of 1200 units and includes any terrain features that would exist in the map of the normal realm, including walls and  brushes.\nThe boundaries of the arena are impassable but not considered terrain themselves, and enemies that try to move out of the area will be displaced back inside.\n Structures exist in all realms at the same time.  Turrets will behave normally as if all units were in the same realm.\n Turret's Crystalline Overgrowth can still be triggered while inside the Death Realm.\nThe Overgrowth's visuals of the Outer Turrets (Tier 1) will be invisible inside the Death Realm.(bug)\n Hex-gates on  Hextech Rift will not be present between realms.\nThe faelights and jungle plants ( Blast Cone,  Honeyfruit,  Scryer's Bloom) will not be present in the Death Realm.\nThe faelights indicator will still be visible if the player's cursor is placed in their location.(bug)\nThe  Blast Cone's landing indicator will still be visible while in the Death Realm and within its range.(bug)\n Dashes,  blinks,  displacements and other forms of movement will cap their effect range to the boundary. Dashes and displacements will stop at the boundary even after it expired.\nDuring the cast time of Realm of Death, it is possible to pathfind outside the boundaries of the arena by issuing a movement command toward an area that becomes inaccessible due to terrain once inside the Death Realm.(bug)\nRealm of Death's target will be marked by Mordekaiser for assist credit when entering the Death Realm.\nRealm of Death does not trigger in-combat effects.\nRealm of Death will cancel and go on cooldown after its cast time if:\nThe target is a  clone or  Sion when his  Glory in Death is active.\nThe target is  displacement immune,  crowd control immune or protected by a  spell shield.\nNote that all of the above are ineffective if they are applied after the target has been banished.\nIf the target becomes  untargetable,  dies, is too far away or Mordekaiser loses  sight of them due to  nearsight during the cast time, this ability will cancel but does not go on  cooldown.\nRealm of Death will not be dispelled if either of the two affected champions enter  resurrection after taking lethal damage. It is dispelled if the target enters a  zombie state.\nIf either Mordekaiser or the target  dies at the same time as the transition into the Death Realm, Realm of Death will not be dispelled and will instead continue until its full duration has ended.(bug)\nMordekaiser will not gain the target's stats if they die this way.\nInformation of champions in another realm, such as items, health, resource, ultimate indicators, etc, will not update as the players have no  vision of them.\nPings used in the Death Realm will appear in the chat and mini-map, but will not appear in the map.\nAny effect that does not follow its user between realms will remain in its realm of origin until the effect ends unless stated otherwise.\nThe  reveal effect lasts for 1.25 seconds from the start of the cast time if the cast does not complete. Otherwise, the reveal ends as soon as the cast time completes.\nAfter switching realms, targets previously revealed by effects such as  Ashe's  Hawkshot or  Ignite will no longer be revealed, but will still appear as though they are.(bug)\n Camouflaged units will become visible if an enemy  champion is within their detection range, even if the champion is in a different realm.(bug)\n Spell shields and  Malzahar's  Void Shift will block the realm switch instead of the initial  slow inflicted over Realm of Death's cast.\nWards placed in the Death Realm will not be destroyed at its end.\nThe ward limit for each  champion will be separate for the Death Realm.\n Eye of the Herald and  Teleport are disabled while in the Death Realm.\nThe Eye of the Herald can still be used in the Death Realm if its automatically consumed while inside. Heralds spawned this way will die at the end of Realm of Death.(bug)\nUsing  Unsealed Spellbook to swap Teleport for another summoner spell while in the Death Realm will disable the new summoner spell until the user leaves the realm.(bug)\nUsing  Unsealed Spellbook to obtain Teleport while in the Death Realm will enable the user to use it.(bug)\n Monsters, with the exception of  Voidgrub's, will be visible for a brief moment after entering the Death Realm.(bug)\nIf Mordekaiser or the target cast another Realm of Death, the affected champions will remain stuck for the duration of the new arena.\nMultiple Death Realms (possible through a  hijacked Realm of Death or if multiple Mordekaisers are in the same match) spawned will exist in the same realm, allowing champions to see and interact with champions bound to other arenas. Champions are only affected by their boundaries and are not able to see the other arenas.\nIf a second Realm of Death is cast while one is already active, upon leaving, the spirits from the second Realm of Death will be invisible from the perspective of the players affected by the first Realm of Death.(bug)\nThe previous arena will be overridden by the new one; it will be dispelled to enter the new arena.\nChampions inside the Death Realm continue gaining  gold and  experience from any source, which includes nearby and global bounties as well as neutral buffs.\nAny active  tether effects existing on either of the two champions will be broken by the realm switch unless the tether is between those two.\nSwitching realms detaches all  attached champions on either of the two champions entering the realm.\nEntering or leaving the Death Realm will cause all targeted  projectiles to be  destroyed.\nUpon entering the realm, Mordekaiser and the target are  cleansed from all  forced action effects.\nThe cleanse will occur even if the source of the crowd control enters the realm.(unexpected)\nThe transition in and out of the Death Realm does not interrupt  channels.\n Pantheon's  Grand Starfall's channel will always be interrupted by the transition into the realm.\nControllable pets and  clones can still be commanded between realms.\nMordekaiser will be given gold, if applicable, for  pets killed at the end of Realm of Death.\n Clones and  Illaoi's  Tentacles will not be killed at the end of Realm of Death.(unexpected)\nStat Steal Notes\nRealm of Death's  healing is affected by healing modifiers.\nRealm of Death's maximum health reduction ignores  invulnerability,  shields and resistances.\nRealm of Death's maximum health reduction does not interact with any effect (items, runes, etc).\nRealm of Death's maximum health reduction will always leave its target at 1 health if it would otherwise kill them. Mordekaiser will still get the intended amount of maximum health.\nUnlike the other stats, Mordekaiser does not steal enemy total size; instead he gains 10% of his own size and reduces the enemy's size by 10% of theirs (all size modifiers stack additively).\nMordekaiser grows in size over 0.25 seconds after successfully stealing his target's stats, and shrinks over 0.25 seconds after the buff runs out again. The target shrinks over 0.25 seconds after their stats are stolen, but grows back to normal size instantly when the effect ends.\nWhile Mordekaiser has hold of his enemy's stats, that champion's circular portrait will appear as a pip next to his health bar, visible to all players.\nThe champion's portrait will rarely stay even after Mordekaiser has lost hold of the enemy's stats.(bug)\nChampion Interactions\nThe following spells will follow their caster between realms:\n Camille's  The Hextech Ultimatum.\n Dr. Mundo's  Goes Where He Pleases.\n Kog'Maw's  Void Ooze*.\n Lux's  Final Spark*.\n Malzahar's  Call of the Void, only if used moments before the realm switch*.\n Miss Fortune's  Make It Rain*.\n Nunu & Willump's  Biggest Snowball Ever! and  Absolute Zero.\n Pyke's  Phantom Undertow, only if he switches realms before the phantom comes back.\n Pyke's  Death from Below.\n Rakan's  Grand Entrance*.\n Ryze's  Realm Warp.\n Shen's  Spirit's Refuge.\n Taliyah's  Worked Ground.\n Viego's  Harrowed Path*.\n Zed's  Shadows.\n Annie's  Tibbers,  Heimerdinger's  H-28Q Apex Turret,  Ivern's  Daisy and  Yorick's  Maiden are considered as \"large pets\" for the purposes of Realm of Death and will follow their respective  champions between realms.\nIf Mordekaiser dies inside the Death Realm while his  Darkness Rise is hitting any of these pets, Darkness Rise will continue affecting them until they die or it deactivates normally.(bug)\nThe following spells will follow their caster between realms but will only be visible in the realm they were cast:\n Braum's  Glacial Fissure.\n Ekko's  Parallel Convergence.\n Galio's  Winds of War, only if the spell was already on the ground.\n Gnar's  Boulder.\n Neeko's  Pop Blossom*.\n Pantheon's  Grand Starfall*.\n Singed's  Mega Adhesive.\n Talon's  Shadow Assault*.\n Varus'  Hail of Arrows.\n Yasuo's  Wind Wall.\n Ziggs'  Satchel Charge*.\n Zilean's  Time Bomb*.\nThe following spells will still hit targets if their caster switches realms.\n Amumu's  Bandage Toss.\n Blitzcrank's  Rocket Grab.\n Leona's  Zenith Blade.\n Nautilus'  Dredge Line.\n Pyke's  Bone Skewer.\n Thresh's  Death Sentence.\nThe following  tethers will be broken by the realm switch:\n Aatrox's  Infernal Chains.\n Fiddlesticks'  Bountiful Harvest.\n Illaoi's  Test of Spirit, her target will also not be made into a Vessel.\nThe following spells will affect targets in all realms:\n Karthus'  Requiem.\n Soraka's  Wish.\nSpells that require a target to be cast (e.g  Akali's  Shuriken Flip,  Kai'Sa's  Killer Instinct,  Twitch's  Contaminate) will not affect enemies in other realms nor will be castable if there's no targets in the same realm as the caster. The following spells are exceptions:\n Ivern's  Rootcaller.\n Swain's  Nevermove, but nothing will happen.(unexpected)\nThe following spells have unique interactions with Realm of Death:\n Ahri's  Orb of Deception will still come back to her position if she switches realms as the orb is flying.\n Akshan's  Avengerang will only come back toward his position if it was already doing so before the realm switch.\n Anivia's  Glacial Storm will not be dispelled if she switches realms, and it will only be present in the realm it was cast.\n Bel'Veth's  Void Corals will only be present in the realm they spawned in.\nAdditionally, if Bel'Veth switches realms as she is consuming a Void Coral, the spell will be interrupted and the Void Coral will disappear.\n Fizz's  Chum the Waters will follow its target between realms.\n Irelia's  Flawless Duet will be recast automatically when switching realms, and it will only affect enemies in the realm it was cast.\n Kayn's  Umbral Trespass will not deal damage if the spell is interrupted as a result of its target switching realms.\n Lissandra's  Glacial Path can still be recast if the spell was initially cast in another realm.\n Lulu's  Pix will follow her between realms.\nHowever, if Pix is on one of her allies and they switch realms, it will follow them between realms but will visually stay in Lulu's realm.(bug)\nPix will still be able to return to Lulu as normal once the effect ends.\n Lux's  Prismatic Barrier will still grant her its second shield if she switches realms as the wand is coming back.\n Nasus'  Spirit Fire will stay in the realm it was cast.\nHowever, the spell will keep affecting enemies in another realm if they were already affected by it before switching realms and they have not left the spell's area.(bug)\n Nautilus'  Depth Charge will not follow its target between realms.\n Nilah's  Apotheosis will only deal damage to enemies in the realm it was cast, but will still heal or shield allies in her realm at the end of the cast.(unexpected)\n Nocturne's  Paranoia only applies  nearsight to enemy  champions in the same realm as him.\n Orianna's  Ball will go back to her after switching realms.\n Orianna's  Command: Shockwave will follow her between realms if her  ball is not on the ground.\nHowever, if her  ball is on the ground,  Command: Shockwave will still follow her between realms but its shockwave will be invisible.(bug)\nAdditionally, if  Command: Shockwave is buffered while  her ball is still flying and she switches realms,  Command: Shockwave's will appear on top of  Orianna, but the actual shockwave will occur at the location  her ball was supposed to land.(bug)\n Rek'Sai's  Tunnels will not follow her between realms.\nIf  Rek'Sai is already on a tunnel when switching realms, her  dash will not be interrupted.\n Sion's  Decimating Smash will visually follow him, but the spell will only affect enemies in the realm it was cast.(bug)\n Syndra's  Force of Will will be interrupted by the realm switch.\n Syndra's  Unleashed Power will only affect enemies in the realm it was cast, even if its target is Mordekaiser.\n Tahm Kench's  Devour's target will still be dealt damage (if applicable) if the spell is interrupted by the realm switch.\n Taliyah's  Weaver's Wall will be interrupted by the realm switch.\n Taric's  Link will be temporarily disabled while in the Death Realm. The link will not break.\n Thresh's  Lantern will return to him when switching realms.\n Thresh's  The Box's pillars will be visible in all realms, but they will only affect enemies in the realm it was cast.(bug)\n Veigar's  Event Horizon will spawn in the realm he is at the end of the cast.\n Viktor's  Arcane Storm can be redirected with its recast even if Viktor is in a different realm from the singularity.\n Xayah's  Bladecaller cannot call  feathers between realms.\n Yasuo's  Last Breath will be interrupted if its target switches realms, unless the target is Mordekaiser.\n Yone's  Soul Unbound cannot be recast while in the Death Realm.\n Yorick's  Maiden will not die with him if he dies inside of the Death Realm.  Eulogy of the Isles will still go on cooldown and Yorick will be able to summon a second Maiden once the spell is available.(bug)\nIf Yorick has more than one Maiden and one of them dies, Eulogy of the Isles will still go on cooldown even though a Maiden remains in the map.\n Zaahen's  Dreaded Return will only  pull affected enemies in the same realm it was cast.\nItem and Runes Interactions\n Cryptbloom's nova will spawn at the user's realm and will only affect targets in said realm.\n Elixir of Iron's trail will follow between realms, but it will be invisible.(bug)\n Iceborn Gauntlet's frost field will follow between realms, but it will be invisible.(bug)\n Redemption's beam will only affect targets in the realm it was cast, but its SFX will be heard in all realms.(bug)\n Dark Harvest's souls VFX will not follow between realms, but they will still be reaped succesfully.(bug)\n Glacial Augment's glacial rays will follow between realms, but they will be invisible.(bug)\n\n\n\n\nType\n\nCast time\n\n\nAttacking\n\nDisabled\n\n\nAbilities\n\nDisabled\n\n\nMovement\n\nDisabled\n\n\nItems\n\nUsable\n\n Shurelya's Battlesong  Youmuu's Ghostblade  Randuin's Omen\n\n\nDisabled\n\nAll the other item-actives are disabled\n\n\nInterrupted by\n\nN/A\n\n\nConsumables\n\nUsable\n\n\nSpells\n\nUsable\n\n Barrier  Clarity  Cleanse  Exhaust  Ghost  Heal  Ignite  Smite  Flash\n\n\nDisabled\n\n Teleport  Recall  Hexflash\n\n\nInterrupted by\n\nN/A\n\n\nInterrupted by\n\nDeath, unless protected by  Resurrection",
+          "notes": "Mordekaiser's Realm of Death. Champions outside of the death realm are seen as spirits. Blue spirits (above Mordekaiser) are allied champions while red spirits (below Mordekaiser) are enemy champions.\nAlly spirit\nEnemy spirit\nRealm of Death's notes and interactions with other elements/abilities (This list might be incomplete, last updated on patch V26.24)\nDeath Realm General Notes\nThe Death Realm is a battlefield that exists outside of the normal realm, in an alternate \"dimension\". It consists of an arena that has a radius of 1200 units and includes any terrain features that would exist in the map of the normal realm, including walls and  brushes.\nThe boundaries of the arena are impassable but not considered terrain themselves, and enemies that try to move out of the area will be displaced back inside.\n Structures exist in all realms at the same time.  Turrets will behave normally as if all units were in the same realm.\n Turret's Crystalline Overgrowth can still be triggered while inside the Death Realm.\nThe Overgrowth's visuals of the Outer Turrets (Tier 1) will be invisible inside the Death Realm.(bug)\n Hex-gates on  Hextech Rift will not be present between realms.\nThe faelights and jungle plants ( Blast Cone,  Honeyfruit,  Scryer's Bloom) will not be present in the Death Realm.\nThe faelights indicator will still be visible if the player's cursor is placed in their location.(bug)\nThe  Blast Cone's landing indicator will still be visible while in the Death Realm and within its range.(bug)\n Dashes,  blinks,  displacements and other forms of movement will cap their effect range to the boundary. Dashes and displacements will stop at the boundary even after it expired.\nDuring the cast time of Realm of Death, it is possible to pathfind outside the boundaries of the arena by issuing a movement command toward an area that becomes inaccessible due to terrain once inside the Death Realm.(bug)\nRealm of Death's target will be marked by Mordekaiser for assist credit when entering the Death Realm.\nRealm of Death does not trigger in-combat effects.\nRealm of Death will cancel and go on cooldown after its cast time if:\nThe target is a  clone or  Sion when his  Glory in Death is active.\nThe target is  displacement immune,  crowd control immune or protected by a  spell shield.\nNote that all of the above are ineffective if they are applied after the target has been banished.\nIf the target becomes  untargetable,  dies, is too far away or Mordekaiser loses  sight of them due to  nearsight during the cast time, this ability will cancel but does not go on  cooldown.\nRealm of Death will not be dispelled if either of the two affected champions enter  resurrection after taking lethal damage. It is dispelled if the target enters a  zombie state.\nIf either Mordekaiser or the target  dies at the same time as the transition into the Death Realm, Realm of Death will not be dispelled and will instead continue until its full duration has ended.(bug)\nMordekaiser will not gain the target's stats if they die this way.\nInformation of champions in another realm, such as items, health, resource, ultimate indicators, etc, will not update as the players have no  vision of them.\nPings used in the Death Realm will appear in the chat and mini-map, but will not appear in the map.\nAny effect that does not follow its user between realms will remain in its realm of origin until the effect ends unless stated otherwise.\nThe  reveal effect lasts for 1.25 seconds from the start of the cast time if the cast does not complete. Otherwise, the reveal ends as soon as the cast time completes.\nAfter switching realms, targets previously revealed by effects such as  Ashe's  Hawkshot or  Ignite will no longer be revealed, but will still appear as though they are.(bug)\n Camouflaged units will become visible if an enemy  champion is within their detection range, even if the champion is in a different realm.(bug)\n Spell shields and  Malzahar's  Void Shift will block the realm switch instead of the initial  slow inflicted over Realm of Death's cast.\nWards placed in the Death Realm will not be destroyed at its end.\nThe ward limit for each  champion will be separate for the Death Realm.\n Eye of the Herald and  Teleport are disabled while in the Death Realm.\nThe Eye of the Herald can still be used in the Death Realm if its automatically consumed while inside. Heralds spawned this way will die at the end of Realm of Death.(bug)\nUsing  Unsealed Spellbook to swap Teleport for another summoner spell while in the Death Realm will disable the new summoner spell until the user leaves the realm.(bug)\nUsing  Unsealed Spellbook to obtain Teleport while in the Death Realm will enable the user to use it.(bug)\n Monsters, with the exception of  Voidgrub's, will be visible for a brief moment after entering the Death Realm.(bug)\nIf Mordekaiser or the target cast another Realm of Death, the affected champions will remain stuck for the duration of the new arena.\nMultiple Death Realms (possible through a  hijacked Realm of Death or if multiple Mordekaisers are in the same match) spawned will exist in the same realm, allowing champions to see and interact with champions bound to other arenas. Champions are only affected by their boundaries and are not able to see the other arenas.\nIf a second Realm of Death is cast while one is already active, upon leaving, the spirits from the second Realm of Death will be invisible from the perspective of the players affected by the first Realm of Death.(bug)\nThe previous arena will be overridden by the new one; it will be dispelled to enter the new arena.\nChampions inside the Death Realm continue gaining  gold and  experience from any source, which includes nearby and global bounties as well as neutral buffs.\nAny active  tether effects existing on either of the two champions will be broken by the realm switch unless the tether is between those two.\nSwitching realms detaches all  attached champions on either of the two champions entering the realm.\nEntering or leaving the Death Realm will cause all targeted  projectiles to be  destroyed.\nUpon entering the realm, Mordekaiser and the target are  cleansed from all  forced action effects.\nThe cleanse will occur even if the source of the crowd control enters the realm.(unexpected)\nThe transition in and out of the Death Realm does not interrupt  channels.\n Pantheon's  Grand Starfall's channel will always be interrupted by the transition into the realm.\nControllable pets and  clones can still be commanded between realms.\nMordekaiser will be given gold, if applicable, for  pets killed at the end of Realm of Death.\n Clones and  Illaoi's  Tentacles will not be killed at the end of Realm of Death.(unexpected)\nStat Steal Notes\nRealm of Death's  healing is affected by healing modifiers.\nRealm of Death's maximum health reduction ignores  invulnerability,  shields and resistances.\nRealm of Death's maximum health reduction does not interact with any effect (items, runes, etc).\nRealm of Death's maximum health reduction will always leave its target at 1 health if it would otherwise kill them. Mordekaiser will still get the intended amount of maximum health.\nUnlike the other stats, Mordekaiser does not steal enemy total size; instead he gains 10% of his own size and reduces the enemy's size by 10% of theirs (all size modifiers stack additively).\nMordekaiser grows in size over 0.25 seconds after successfully stealing his target's stats, and shrinks over 0.25 seconds after the buff runs out again. The target shrinks over 0.25 seconds after their stats are stolen, but grows back to normal size instantly when the effect ends.\nWhile Mordekaiser has hold of his enemy's stats, that champion's circular portrait will appear as a pip next to his health bar, visible to all players.\nThe champion's portrait will rarely stay even after Mordekaiser has lost hold of the enemy's stats.(bug)\nChampion Interactions\nThe following spells will follow their caster between realms:\n Camille's  The Hextech Ultimatum.\n Dr. Mundo's  Goes Where He Pleases.\n Kog'Maw's  Void Ooze*.\n Lux's  Final Spark*.\n Malzahar's  Call of the Void, only if used moments before the realm switch*.\n Miss Fortune's  Make It Rain*.\n Nunu & Willump's  Biggest Snowball Ever! and  Absolute Zero.\n Orianna's  Command: Shockwave, if her  ball is not on the ground.\n Pyke's  Phantom Undertow, only if he switches realms before the phantom comes back.\n Pyke's  Death from Below.\n Rakan's  Grand Entrance*.\n Ryze's  Realm Warp.\n Shen's  Spirit's Refuge.\n Taliyah's  Worked Ground.\n Viego's  Harrowed Path*.\n Zed's  Shadows.\n Annie's  Tibbers,  Heimerdinger's  H-28Q Apex Turret,  Ivern's  Daisy and  Yorick's  Maiden are considered as \"large pets\" for the purposes of Realm of Death and will follow their respective  champions between realms.\nIf Mordekaiser dies inside the Death Realm while his  Darkness Rise is hitting any of these pets, Darkness Rise will continue affecting them until they die or it deactivates normally.(bug)\nThe following spells will follow their caster between realms but will only be visible in the realm they were cast:\n Braum's  Glacial Fissure.\n Ekko's  Parallel Convergence.\n Galio's  Winds of War, only if the spell was already on the ground.\n Gnar's  Boulder.\n Neeko's  Pop Blossom*.\n Orianna's  Command: Shockwave, if her  ball is on the ground.\n Pantheon's  Grand Starfall*.\n Singed's  Mega Adhesive.\n Talon's  Shadow Assault*.\n Varus'  Hail of Arrows.\n Yasuo's  Wind Wall.\n Ziggs'  Satchel Charge*.\n Zilean's  Time Bomb*.\nThe following spells will still hit targets if their caster switches realms.\n Amumu's  Bandage Toss.\n Blitzcrank's  Rocket Grab.\n Leona's  Zenith Blade.\n Nautilus'  Dredge Line.\n Pyke's  Bone Skewer.\n Thresh's  Death Sentence.\nThe following  tethers will be broken by the realm switch:\n Aatrox's  Infernal Chains.\n Fiddlesticks'  Bountiful Harvest.\n Illaoi's  Test of Spirit, her target will also not be made into a Vessel.\n Renata Glasc's  Handshake.\nThe following spells will affect targets in all realms:\n Karthus'  Requiem.\n Soraka's  Wish.\nSpells that require a target to be cast (e.g  Akali's  Shuriken Flip,  Kai'Sa's  Killer Instinct,  Twitch's  Contaminate) will not affect enemies in other realms nor will be castable if there's no targets in the same realm as the caster. The following spells are exceptions:\n Ivern's  Rootcaller.\n Swain's  Nevermove, but nothing will happen.(unexpected)\nThe following spells have unique interactions with Realm of Death:\n Ahri's  Orb of Deception will still come back to her position if she switches realms as the orb is flying.\n Akshan's  Avengerang will only come back toward his position if it was already doing so before the realm switch.\n Anivia's  Glacial Storm will not be dispelled if she switches realms, and it will only be present in the realm it was cast.\n Bel'Veth's  Void Corals will only be present in the realm they spawned in.\nAdditionally, if Bel'Veth switches realms as she is consuming a Void Coral, the spell will be interrupted and the Void Coral will disappear.\n Cassiopeia's  Miasma will stay in the realm it was cast.\nHowever, targets already affected by it will be  grounded for its full duration when switching realms. Leaving the spell's area will not remove the grounded effect.(bug)\n Fizz's  Chum the Waters will follow its target between realms.\n Irelia's  Flawless Duet will be recast automatically when switching realms, and it will only affect enemies in the realm it was cast.\n Kayn's  Umbral Trespass will not deal damage if the spell is interrupted as a result of its target switching realms.\n Lillia's  Lilting Lullaby will not affect targets if she switches realms during its cast time.(unexpected)\n Lissandra's  Glacial Path can still be recast if the spell was initially cast in another realm.\n Lulu's  Pix will follow her between realms.\nHowever, if Pix is on one of her allies when the realm switch occurs, it will follow them between realms but will visually stay in Lulu's realm. Pix will still return to Lulu normally once the effect ends.(bug)\n Lux's  Prismatic Barrier will still grant her its second shield if she switches realms as the wand is coming back.\n Nasus'  Spirit Fire will stay in the realm it was cast.\nHowever, the spell will keep affecting enemies in another realm if they were already affected by it before switching realms and they have not left the spell's area.(bug)\n Nautilus'  Depth Charge will not follow its target between realms.\n Nilah's  Apotheosis will only deal damage to enemies in the realm it was cast, but will still heal or shield allies in her realm at the end of the cast.(unexpected)\n Nocturne's  Paranoia only applies  nearsight to enemy  champions in the same realm as him.\n Orianna's  Ball will return to her after switching realms.\n Orianna's  Command: Shockwave's shockwave visuals will be mismatched with the actual effect if Orianna switches realms after buffering the spell while her ball is in flight. The visuals will appear at her position, while the actual shockwave will occur at the location where her ball was supposed to land.(bug)\n Rek'Sai's  Tunnel  dash will not be interrupted if she switches realms.\n Sion's  Decimating Smash will visually follow him, but the spell will only affect enemies in the realm it was cast.(bug)\n Syndra's  Force of Will will be interrupted by the realm switch.\n Syndra's  Unleashed Power will only affect enemies in the realm it was cast, even if its target is Mordekaiser.\n Tahm Kench's  Devour's target will still be dealt damage (if applicable) if the spell is interrupted by the realm switch.\n Taliyah's  Weaver's Wall will be interrupted by the realm switch.\n Taric's  Link will be temporarily disabled while in the Death Realm. The link will not break.\n Taric's  Dazzle and  Cosmic Radiance will visually follow his linked ally between realms but they will only affect enemies in Taric's realm.(bug)\n Thresh's  Lantern will return to him when switching realms.\n Thresh's  The Box's pillars will be visible in all realms, but they will only affect enemies in the realm it was cast.(bug)\n Veigar's  Event Horizon will spawn in the realm he is at the end of the cast.\n Viktor's  Arcane Storm can be redirected with its recast even if Viktor is in a different realm from the singularity.\n Xayah's  Bladecaller cannot call  feathers between realms.\n Yasuo's  Last Breath will be interrupted if its target switches realms, unless the target is Mordekaiser.\n Yone's  Soul Unbound cannot be recast while in the Death Realm.\n Yorick's  Maiden will not die with him if he dies inside of the Death Realm.  Eulogy of the Isles will still go on cooldown and Yorick will be able to summon a second Maiden once the spell is available.(bug)\nIf Yorick has more than one Maiden and one of them dies, Eulogy of the Isles will still go on cooldown even though a Maiden remains in the map.\n Zaahen's  Dreaded Return will only  pull affected enemies in the same realm it was cast.\n Zoe's  Paddle Star! can still be recast if she switches realms.\nItem and Runes Interactions\n Cryptbloom's nova will spawn at the user's realm and will only affect targets in said realm.\n Elixir of Iron's trail will follow between realms, but it will be invisible.(bug)\n Iceborn Gauntlet's frost field will follow between realms, but it will be invisible.(bug)\n Redemption's beam will only affect targets in the realm it was cast, but its SFX will be heard in all realms.(bug)\n Dark Harvest's souls VFX will not follow between realms, but they will still be reaped succesfully.(bug)\n Glacial Augment's glacial rays will follow between realms, but they will be invisible.(bug)\n\n\n\n\nType\n\nCast time\n\n\nAttacking\n\nDisabled\n\n\nAbilities\n\nDisabled\n\n\nMovement\n\nDisabled\n\n\nItems\n\nUsable\n\n Shurelya's Battlesong  Youmuu's Ghostblade  Randuin's Omen\n\n\nDisabled\n\nAll the other item-actives are disabled\n\n\nInterrupted by\n\nN/A\n\n\nConsumables\n\nUsable\n\n\nSpells\n\nUsable\n\n Barrier  Clarity  Cleanse  Exhaust  Ghost  Heal  Ignite  Smite  Flash\n\n\nDisabled\n\n Teleport  Recall  Hexflash\n\n\nInterrupted by\n\nN/A\n\n\nInterrupted by\n\nDeath, unless protected by  Resurrection",
           "blurb": null,
           "missileSpeed": null,
           "rechargeRate": null,
@@ -209762,7 +209762,7 @@
           "icon": "https://cdn.communitydragon.org/latest/champion/Nautilus/ability-icon/p",
           "effects": [
             {
-              "description": "Innate: Nautilus' basic attacks are empowered to deal 14 : 128 (based on level) bonus physical damage and root the target for 0.75 : 1.5 (based on level) seconds.",
+              "description": "Innate: Nautilus' basic attacks are empowered to deal 14 : 116 (based on level) bonus physical damage and root the target for 0.75 : 1.5 (based on level) seconds.",
               "leveling": []
             },
             {
@@ -218820,7 +218820,7 @@
           "icon": "https://cdn.communitydragon.org/latest/champion/Nocturne/ability-icon/p",
           "effects": [
             {
-              "description": "Innate: Periodically, Nocturne empowers his next basic attack to slash in a circle, dealing 120% AD physical damage to the target and nearby enemies and healing himself for 13 : 32 (based on level) (+ 30% AP) per enemy hit. Against minions, Umbra Blades' damage to secondary targets and healing are reduced by 50% and it applies on-hit effects to all targets(unexpected) at 100% effectiveness.",
+              "description": "Innate: Periodically, Nocturne empowers his next basic attack to slash in a circle, dealing 120% AD physical damage to the target and nearby enemies and healing himself for 13 : 30 (based on level) (+ 30% AP) per enemy hit. Against minions, Umbra Blades' damage to secondary targets and healing are reduced by 50% and it applies on-hit effects to all targets(unexpected) at 100% effectiveness.",
               "leveling": []
             },
             {
@@ -223212,7 +223212,7 @@
           "icon": "https://cdn.communitydragon.org/latest/champion/Olaf/ability-icon/p",
           "effects": [
             {
-              "description": "Innate: Olaf gains 0% : 100% (based on missing health) of 50% : 107.84% (based on level) bonus attack speed and 8% : 27.67% (based on level) life steal.",
+              "description": "Innate: Olaf gains 0% : 100% (based on missing health) of 50% : 100% (based on level) bonus attack speed and 8% : 25% (based on level) life steal.",
               "leveling": []
             }
           ],
@@ -225400,7 +225400,7 @@
               "leveling": []
             },
             {
-              "description": "Innate: Orianna's basic attacks generate a stack of Clockwork Winding for 4 seconds, refreshing on subsequent attacks and stacking up to 2 times. All stacks are lost when attacking a new enemy.\nClockwork Winding: Orianna's basic attacks are empowered to deal 10 : 54.71 (based on level) (+ 15% AP) bonus magic damage on-hit, increased by[ 15% ][ 1.5 : 8.21 (based on level) (+ 2.25% AP) ]per stack, up to 13 : 71.12 (based on level) (+ 19.5% AP) total bonus magic damage.",
+              "description": "Innate: Orianna's basic attacks generate a stack of Clockwork Winding for 4 seconds, refreshing on subsequent attacks and stacking up to 2 times. All stacks are lost when attacking a new enemy.\nClockwork Winding: Orianna's basic attacks are empowered to deal 10 : 50 (based on level) (+ 15% AP) bonus magic damage on-hit, increased by[ 15% ][ 1.5 : 7.5 (based on level) (+ 2.25% AP) ]per stack, up to 13 : 65 (based on level) (+ 19.5% AP) total bonus magic damage.",
               "leveling": []
             },
             {
@@ -227343,7 +227343,7 @@
               "leveling": []
             },
             {
-              "description": "Innate - Temper: Ornn applies Brittle to enemies hit by Bellows Breath and Call of the Forge God. His basic attacks on-hit against enemies afflicted with Brittle are empowered to knock them back a short distance over 0.4 seconds. Ornn's and allies' immobilizing effects or silences against Brittle enemies will consume the debuff to deal bonus magic damage equal to 9% : 17.94% (based on Ornn's level) of the target's maximum health, capped at 200 : 500 (based on Bellows Breath's rank) against monsters, and cause the crowd control to last 30% longer (if applicable).",
+              "description": "Innate - Temper: Ornn applies Brittle to enemies hit by Bellows Breath and Call of the Forge God. His basic attacks on-hit against enemies afflicted with Brittle are empowered to knock them back a short distance over 0.4 seconds. Ornn's and allies' immobilizing effects or silences against Brittle enemies will consume the debuff to deal bonus magic damage equal to 9% : 17% (based on Ornn's level) of the target's maximum health, capped at 200 : 500 (based on Bellows Breath's rank) against monsters, and cause the crowd control to last 30% longer (if applicable).",
               "leveling": []
             },
             {
@@ -229485,7 +229485,7 @@
               "leveling": []
             },
             {
-              "description": "Mortal Will: Comet Spear deals 20 : 265.88 (based on level) (+ 115% bonus AD) bonus physical damage, affected by the previous damage reductions. Consumes the stacks upon recasting.",
+              "description": "Mortal Will: Comet Spear deals 20 : 240 (based on level) (+ 115% bonus AD) bonus physical damage, affected by the previous damage reductions. Consumes the stacks upon recasting.",
               "leveling": []
             }
           ],
@@ -229619,7 +229619,7 @@
               ]
             },
             {
-              "description": "Mortal Will: Pantheon empowers his next basic attack within 4 seconds to have a 0.375-second cast time and strike the target 3 times over a brief period, dealing 40% : 55% (based on level) AD physical damage per hit, up to 120% : 170.29% (based on level) AD. Each hit is affected by critical strike modifiers and applies on-hit effects.",
+              "description": "Mortal Will: Pantheon empowers his next basic attack within 4 seconds to have a 0.375-second cast time and strike the target 3 times over a brief period, dealing 40% : 55% (based on level) AD physical damage per hit, up to 120% : 165% (based on level) AD. Each hit is affected by critical strike modifiers and applies on-hit effects.",
               "leveling": []
             },
             {
@@ -229749,7 +229749,7 @@
               ]
             },
             {
-              "description": "Mortal Will: After recasting, Pantheon gains 5 : 32.94 (based on level) (+ 2.5% bonus health) bonus armor and bonus magic resistance for 4 seconds as well as 60% bonus movement speed for 1.5 seconds.",
+              "description": "Mortal Will: After recasting, Pantheon gains 5 : 30 (based on level) (+ 2.5% bonus health) bonus armor and bonus magic resistance for 4 seconds as well as 60% bonus movement speed for 1.5 seconds.",
               "leveling": []
             },
             {
@@ -231404,11 +231404,11 @@
           "icon": "https://cdn.communitydragon.org/latest/champion/Poppy/ability-icon/p",
           "effects": [
             {
-              "description": "Innate: Periodically, Poppy's next basic attack on-attack is empowered to throw her buckler, gaining 350 bonus range and dealing 20 : 198.82 (based on level) bonus magic damage. After it hits, the buckler then falls to a location near the target over 1 second, landing and remaining there for up to 4 seconds.",
+              "description": "Innate: Periodically, Poppy's next basic attack on-attack is empowered to throw her buckler, gaining 350 bonus range and dealing 20 : 180 (based on level) bonus magic damage. After it hits, the buckler then falls to a location near the target over 1 second, landing and remaining there for up to 4 seconds.",
               "leveling": []
             },
             {
-              "description": "Poppy can move over the buckler to retrieve it, gaining a shield for 11% : 21.06% (based on level) of her maximum health for 3 seconds. If the buckler kills the target, or if the target is already dead when the buckler hits it, the buckler will bounce back to Poppy instead of falling. Enemy champions can move over the buckler to destroy it.",
+              "description": "Poppy can move over the buckler to retrieve it, gaining a shield for 11% : 20% (based on level) of her maximum health for 3 seconds. If the buckler kills the target, or if the target is already dead when the buckler hits it, the buckler will bounce back to Poppy instead of falling. Enemy champions can move over the buckler to destroy it.",
               "leveling": []
             }
           ],
@@ -231419,11 +231419,9 @@
                 "values": [
                   16,
                   12,
-                  8,
-                  6
+                  8
                 ],
                 "units": [
-                  " (based on level)",
                   " (based on level)",
                   " (based on level)",
                   " (based on level)"
@@ -233745,7 +233743,7 @@
           "projectile": null,
           "onHitEffects": null,
           "occurrence": null,
-          "notes": "Game elements that increase health based on the champion's health (e.g  Overgrowth) will increase the health before getting converted by Gift of the Drowned Ones, thus granting increased bonus AD.\nPyke converts bonus health to bonus AD at a gold efficiency of 93.75%.\n Spirit Visage and  Grievous Wounds take effect after Gift of the Drowned Ones's healing cap.\nPyke's grey health does not have a time limit, and will stay on his health bar until Pyke leaves enemy vision or dies.\nHowever, if his combined current health and grey health would start to exceed 100% of his maximum health, the excess grey health is lost.\nSince Pyke's maximum health cannot be increased, Gift of the Drowned Ones reaches the upper cap of 55% of maximum health at 40.25 : 202.49 (based on level) bonus attack damage.\n Untargetable champions count towards Pyke's modified grey health storing.\nAmount of attack damage granted from list of items that grants health, converted with Gift of the Drowned Ones:\nThis table is automatically generated based on the data from Module:ItemData/data.\n\nItemCostAmountAvailabilityAbyssal Mask Abyssal Mask2650 25Nexus Blitz, Arena, Classic Summoner's Rift 5v5, All Random All MidAnathema's Chains Anathema's Chains2500 46.4ArenaAtma's Reckoning Atma's Reckoning2500 50ARAM: Mayhem, ArenaBami's Cinder Bami's Cinder900 10.7Nexus Blitz, Classic Summoner's Rift 5v5, All Random All MidBandlepipes Bandlepipes2300 14.3Nexus Blitz, Arena, Classic Summoner's Rift 5v5, All Random All MidBlack Cleaver Black Cleaver3000 73.6Nexus Blitz, Arena, Classic Summoner's Rift 5v5, All Random All MidBlack Hole Gauntlet Black Hole Gauntlet0 64.3ArenaBloodletter's Curse Bloodletter's Curse2900 28.6Nexus Blitz, Classic Summoner's Rift 5v5, All Random All MidBloodsong Bloodsong400 14.3Classic Summoner's Rift 5v5Bounty of Worlds Bounty of Worlds400 14.3Classic Summoner's Rift 5v5Catalyst of Aeons Catalyst of Aeons1300 21.4Nexus Blitz, Classic Summoner's Rift 5v5, All Random All MidCelestial Opposition Celestial Opposition400 14.3Classic Summoner's Rift 5v5Chempunk Chainsword Chempunk Chainsword3000 77.1Nexus Blitz, Arena, Classic Summoner's Rift 5v5, All Random All MidCloak of Starry Night Cloak of Starry Night0 21.4ArenaCosmic Drive Cosmic Drive3000 25Nexus Blitz, Arena, Classic Summoner's Rift 5v5, All Random All MidCrown of the Shattered Queen Crown of the Shattered Queen0 25ArenaCrystalline Bracer Crystalline Bracer800 14.3Nexus Blitz, Classic Summoner's Rift 5v5, All Random All MidDark Seal Dark Seal350 3.6Classic Summoner's Rift 5v5Dead Man's Plate Dead Man's Plate2900 25Nexus Blitz, Arena, Classic Summoner's Rift 5v5, All Random All MidDemonic Embrace Demonic Embrace0 50ArenaDiadem of Songs Diadem of Songs2250 14.3Nexus Blitz, Arena, Classic Summoner's Rift 5v5, All Random All MidDivine Sunderer Divine Sunderer0 80ArenaDoran's Blade Doran's Blade450 15.7Nexus Blitz, Classic Summoner's Rift 5v5Doran's Helm Doran's Helm450 10.7Nexus Blitz, Classic Summoner's Rift 5v5Doran's Ring Doran's Ring400 6.4Nexus Blitz, Classic Summoner's Rift 5v5Doran's Shield Doran's Shield450 7.9Nexus Blitz, Classic Summoner's Rift 5v5Dream Maker Dream Maker400 14.3Classic Summoner's Rift 5v5Dusk and Dawn Dusk and Dawn3100 21.4Nexus Blitz, Arena, Classic Summoner's Rift 5v5, All Random All MidEchoes of Helia Echoes of Helia2200 14.3Nexus Blitz, Arena, Classic Summoner's Rift 5v5, All Random All MidEdge of Night Edge of Night3000 67.9Nexus Blitz, Arena, Classic Summoner's Rift 5v5, All Random All MidEverfrost Everfrost0 17.9ArenaExperimental Hexplate Experimental Hexplate3000 72.1Nexus Blitz, Arena, Classic Summoner's Rift 5v5, All Random All MidFimbulwinter Fimbulwinter2400 39.3Nexus Blitz, Arena, Classic Summoner's Rift 5v5, All Random All MidFlesheater Flesheater0 35.7ArenaForce of Entropy Force of Entropy0 64.3ArenaForce of Nature Force of Nature2800 28.6Nexus Blitz, Arena, Classic Summoner's Rift 5v5, All Random All MidGiant's Belt Giant's Belt900 25Nexus Blitz, Classic Summoner's Rift 5v5, All Random All MidGoredrinker Goredrinker0 83.6ArenaGuardian's Blade Guardian's Blade950 40.7Arena, All Random All MidGuardian's Hammer Guardian's Hammer950 35.7Arena, All Random All MidGuardian's Horn Guardian's Horn950 10.7Arena, All Random All MidGuardian's Orb Guardian's Orb950 10.7Arena, All Random All MidGuardian's Shroud Guardian's Shroud500 21.4ArenaHaunting Guise Haunting Guise1300 14.3Nexus Blitz, Classic Summoner's Rift 5v5, All Random All MidHeartsteel Heartsteel3000 64.3Nexus Blitz, Arena, Classic Summoner's Rift 5v5, All Random All MidHexbolt Companion Hexbolt Companion0 35.7ArenaHextech Rocketbelt Hextech Rocketbelt2650 25Nexus Blitz, Arena, Classic Summoner's Rift 5v5, All Random All MidHollow Radiance Hollow Radiance2800 28.6Nexus Blitz, Arena, Classic Summoner's Rift 5v5, All Random All MidHullbreaker Hullbreaker3000 75.7Nexus Blitz, Arena, Classic Summoner's Rift 5v5, All Random All MidIceborn Gauntlet Iceborn Gauntlet2900 21.4Nexus Blitz, Arena, Classic Summoner's Rift 5v5, All Random All MidInnervating Locket Innervating Locket0 14.3ArenaJak'Sho, The Protean Jak'Sho, The Protean3200 25Nexus Blitz, Arena, Classic Summoner's Rift 5v5, All Random All MidKaenic Rookern Kaenic Rookern2900 28.6Nexus Blitz, Arena, Classic Summoner's Rift 5v5, All Random All MidKindlegem Kindlegem800 14.3Nexus Blitz, Classic Summoner's Rift 5v5, All Random All MidKinkou Jitte Kinkou Jitte0 28.6ArenaKnight's Vow Knight's Vow2300 14.3Nexus Blitz, Arena, Classic Summoner's Rift 5v5, All Random All MidLiandry's Torment Liandry's Torment3000 21.4Nexus Blitz, Arena, Classic Summoner's Rift 5v5, All Random All MidLightning Rod Lightning Rod0 35.7ArenaLocket of the Iron Solari Locket of the Iron Solari2200 14.3Nexus Blitz, Arena, Classic Summoner's Rift 5v5, All Random All MidMejai's Soulstealer Mejai's Soulstealer1500 7.1Classic Summoner's Rift 5v5Mikael's Blessing Mikael's Blessing2300 17.9Nexus Blitz, Arena, Classic Summoner's Rift 5v5, All Random All MidMoonflair Spellblade Moonflair Spellblade0 28.6ArenaMoonstone Renewer Moonstone Renewer2200 14.3Nexus Blitz, Arena, Classic Summoner's Rift 5v5, All Random All MidMorellonomicon Morellonomicon2850 25Nexus Blitz, Arena, Classic Summoner's Rift 5v5, All Random All MidNight Harvester Night Harvester0 21.4ArenaOverlord's Bloodmail Overlord's Bloodmail3300 79.3Nexus Blitz, Arena, Classic Summoner's Rift 5v5, All Random All MidPhage Phage1100 29.3Nexus Blitz, Classic Summoner's Rift 5v5, All Random All MidProtoplasm Harness Protoplasm Harness2600 42.9Nexus Blitz, Arena, Classic Summoner's Rift 5v5, All Random All MidPyromancer's Cloak Pyromancer's Cloak0 28.6ArenaRadiant Virtue Radiant Virtue0 28.6ArenaRanduin's Omen Randuin's Omen2700 25Nexus Blitz, Arena, Classic Summoner's Rift 5v5, All Random All MidReality Fracture Reality Fracture0 21.4ArenaRiftmaker Riftmaker3100 25Nexus Blitz, Arena, Classic Summoner's Rift 5v5, All Random All MidRod of Ages Rod of Ages2600 25Nexus Blitz, Arena, Classic Summoner's Rift 5v5, All Random All MidRuby Crystal Ruby Crystal400 10.7Nexus Blitz, Classic Summoner's Rift 5v5, All Random All MidRunic Compass Runic Compass400 4.3Classic Summoner's Rift 5v5Rylai's Crystal Scepter Rylai's Crystal Scepter2600 28.6Nexus Blitz, Arena, Classic Summoner's Rift 5v5, All Random All MidShield of Molten Stone Shield of Molten Stone0 21.4ArenaSolstice Sleigh Solstice Sleigh400 14.3Classic Summoner's Rift 5v5Spear of Shojin Spear of Shojin3100 77.1Nexus Blitz, Arena, Classic Summoner's Rift 5v5, All Random All MidSpectre's Cowl Spectre's Cowl1250 14.3Nexus Blitz, Classic Summoner's Rift 5v5, All Random All MidSpirit Visage Spirit Visage2700 28.6Nexus Blitz, Arena, Classic Summoner's Rift 5v5, All Random All MidSterak's Gage Sterak's Gage3200 28.6Nexus Blitz, Arena, Classic Summoner's Rift 5v5, All Random All MidStridebreaker Stridebreaker3300 72.1Nexus Blitz, Arena, Classic Summoner's Rift 5v5, All Random All MidSundered Sky Sundered Sky3100 68.6Nexus Blitz, Arena, Classic Summoner's Rift 5v5, All Random All MidSunfire Aegis Sunfire Aegis2800 25Nexus Blitz, Arena, Classic Summoner's Rift 5v5, All Random All MidSword of Blossoming Dawn Sword of Blossoming Dawn2500 14.3ARAM: Mayhem, ArenaTalisman of Ascension Talisman of Ascension0 0ArenaThe Golden Spatula The Golden Spatula0 115ARAM: Mayhem, ArenaThornmail Thornmail2450 10.7Nexus Blitz, Arena, Classic Summoner's Rift 5v5, All Random All MidTitanic Hydra Titanic Hydra3300 82.9Nexus Blitz, Arena, Classic Summoner's Rift 5v5, All Random All MidTrinity Force Trinity Force3333 59.8Nexus Blitz, Arena, Classic Summoner's Rift 5v5, All Random All MidTunneler Tunneler1150 32.9Nexus Blitz, Classic Summoner's Rift 5v5, All Random All MidTurbo Chemtank Turbo Chemtank0 42.9ArenaUltra Hydra Ultra Hydra0 271.4ARAM: MayhemUnending Despair Unending Despair2800 28.6Nexus Blitz, Arena, Classic Summoner's Rift 5v5, All Random All MidVoid Immolation Void Immolation0 71.4ARAM: Mayhem, ArenaWarmog's Armor Warmog's Armor3100 71.4Nexus Blitz, Classic Summoner's Rift 5v5, All Random All MidWhispering Circlet Whispering Circlet2250 14.3Nexus Blitz, Arena, Classic Summoner's Rift 5v5, All Random All MidWinged Moonplate Winged Moonplate800 14.3Nexus Blitz, Classic Summoner's Rift 5v5, All Random All MidWinter's Approach Winter's Approach2400 39.3Nexus Blitz, Arena, Classic Summoner's Rift 5v5, All Random All MidZaz'Zak's Realmspike Zaz'Zak's Realmspike400 14.3Classic Summoner's Rift 5v5Zeke's Convergence Zeke's Convergence2200 21.4Nexus Blitz, Arena, Classic Summoner's Rift 5v5, All Random All Mid",
+          "notes": "Game elements that increase health based on the champion's health (e.g  Overgrowth) will increase the health before getting converted by Gift of the Drowned Ones, thus granting increased bonus AD.\nPyke converts bonus health to bonus AD at a gold efficiency of 93.75%.\n Spirit Visage and  Grievous Wounds take effect after Gift of the Drowned Ones's healing cap.\nPyke's grey health does not have a time limit, and will stay on his health bar until Pyke leaves enemy vision or dies.\nHowever, if his combined current health and grey health would start to exceed 100% of his maximum health, the excess grey health is lost.\nSince Pyke's maximum health cannot be increased, Gift of the Drowned Ones reaches the upper cap of 55% of maximum health at 40.25 : 180.5 (based on level) bonus attack damage.\n Untargetable champions count towards Pyke's modified grey health storing.\nAmount of attack damage granted from list of items that grants health, converted with Gift of the Drowned Ones:\nThis table is automatically generated based on the data from Module:ItemData/data.\n\nItemCostAmountAvailabilityAbyssal Mask Abyssal Mask2650 25Nexus Blitz, Arena, Classic Summoner's Rift 5v5, All Random All MidAnathema's Chains Anathema's Chains2500 46.4ArenaAtma's Reckoning Atma's Reckoning2500 50ARAM: Mayhem, ArenaBami's Cinder Bami's Cinder900 10.7Nexus Blitz, Classic Summoner's Rift 5v5, All Random All MidBandlepipes Bandlepipes2300 14.3Nexus Blitz, Arena, Classic Summoner's Rift 5v5, All Random All MidBlack Cleaver Black Cleaver3000 73.6Nexus Blitz, Arena, Classic Summoner's Rift 5v5, All Random All MidBlack Hole Gauntlet Black Hole Gauntlet0 64.3ArenaBloodletter's Curse Bloodletter's Curse2900 28.6Nexus Blitz, Classic Summoner's Rift 5v5, All Random All MidBloodsong Bloodsong400 14.3Classic Summoner's Rift 5v5Bounty of Worlds Bounty of Worlds400 14.3Classic Summoner's Rift 5v5Catalyst of Aeons Catalyst of Aeons1300 21.4Nexus Blitz, Classic Summoner's Rift 5v5, All Random All MidCelestial Opposition Celestial Opposition400 14.3Classic Summoner's Rift 5v5Chempunk Chainsword Chempunk Chainsword3000 77.1Nexus Blitz, Arena, Classic Summoner's Rift 5v5, All Random All MidCloak of Starry Night Cloak of Starry Night0 21.4ArenaCosmic Drive Cosmic Drive3000 25Nexus Blitz, Arena, Classic Summoner's Rift 5v5, All Random All MidCrown of the Shattered Queen Crown of the Shattered Queen0 25ArenaCrystalline Bracer Crystalline Bracer800 14.3Nexus Blitz, Classic Summoner's Rift 5v5, All Random All MidDark Seal Dark Seal350 3.6Classic Summoner's Rift 5v5Dead Man's Plate Dead Man's Plate2900 25Nexus Blitz, Arena, Classic Summoner's Rift 5v5, All Random All MidDemonic Embrace Demonic Embrace0 50ArenaDiadem of Songs Diadem of Songs2250 14.3Nexus Blitz, Arena, Classic Summoner's Rift 5v5, All Random All MidDivine Sunderer Divine Sunderer0 80ArenaDoran's Blade Doran's Blade450 15.7Nexus Blitz, Classic Summoner's Rift 5v5Doran's Helm Doran's Helm450 10.7Nexus Blitz, Classic Summoner's Rift 5v5Doran's Ring Doran's Ring400 6.4Nexus Blitz, Classic Summoner's Rift 5v5Doran's Shield Doran's Shield450 7.9Nexus Blitz, Classic Summoner's Rift 5v5Dream Maker Dream Maker400 14.3Classic Summoner's Rift 5v5Dusk and Dawn Dusk and Dawn3100 21.4Nexus Blitz, Arena, Classic Summoner's Rift 5v5, All Random All MidEchoes of Helia Echoes of Helia2200 14.3Nexus Blitz, Arena, Classic Summoner's Rift 5v5, All Random All MidEdge of Night Edge of Night3000 67.9Nexus Blitz, Arena, Classic Summoner's Rift 5v5, All Random All MidEverfrost Everfrost0 17.9ArenaExperimental Hexplate Experimental Hexplate3000 72.1Nexus Blitz, Arena, Classic Summoner's Rift 5v5, All Random All MidFimbulwinter Fimbulwinter2400 39.3Nexus Blitz, Arena, Classic Summoner's Rift 5v5, All Random All MidFlesheater Flesheater0 35.7ArenaForce of Entropy Force of Entropy0 64.3ArenaForce of Nature Force of Nature2800 28.6Nexus Blitz, Arena, Classic Summoner's Rift 5v5, All Random All MidGiant's Belt Giant's Belt900 25Nexus Blitz, Classic Summoner's Rift 5v5, All Random All MidGoredrinker Goredrinker0 83.6ArenaGuardian's Blade Guardian's Blade950 40.7Arena, All Random All MidGuardian's Hammer Guardian's Hammer950 35.7Arena, All Random All MidGuardian's Horn Guardian's Horn950 10.7Arena, All Random All MidGuardian's Orb Guardian's Orb950 10.7Arena, All Random All MidGuardian's Shroud Guardian's Shroud500 21.4ArenaHaunting Guise Haunting Guise1300 14.3Nexus Blitz, Classic Summoner's Rift 5v5, All Random All MidHeartsteel Heartsteel3000 64.3Nexus Blitz, Arena, Classic Summoner's Rift 5v5, All Random All MidHexbolt Companion Hexbolt Companion0 35.7ArenaHextech Rocketbelt Hextech Rocketbelt2650 25Nexus Blitz, Arena, Classic Summoner's Rift 5v5, All Random All MidHollow Radiance Hollow Radiance2800 28.6Nexus Blitz, Arena, Classic Summoner's Rift 5v5, All Random All MidHullbreaker Hullbreaker3000 75.7Nexus Blitz, Arena, Classic Summoner's Rift 5v5, All Random All MidIceborn Gauntlet Iceborn Gauntlet2900 21.4Nexus Blitz, Arena, Classic Summoner's Rift 5v5, All Random All MidInnervating Locket Innervating Locket0 14.3ArenaJak'Sho, The Protean Jak'Sho, The Protean3200 25Nexus Blitz, Arena, Classic Summoner's Rift 5v5, All Random All MidKaenic Rookern Kaenic Rookern2900 28.6Nexus Blitz, Arena, Classic Summoner's Rift 5v5, All Random All MidKindlegem Kindlegem800 14.3Nexus Blitz, Classic Summoner's Rift 5v5, All Random All MidKinkou Jitte Kinkou Jitte0 28.6ArenaKnight's Vow Knight's Vow2300 14.3Nexus Blitz, Arena, Classic Summoner's Rift 5v5, All Random All MidLiandry's Torment Liandry's Torment3000 21.4Nexus Blitz, Arena, Classic Summoner's Rift 5v5, All Random All MidLightning Rod Lightning Rod0 35.7ArenaLocket of the Iron Solari Locket of the Iron Solari2200 14.3Nexus Blitz, Arena, Classic Summoner's Rift 5v5, All Random All MidMejai's Soulstealer Mejai's Soulstealer1500 7.1Classic Summoner's Rift 5v5Mikael's Blessing Mikael's Blessing2300 17.9Nexus Blitz, Arena, Classic Summoner's Rift 5v5, All Random All MidMoonflair Spellblade Moonflair Spellblade0 28.6ArenaMoonstone Renewer Moonstone Renewer2200 14.3Nexus Blitz, Arena, Classic Summoner's Rift 5v5, All Random All MidMorellonomicon Morellonomicon2850 25Nexus Blitz, Arena, Classic Summoner's Rift 5v5, All Random All MidNight Harvester Night Harvester0 21.4ArenaOverlord's Bloodmail Overlord's Bloodmail3300 79.3Nexus Blitz, Arena, Classic Summoner's Rift 5v5, All Random All MidPhage Phage1100 29.3Nexus Blitz, Classic Summoner's Rift 5v5, All Random All MidProtoplasm Harness Protoplasm Harness2600 42.9Nexus Blitz, Arena, Classic Summoner's Rift 5v5, All Random All MidPyromancer's Cloak Pyromancer's Cloak0 28.6ArenaRadiant Virtue Radiant Virtue0 28.6ArenaRanduin's Omen Randuin's Omen2700 25Nexus Blitz, Arena, Classic Summoner's Rift 5v5, All Random All MidReality Fracture Reality Fracture0 21.4ArenaRiftmaker Riftmaker3100 25Nexus Blitz, Arena, Classic Summoner's Rift 5v5, All Random All MidRod of Ages Rod of Ages2600 25Nexus Blitz, Arena, Classic Summoner's Rift 5v5, All Random All MidRuby Crystal Ruby Crystal400 10.7Nexus Blitz, Classic Summoner's Rift 5v5, All Random All MidRunic Compass Runic Compass400 4.3Classic Summoner's Rift 5v5Rylai's Crystal Scepter Rylai's Crystal Scepter2600 28.6Nexus Blitz, Arena, Classic Summoner's Rift 5v5, All Random All MidShield of Molten Stone Shield of Molten Stone0 21.4ArenaSolstice Sleigh Solstice Sleigh400 14.3Classic Summoner's Rift 5v5Spear of Shojin Spear of Shojin3100 77.1Nexus Blitz, Arena, Classic Summoner's Rift 5v5, All Random All MidSpectre's Cowl Spectre's Cowl1250 14.3Nexus Blitz, Classic Summoner's Rift 5v5, All Random All MidSpirit Visage Spirit Visage2700 28.6Nexus Blitz, Arena, Classic Summoner's Rift 5v5, All Random All MidSterak's Gage Sterak's Gage3200 28.6Nexus Blitz, Arena, Classic Summoner's Rift 5v5, All Random All MidStridebreaker Stridebreaker3300 72.1Nexus Blitz, Arena, Classic Summoner's Rift 5v5, All Random All MidSundered Sky Sundered Sky3100 68.6Nexus Blitz, Arena, Classic Summoner's Rift 5v5, All Random All MidSunfire Aegis Sunfire Aegis2800 25Nexus Blitz, Arena, Classic Summoner's Rift 5v5, All Random All MidSword of Blossoming Dawn Sword of Blossoming Dawn2500 14.3ARAM: Mayhem, ArenaTalisman of Ascension Talisman of Ascension0 0ArenaThe Golden Spatula The Golden Spatula0 115ARAM: Mayhem, ArenaThornmail Thornmail2450 10.7Nexus Blitz, Arena, Classic Summoner's Rift 5v5, All Random All MidTitanic Hydra Titanic Hydra3300 82.9Nexus Blitz, Arena, Classic Summoner's Rift 5v5, All Random All MidTrinity Force Trinity Force3333 59.8Nexus Blitz, Arena, Classic Summoner's Rift 5v5, All Random All MidTunneler Tunneler1150 32.9Nexus Blitz, Classic Summoner's Rift 5v5, All Random All MidTurbo Chemtank Turbo Chemtank0 42.9ArenaUltra Hydra Ultra Hydra0 271.4ARAM: MayhemUnending Despair Unending Despair2800 28.6Nexus Blitz, Arena, Classic Summoner's Rift 5v5, All Random All MidVoid Immolation Void Immolation0 71.4ARAM: Mayhem, ArenaWarmog's Armor Warmog's Armor3100 71.4Nexus Blitz, Classic Summoner's Rift 5v5, All Random All MidWhispering Circlet Whispering Circlet2250 14.3Nexus Blitz, Arena, Classic Summoner's Rift 5v5, All Random All MidWinged Moonplate Winged Moonplate800 14.3Nexus Blitz, Classic Summoner's Rift 5v5, All Random All MidWinter's Approach Winter's Approach2400 39.3Nexus Blitz, Arena, Classic Summoner's Rift 5v5, All Random All MidZaz'Zak's Realmspike Zaz'Zak's Realmspike400 14.3Classic Summoner's Rift 5v5Zeke's Convergence Zeke's Convergence2200 21.4Nexus Blitz, Arena, Classic Summoner's Rift 5v5, All Random All Mid",
           "blurb": null,
           "missileSpeed": null,
           "rechargeRate": null,
@@ -236374,7 +236372,7 @@
           "icon": "https://cdn.communitydragon.org/latest/champion/Qiyana/ability-icon/p",
           "effects": [
             {
-              "description": "Innate: Qiyana's basic attacks on-hit and basic abilities deal 15 : 91 (based on level) (+ 25% bonus AD) (+ 30% AP) additional physical damage. This effect cannot occur on the same target more than once every few seconds.",
+              "description": "Innate: Qiyana's basic attacks on-hit and basic abilities deal 15 : 83 (based on level) (+ 25% bonus AD) (+ 30% AP) additional physical damage. This effect cannot occur on the same target more than once every few seconds.",
               "leveling": []
             },
             {
@@ -238871,7 +238869,7 @@
               "leveling": []
             },
             {
-              "description": "Quinn's basic attacks on-hit against Harrier targets are empowered to consume the mark to deal 15 : 132.35 (based on level) (+ 40% bonus AD) bonus physical damage.",
+              "description": "Quinn's basic attacks on-hit against Harrier targets are empowered to consume the mark to deal 15 : 120 (based on level) (+ 40% bonus AD) bonus physical damage.",
               "leveling": []
             },
             {
@@ -240486,7 +240484,7 @@
           "icon": "https://cdn.communitydragon.org/latest/champion/Rakan/ability-icon/p",
           "effects": [
             {
-              "description": "Innate: Periodically, Rakan grants himself a shield for 30 : 247.94 (based on level) (+ 95% AP) that lasts until broken. After being out of combat for 5 seconds, any leftover shield will be restored to maximum value.",
+              "description": "Innate: Periodically, Rakan grants himself a shield for 30 : 225 (based on level) (+ 95% AP) that lasts until broken. After being out of combat for 5 seconds, any leftover shield will be restored to maximum value.",
               "leveling": []
             },
             {
@@ -240504,23 +240502,23 @@
               {
                 "values": [
                   40.0,
-                  38.39705882352941,
-                  36.794117647058826,
-                  35.19117647058823,
-                  33.588235294117645,
-                  31.985294117647058,
-                  30.38235294117647,
-                  28.779411764705884,
-                  27.176470588235293,
-                  25.573529411764703,
-                  23.970588235294116,
-                  22.36764705882353,
-                  20.764705882352942,
-                  19.16176470588235,
-                  17.558823529411764,
-                  15.955882352941174,
-                  14.352941176470587,
-                  12.75
+                  38.5,
+                  37.0,
+                  35.5,
+                  34.0,
+                  32.5,
+                  31.0,
+                  29.5,
+                  28.0,
+                  26.5,
+                  25.0,
+                  23.5,
+                  22.0,
+                  20.5,
+                  19.0,
+                  17.5,
+                  16.0,
+                  14.5
                 ],
                 "units": [
                   "",
@@ -240619,7 +240617,7 @@
               ]
             },
             {
-              "description": "If the target was an enemy champion or epic monster, a radius is marked around Rakan. After 3 seconds or if an allied champion enters the radius, Rakan heals himself and nearby allied champions for 40 : 230 (based on level) (+ 55% AP).",
+              "description": "If the target was an enemy champion or epic monster, a radius is marked around Rakan. After 3 seconds or if an allied champion enters the radius, Rakan heals himself and nearby allied champions for 40 : 210 (based on level) (+ 55% AP).",
               "leveling": []
             }
           ],
@@ -242738,7 +242736,7 @@
           "icon": "https://cdn.communitydragon.org/latest/champion/Rammus/ability-icon/q",
           "effects": [
             {
-              "description": "Active: Rammus rolls into an accelerating ball, channeling for up to 6 seconds to gain 25% : 40.83% (based on level) bonus total movement speed per second over the duration, up to a maximum of 150% : 245% (based on level). Powerball can be recast after 1 second within the duration, and does so automatically afterwards or upon casting Defensive Ball Curl.",
+              "description": "Active: Rammus rolls into an accelerating ball, channeling for up to 6 seconds to gain 25% : 39.17% (based on level) bonus total movement speed per second over the duration, up to a maximum of 150% : 235% (based on level). Powerball can be recast after 1 second within the duration, and does so automatically afterwards or upon casting Defensive Ball Curl.",
               "leveling": []
             },
             {
@@ -244481,7 +244479,7 @@
               "leveling": []
             },
             {
-              "description": "When Rek'Sai becomes Burrowed, she consumes her current Fury over 3 seconds to heal for 0% : 100% (based on Fury) of 9% : 21.29% (based on level) maximum health, stopping once fully consumed or she reaches full health. If she starts generating Fury while Burrowed, the consumption occurs after 5 seconds.",
+              "description": "When Rek'Sai becomes Burrowed, she consumes her current Fury over 3 seconds to heal for 0% : 100% (based on Fury) of 9% : 20% (based on level) maximum health, stopping once fully consumed or she reaches full health. If she starts generating Fury while Burrowed, the consumption occurs after 5 seconds.",
               "leveling": []
             }
           ],
@@ -246317,7 +246315,7 @@
               "leveling": []
             },
             {
-              "description": "Break the Mold will reduce the target's armor and magic resistance by a minimum of 1.5 : 3.18 (based on level).",
+              "description": "Break the Mold will reduce the target's armor and magic resistance by a minimum of 1.5 : 3 (based on level).",
               "leveling": []
             }
           ],
@@ -246766,7 +246764,7 @@
               "leveling": []
             },
             {
-              "description": "Additionally, Rell's next basic attack or Shattering Strike within 5 seconds creates an explosion around the target that deals bonus magic damage, capped at 150 : 317.65 (based on level) against monsters and structures.",
+              "description": "Additionally, Rell's next basic attack or Shattering Strike within 5 seconds creates an explosion around the target that deals bonus magic damage, capped at 150 : 300 (based on level) against monsters and structures.",
               "leveling": [
                 {
                   "attribute": "Bonus Magic Damage",
@@ -252341,7 +252339,7 @@
               ]
             },
             {
-              "description": "Ferocity Bonus: Savagery's damage is modified to deal 35 : 260 (based on level) (+ 20% AD) bonus physical damage. In addition to gaining another instance of the base attack speed on-cast, consuming the attack also grants 50% : 107% (based on level) bonus attack speed for 5 seconds.",
+              "description": "Ferocity Bonus: Savagery's damage is modified to deal 35 : 240 (based on level) (+ 20% AD) bonus physical damage. In addition to gaining another instance of the base attack speed on-cast, consuming the attack also grants 50% : 101% (based on level) bonus attack speed for 5 seconds.",
               "leveling": []
             },
             {
@@ -252406,7 +252404,7 @@
               "leveling": []
             },
             {
-              "description": "Active: Rengar roars, dealing magic damage to nearby enemies and 65 : 137.65 (based on level) bonus magic damage to monsters, and consuming his grey health to heal for the consumed amount.",
+              "description": "Active: Rengar roars, dealing magic damage to nearby enemies and 65 : 130 (based on level) bonus magic damage to monsters, and consuming his grey health to heal for the consumed amount.",
               "leveling": [
                 {
                   "attribute": "Magic Damage",
@@ -252448,7 +252446,7 @@
               ]
             },
             {
-              "description": "Ferocity Bonus: Battle Roar's damage is modified to deal 50 : 240 (based on level) (+ 80% AP) magic damage. Rengar cleanses himself from all crowd control.",
+              "description": "Ferocity Bonus: Battle Roar's damage is modified to deal 50 : 220 (based on level) (+ 80% AP) magic damage. Rengar cleanses himself from all crowd control.",
               "leveling": []
             }
           ],
@@ -252568,7 +252566,7 @@
               ]
             },
             {
-              "description": "Ferocity Bonus: Bola Strike's damage is modified to deal 50 : 335 (based on level) (+ 80% bonus AD) physical damage. The target is rooted instead of slowed.",
+              "description": "Ferocity Bonus: Bola Strike's damage is modified to deal 50 : 305 (based on level) (+ 80% bonus AD) physical damage. The target is rooted instead of slowed.",
               "leveling": []
             }
           ],
@@ -254405,7 +254403,7 @@
           "icon": "https://cdn.communitydragon.org/latest/champion/Riven/ability-icon/p",
           "effects": [
             {
-              "description": "Innate: Riven's ability casts generate a stack of Charge for 6 seconds, refreshing on subsequent casts and stacking up to 3 times. Riven's basic attacks on-attack are empowered to each consume a stack on-hit to deal bonus physical damage equal to 30% : 46.76% (based on level) AD, reduced to[ 50% ][ 15% : 23.38% (based on level) AD ]against structures. Against monsters, it also deals 50 additional bonus physical damage.",
+              "description": "Innate: Riven's ability casts generate a stack of Charge for 6 seconds, refreshing on subsequent casts and stacking up to 3 times. Riven's basic attacks on-attack are empowered to each consume a stack on-hit to deal bonus physical damage equal to 30% : 45% (based on level) AD, reduced to[ 50% ][ 15% : 22.5% (based on level) AD ]against structures. Against monsters, it also deals 50 additional bonus physical damage.",
               "leveling": []
             },
             {
@@ -257186,7 +257184,7 @@
               "leveling": []
             },
             {
-              "description": "Overheated: Rumble's mech becomes Overheated, disabling his abilities as his Heat decays back down to 0 over 4 seconds. During this time, he gains 30% : 110.97% (based on level) bonus attack speed and empowers his basic attacks to deal 5 : 44.12 (based on level) (+ 25% AP) (+ 4% of the target's maximum health) bonus magic damage on-hit. The damage based on the target's health ratio is capped at 90 : 188.33 (based on level) against monsters.",
+              "description": "Overheated: Rumble's mech becomes Overheated, disabling his abilities as his Heat decays back down to 0 over 4 seconds. During this time, he gains 30% : 100% (based on level) bonus attack speed and empowers his basic attacks to deal 5 : 40 (based on level) (+ 25% AP) (+ 4% of the target's maximum health) bonus magic damage on-hit. The damage based on the target's health ratio is capped at 90 : 175 (based on level) against monsters.",
               "leveling": []
             }
           ],
@@ -257652,7 +257650,7 @@
               ]
             },
             {
-              "description": "Danger Zone Bonus: Flamespitter's damage is increased by 50%.Flamespitter's total damage based on the target's health is capped at 65 : 336.84 (based on level) against monsters.",
+              "description": "Danger Zone Bonus: Flamespitter's damage is increased by 50%.Flamespitter's total damage based on the target's health is capped at 65 : 300 (based on level) against monsters.",
               "leveling": [
                 {
                   "attribute": "Minimum Enhanced Damage",
@@ -261746,7 +261744,7 @@
               "leveling": []
             },
             {
-              "description": "Innate: Samira's basic attacks against targets within 200 units of her use her blade, becoming non-projectile. Blade attacks, Blade Whirl, Wild Rush, and the slash and explosives of Flair deal 2 : 21 (based on level) (+ 3.5% : 11.32% (based on level) AD) bonus magic damage, increased by 0% : 100% (based on target's missing health), up to 4 : 42 (based on level) (+ 7% : 22.65% (based on level) AD).",
+              "description": "Innate: Samira's basic attacks against targets within 200 units of her use her blade, becoming non-projectile. Blade attacks, Blade Whirl, Wild Rush, and the slash and explosives of Flair deal 2 : 19 (based on level) (+ 3.5% : 10.5% (based on level) AD) bonus magic damage, increased by 0% : 100% (based on target's missing health), up to 4 : 38 (based on level) (+ 7% : 21% (based on level) AD).",
               "leveling": []
             },
             {
@@ -263635,7 +263633,7 @@
               "leveling": []
             },
             {
-              "description": "Innate - Frost Armor: Sejuani gains Frost Armor, which lingers for 3 seconds after taking damage from enemy champions, turrets, or large monsters. She restores it after 12 : 5.29 (based on level) seconds without taking damage from them.",
+              "description": "Innate - Frost Armor: Sejuani gains Frost Armor, which lingers for 3 seconds after taking damage from enemy champions, turrets, or large monsters. She restores it after 12 : 6 (based on level) seconds without taking damage from them.",
               "leveling": []
             },
             {
@@ -268886,7 +268884,7 @@
               "leveling": []
             },
             {
-              "description": "While any amount of Notes are active, Seraphine's next basic attack is empowered to have an uncancellable windup, gain 25 bonus attack range per Note, and on-hit fire all Notes at the target, with each one dealing 4 : 27.47 (based on level) (+ 4% AP) magic damage, reduced by 75% for Notes from allies.",
+              "description": "While any amount of Notes are active, Seraphine's next basic attack is empowered to have an uncancellable windup, gain 25 bonus attack range per Note, and on-hit fire all Notes at the target, with each one dealing 4 : 25 (based on level) (+ 4% AP) magic damage, reduced by 75% for Notes from allies.",
               "leveling": []
             }
           ],
@@ -271615,7 +271613,7 @@
           "icon": "https://cdn.communitydragon.org/latest/champion/Sett/ability-icon/p",
           "effects": [
             {
-              "description": "Innate - Heart of the Half-Beast: Sett regenerates[ an additional 0.075 / 0.25 / 0.5 / 1 / 1.025 / 1.05 (based on level) health every 0.5 seconds per 5% of his missing health. ][ up-to an additional 1.5 / 5 / 10 / 20 / 20.5 / 21 (based on level) health per 0.5 seconds, with the maximum approached as he nears 100% missing health. ]",
+              "description": "Innate - Heart of the Half-Beast: Sett regenerates[ an additional 0.075 / 0.25 / 0.5 / 1 (based on level) health every 0.5 seconds per 5% of his missing health. ][ up-to an additional 1.5 / 5 / 10 / 20 (based on level) health per 0.5 seconds, with the maximum approached as he nears 100% missing health. ]",
               "leveling": []
             },
             {
@@ -271623,7 +271621,7 @@
               "leveling": []
             },
             {
-              "description": "Sett's Right Punch is empowered to gain 50 bonus range (unless Knuckle Down is active), attack at 8 times the Left Punch's attack speed, and deal 5 : 100 (based on level) (+ 55% bonus AD) bonus physical damage.",
+              "description": "Sett's Right Punch is empowered to gain 50 bonus range (unless Knuckle Down is active), attack at 8 times the Left Punch's attack speed, and deal 5 : 90 (based on level) (+ 55% bonus AD) bonus physical damage.",
               "leveling": []
             }
           ],
@@ -271638,7 +271636,7 @@
           "projectile": null,
           "onHitEffects": null,
           "occurrence": null,
-          "notes": "Alternatively, Pit Grit grants Sett 0.75 / 2.5 / 5 / 10 / 10.25 / 10.5 (based on level) bonus health regeneration for every 5% missing health, up to 15 / 50 / 100 / 200 / 205 / 210 (based on level) at the theoretical maximum of 100% missing health.\nThe bonus regeneration is gained smoothly with the missing health fraction of Sett's health bar; that means there are no discrete changes in the regeneration at each 5% missing health threshold. The 5% figure is merely in the tooltip as a guideline for the player's quantitative understanding of the effect.\nThe Right Punch does not grant  bonus attack speed, rather its windup is sped up and fixed at [ 12.5% of a Left Punch's windup time. ][ 800% of a Left Punch's windup speed. ]\nThe windup is still affected by  cripples and attack speed buffs that were not already active for the previous Left Punch's.\nThe bonus physical damage from the Right Punch benefits from  life steal.",
+          "notes": "Alternatively, Pit Grit grants Sett 0.75 / 2.5 / 5 / 10 (based on level) bonus health regeneration for every 5% missing health, up to 15 / 50 / 100 / 200 (based on level) at the theoretical maximum of 100% missing health.\nThe bonus regeneration is gained smoothly with the missing health fraction of Sett's health bar; that means there are no discrete changes in the regeneration at each 5% missing health threshold. The 5% figure is merely in the tooltip as a guideline for the player's quantitative understanding of the effect.\nThe Right Punch does not grant  bonus attack speed, rather its windup is sped up and fixed at [ 12.5% of a Left Punch's windup time. ][ 800% of a Left Punch's windup speed. ]\nThe windup is still affected by  cripples and attack speed buffs that were not already active for the previous Left Punch's.\nThe bonus physical damage from the Right Punch benefits from  life steal.",
           "blurb": "Innate - Heart of the Half-Beast:  Sett  regenerates additional health based on his missing health.",
           "missileSpeed": null,
           "rechargeRate": null,
@@ -274248,7 +274246,7 @@
           "icon": "https://cdn.communitydragon.org/latest/champion/Shaco/ability-icon/p",
           "effects": [
             {
-              "description": "Innate: Shaco's basic attacks are empowered to deal 20 : 36.76 (based on level) (+ 20% bonus AD) bonus physical damage when hitting an enemy from behind. This damage is affected by critical strike modifiers.",
+              "description": "Innate: Shaco's basic attacks are empowered to deal 20 : 35 (based on level) (+ 20% bonus AD) bonus physical damage when hitting an enemy from behind. This damage is affected by critical strike modifiers.",
               "leveling": []
             },
             {
@@ -277161,7 +277159,7 @@
           "icon": "https://cdn.communitydragon.org/latest/champion/Shen/ability-icon/p",
           "effects": [
             {
-              "description": "Innate: After completing an ability's effects, Shen grants himself a shield for 47 : 128.59 (based on level) (+ 13% bonus health) for 2.5 seconds. If Shen affects at least one other champion with an ability, Ki Barrier's cooldown is reduced by 4 : 8.25 (based on level) seconds.",
+              "description": "Innate: After completing an ability's effects, Shen grants himself a shield for 47 : 120 (based on level) (+ 13% bonus health) for 2.5 seconds. If Shen affects at least one other champion with an ability, Ki Barrier's cooldown is reduced by 4 : 8 (based on level) seconds.",
               "leveling": []
             },
             {
@@ -280021,7 +280019,7 @@
               ]
             },
             {
-              "description": "Dragon Form Bonus: If the explosion hits an enemy champion, Shyvana heals herself for 60 : 104.71 (based on level) (+ 4% : 8.47% (based on level) missing health).",
+              "description": "Dragon Form Bonus: If the explosion hits an enemy champion, Shyvana heals herself for 60 : 100 (based on level) (+ 4% : 8% (based on level) missing health).",
               "leveling": []
             }
           ],
@@ -283007,7 +283005,7 @@
           "icon": "https://cdn.communitydragon.org/latest/champion/Sion/ability-icon/p",
           "effects": [
             {
-              "description": "Innate: Upon taking fatal damage, Sion enters stasis for 1.5 seconds to reanimate into a frenzy, restoring 100% of his maximum health but losing 2 : 21 (based on level) health every 0.264 seconds, increasing by[ 70% of the base value ][ 1.4 : 14.7 (based on level) ]per subsequent tick. Sion's health regeneration and any healing (except life steal and omnivamp) he receives during this time is 0% effective.",
+              "description": "Innate: Upon taking fatal damage, Sion enters stasis for 1.5 seconds to reanimate into a frenzy, restoring 100% of his maximum health but losing 2 : 19 (based on level) health every 0.264 seconds, increasing by[ 70% of the base value ][ 1.4 : 13.3 (based on level) ]per subsequent tick. Sion's health regeneration and any healing (except life steal and omnivamp) he receives during this time is 0% effective.",
               "leveling": []
             },
             {
@@ -283030,7 +283028,7 @@
           "projectile": null,
           "onHitEffects": null,
           "occurrence": null,
-          "notes": "Details\n\nSion's death timer starts when he dies and not when Glory in Death ends.\nIf Sion lives longer than what his death timer lasts for, he will not revive until Glory in Death has ended. When it ends, he instantly revives. This may result in some odd interactions and bugs at times.\nThe effect that heals Sion back to full health at the start of Glory in Death cannot be modified by  healing reduction and does not count towards the 'Damage Healed' statistic at the end of game lobby.\nGlory in Death has a capped 60 seconds duration. If the player manages to survive for so long, Sion dies instantly, regardless of his current health.\nThe healing modifier during Glory in Death reduces all incoming healing, with the exception of healing from  life steal and  omnivamp; it does not matter if source of healing is Sion himself or an ally.\nThe  health regeneration modifier during Glory in Death stacks additively with the modifiers of  Spirit Visage's Boundless Vitality and  Immortal Path's Now and Forever, allowing Sion to have more than 0 health regeneration.\nThe fixed attack speed is achieved by lowering and increasing the maximum and minimum attack speed to  1.75, respectively.\nThis also means that it's unaffected by other attack speed modifiers for the duration, such as bonus attack speed or  cripples.\nHowever,  Hail of Blades, which allows for the normal attack speed cap ( 3.0) to be surpassed, will also break this limit. This means that while it is active, Sion may exceed his  1.75 cap, but cannot fall below it.\nWhen  Hail of Blades ends, the attack speed cap will revert to  3.0 and not to  1.75, however Sion still can't fall below  1.75.\nSome item passives do not persist through death and will be lost for the initial few seconds of Glory in Death.\nThe bonus on-hit damage granted by Glory in Death is unaffected by  life steal.\nHowever, it can be applied against structures that are not turrets.(bug)\nThe reduction of damage against structures includes Sion's  basic attacks as well as on-hit effects that can be applied to structures, such as  Demolish,  Titanic Hydra and the magic damage based on AP conversion based on  adaptive force.\nIt even includes  true damage from sources such as  Elixir of Sorcery and  Bastionbreaker.(unexpected)\nSion, during Glory in Death, will not lose health while being carried by  Fate's Call.\nGlory in Death does not trigger on clones of Sion, such as with  Test of Spirit.\nGlory in Death's  untargetability from the  stasis does not  destroy in-flight  projectiles.\nProjectiles created while Sion is in the zombie form will still travel to him even after he dies.\nUpon death, the current cooldowns of Sion's summoner spells are increased to 4 seconds. Afterwards, he is still unable to use them until he respawns.\nHowever, it is possible for another lock-out effect to unlock them when their duration ends (excluding  crowd control with the exception of  stasis).\nAfter Glory in Death ends, the corpse of Sion will retain unit collision despite being dead on the ground.\nBuffs from jungle monsters that Sion acquired during Glory in Death will not be lost when the duration ends. ( Crest of Cinders,  Crest of Insight)\nInteractions & Other\n\nBy surviving for the full duration of 60 seconds, Sion will have suffered 41.8k : 490.9k (based on level) in health costs.\nSion can also heal from  spell vamp, although the stat is currently unobtainable and it would be also unusable during Glory in Death, since there would be no available abilities that would apply it.\nEven though its visuals are present,  Dark Harvest can never be gained from Sion under the effect of Glory in Death.\nAt the start of Glory in Death, Sion's  mana drops to 0, but his  mana regeneration will remain in effect.\nZombie info\nZombie states trigger upon taking  lethal damage.\n Raw damage effects will not prevent zombie states from triggering.\nAll  resurrection effects will take precedence over effects that reanimate as a zombie.\nA champion that enters a zombie state will start their death timer upon triggering the effect.\nMost buffs and debuffs will be lost upon transitioning into a zombie state.\nThose that persist through death, such as  Brand's  Blaze, will remain.\nUndisplayed marker buffs, such as those imposed by  Veigar's  Event Horizon and  Viktor's  Gravity Field to prevent being affected multiple times by the same effect, will be lost.(bug)\nThis does not apply when transitioning from one zombie state to another zombie state.(bug)\nUnits within a zombie state cannot:\nUse  Recall or  Refillable Potion.\nActivate  resurrection effects.\nTake  Dark Passage, Catapult, or  gates.\nInitate the  Rift Herald Rodeo.\nPick up the  Eye of the Herald.\nBe targeted by the following:\n Bailout\n Chronoshift\n Umbral Trespass.\nBe affected by the following:\n Curse of the Black Mist\n Fear Beyond Death's chain missile\n Test of Spirit's initial missile\n Lamb's Respite\n Realm of Death\nFountain health restore",
+          "notes": "Details\n\nSion's death timer starts when he dies and not when Glory in Death ends.\nIf Sion lives longer than what his death timer lasts for, he will not revive until Glory in Death has ended. When it ends, he instantly revives. This may result in some odd interactions and bugs at times.\nThe effect that heals Sion back to full health at the start of Glory in Death cannot be modified by  healing reduction and does not count towards the 'Damage Healed' statistic at the end of game lobby.\nGlory in Death has a capped 60 seconds duration. If the player manages to survive for so long, Sion dies instantly, regardless of his current health.\nThe healing modifier during Glory in Death reduces all incoming healing, with the exception of healing from  life steal and  omnivamp; it does not matter if source of healing is Sion himself or an ally.\nThe  health regeneration modifier during Glory in Death stacks additively with the modifiers of  Spirit Visage's Boundless Vitality and  Immortal Path's Now and Forever, allowing Sion to have more than 0 health regeneration.\nThe fixed attack speed is achieved by lowering and increasing the maximum and minimum attack speed to  1.75, respectively.\nThis also means that it's unaffected by other attack speed modifiers for the duration, such as bonus attack speed or  cripples.\nHowever,  Hail of Blades, which allows for the normal attack speed cap ( 3.0) to be surpassed, will also break this limit. This means that while it is active, Sion may exceed his  1.75 cap, but cannot fall below it.\nWhen  Hail of Blades ends, the attack speed cap will revert to  3.0 and not to  1.75, however Sion still can't fall below  1.75.\nSome item passives do not persist through death and will be lost for the initial few seconds of Glory in Death.\nThe bonus on-hit damage granted by Glory in Death is unaffected by  life steal.\nHowever, it can be applied against structures that are not turrets.(bug)\nThe reduction of damage against structures includes Sion's  basic attacks as well as on-hit effects that can be applied to structures, such as  Demolish,  Titanic Hydra and the magic damage based on AP conversion based on  adaptive force.\nIt even includes  true damage from sources such as  Elixir of Sorcery and  Bastionbreaker.(unexpected)\nSion, during Glory in Death, will not lose health while being carried by  Fate's Call.\nGlory in Death does not trigger on clones of Sion, such as with  Test of Spirit.\nGlory in Death's  untargetability from the  stasis does not  destroy in-flight  projectiles.\nProjectiles created while Sion is in the zombie form will still travel to him even after he dies.\nUpon death, the current cooldowns of Sion's summoner spells are increased to 4 seconds. Afterwards, he is still unable to use them until he respawns.\nHowever, it is possible for another lock-out effect to unlock them when their duration ends (excluding  crowd control with the exception of  stasis).\nAfter Glory in Death ends, the corpse of Sion will retain unit collision despite being dead on the ground.\nBuffs from jungle monsters that Sion acquired during Glory in Death will not be lost when the duration ends. ( Crest of Cinders,  Crest of Insight)\nInteractions & Other\n\nBy surviving for the full duration of 60 seconds, Sion will have suffered 41.8k : 443.7k (based on level) in health costs.\nSion can also heal from  spell vamp, although the stat is currently unobtainable and it would be also unusable during Glory in Death, since there would be no available abilities that would apply it.\nEven though its visuals are present,  Dark Harvest can never be gained from Sion under the effect of Glory in Death.\nAt the start of Glory in Death, Sion's  mana drops to 0, but his  mana regeneration will remain in effect.\nZombie info\nZombie states trigger upon taking  lethal damage.\n Raw damage effects will not prevent zombie states from triggering.\nAll  resurrection effects will take precedence over effects that reanimate as a zombie.\nA champion that enters a zombie state will start their death timer upon triggering the effect.\nMost buffs and debuffs will be lost upon transitioning into a zombie state.\nThose that persist through death, such as  Brand's  Blaze, will remain.\nUndisplayed marker buffs, such as those imposed by  Veigar's  Event Horizon and  Viktor's  Gravity Field to prevent being affected multiple times by the same effect, will be lost.(bug)\nThis does not apply when transitioning from one zombie state to another zombie state.(bug)\nUnits within a zombie state cannot:\nUse  Recall or  Refillable Potion.\nActivate  resurrection effects.\nTake  Dark Passage, Catapult, or  gates.\nInitate the  Rift Herald Rodeo.\nPick up the  Eye of the Herald.\nBe targeted by the following:\n Bailout\n Chronoshift\n Umbral Trespass.\nBe affected by the following:\n Curse of the Black Mist\n Fear Beyond Death's chain missile\n Test of Spirit's initial missile\n Lamb's Respite\n Realm of Death\nFountain health restore",
           "blurb": "Innate: Upon dying,  Sion  reanimates into a frenzy where he is restored to max health that rapidly decays, and reduces incoming  healing.",
           "missileSpeed": null,
           "rechargeRate": null,
@@ -285573,7 +285571,7 @@
           "icon": "https://cdn.communitydragon.org/latest/champion/Sivir/ability-icon/p",
           "effects": [
             {
-              "description": "Innate: Sivir's basic attacks on-attack and ability hits against enemy champions grant her 55 : 75 (based on level) bonus movement speed decaying over 1.5 seconds, refreshing on subsequent hits.",
+              "description": "Innate: Sivir's basic attacks on-attack and ability hits against enemy champions grant her 55 / 60 / 65 / 70 / 75 (based on level) bonus movement speed decaying over 1.5 seconds, refreshing on subsequent hits.",
               "leveling": []
             }
           ],
@@ -291500,7 +291498,7 @@
               "leveling": []
             },
             {
-              "description": "Innate - Power Chord: Sona's basic abilities generate a stack of Power Chord, stacking up to 3 times. At 3 stacks, her next basic attack is empowered to consume them all to have an uncancellable windup, deal 20 : 270 (based on level) (+ 20% AP) bonus magic damage, and apply an additional effect based on the last basic ability she cast:\n Hymn of Valor - Staccato: Bonus damage is modified to 30 : 405 (based on level) (+ 30% AP).\n Aria of Perseverance - Diminuendo: Reduces the target's size by 8% and damage dealt by 25% (+ 4% per 100 AP) for 3 seconds.\n Song of Celerity - Tempo: Slows the target by 50% (+ 4% per 100 AP) for 2 seconds, capped at 99%.",
+              "description": "Innate - Power Chord: Sona's basic abilities generate a stack of Power Chord, stacking up to 3 times. At 3 stacks, her next basic attack is empowered to consume them all to have an uncancellable windup, deal 20 : 240 (based on level) (+ 20% AP) bonus magic damage, and apply an additional effect based on the last basic ability she cast:\n Hymn of Valor - Staccato: Bonus damage is modified to 30 : 360 (based on level) (+ 30% AP).\n Aria of Perseverance - Diminuendo: Reduces the target's size by 8% and damage dealt by 25% (+ 4% per 100 AP) for 3 seconds.\n Song of Celerity - Tempo: Slows the target by 50% (+ 4% per 100 AP) for 2 seconds, capped at 99%.",
               "leveling": []
             },
             {
@@ -301440,7 +301438,7 @@
               "leveling": []
             },
             {
-              "description": "Collecting a Splinter of Wrath from an enemy restores 20 : 239 (based on level) mana. Splinters of Wrath are brought to Syndra from enemies over 0.6 seconds.",
+              "description": "Collecting a Splinter of Wrath from an enemy restores 20 : 199 (based on level) mana. Splinters of Wrath are brought to Syndra from enemies over 0.6 seconds.",
               "leveling": []
             },
             {
@@ -307792,7 +307790,7 @@
               "leveling": []
             },
             {
-              "description": "Talon's next basic attack on-hit against an enemy with 3 Wound stacks is empowered to consume them all to cause the target to bleed, dealing[ 80 : 303.53 (based on level) (+ 210% bonus AD) total physical damage ][ 5 : 18.97 (based on level) (+ 13.125% bonus AD) physical damage every 0.125 seconds ]over 2 seconds. The target cannot gain Wound stacks during this time.",
+              "description": "Talon's next basic attack on-hit against an enemy with 3 Wound stacks is empowered to consume them all to cause the target to bleed, dealing[ 80 : 280 (based on level) (+ 210% bonus AD) total physical damage ][ 5 : 17.5 (based on level) (+ 13.125% bonus AD) physical damage every 0.125 seconds ]over 2 seconds. The target cannot gain Wound stacks during this time.",
               "leveling": []
             }
           ],
@@ -307908,7 +307906,7 @@
               ]
             },
             {
-              "description": "If Noxian Diplomacy kills the target, Talon heals for 9 : 60.41 (based on level) and the ability's cooldown is reduced by 50%.",
+              "description": "If Noxian Diplomacy kills the target, Talon heals for 9 : 55 (based on level) and the ability's cooldown is reduced by 50%.",
               "leveling": []
             },
             {
@@ -310118,7 +310116,7 @@
           "icon": "https://cdn.communitydragon.org/latest/champion/Taric/ability-icon/p",
           "effects": [
             {
-              "description": "Innate: After casting an ability, Taric empowers his next two basic attacks within 5 seconds to each gain 100% total attack speed, deal 25 : 101 (based on level) (+ 15% bonus armor) bonus magic damage on-attack, and reduce the remaining cooldowns of his basic abilities by 1 : 2 (based on ability haste)\nseconds.",
+              "description": "Innate: After casting an ability, Taric empowers his next two basic attacks within 5 seconds to each gain 100% total attack speed, deal 25 : 93 (based on level) (+ 15% bonus armor) bonus magic damage on-attack, and reduce the remaining cooldowns of his basic abilities by 1 : 2 (based on ability haste)\nseconds.",
               "leveling": []
             }
           ],
@@ -319870,7 +319868,7 @@
           "icon": "https://cdn.communitydragon.org/latest/champion/Trundle/ability-icon/p",
           "effects": [
             {
-              "description": "Innate: Whenever a nearby enemy dies, Trundle heals himself for 1.8% : 5.94% (based on level) of their maximum health.",
+              "description": "Innate: Whenever a nearby enemy dies, Trundle heals himself for 1.8% : 5.5% (based on level) of their maximum health.",
               "leveling": []
             }
           ],
@@ -328341,7 +328339,7 @@
               ]
             },
             {
-              "description": "Recast - Awaken: Udyr gains an additional 20% : 75.88% (based on level) bonus attack speed. The empowered attacks deal an additional 2% : 4.24% (based on level) (+ 1.5% per 100 bonus AD) (+ 0.1% per 100 bonus health) of the target's maximum health bonus physical damage if used within 4 seconds. Udyr's next two basic attacks on-hit in any Stance within 4 seconds are each empowered to strike with lightning[ 6 times over 1 second, ][ every 0.2 seconds over 1 second, ]dealing bonus magic damage equal to 1.5% : 3.18% (based on level) (+ 0.6% per 100 AP) of the target's maximum health per hit, chaining to up to 3 nearby visible enemies and being able to hit the same target multiple times, for a total of 9% : 19.06% (based on level) (+ 3.6% per 100 AP) of the target's maximum health. Each lightning strike deals a minimum of 40 : 174.12 (based on level) against minions and is capped at 15 (+ 100% bonus AD) (+ 50% AP) against monsters.",
+              "description": "Recast - Awaken: Udyr gains an additional 20% : 70% (based on level) bonus attack speed. The empowered attacks deal an additional 2% : 4% (based on level) (+ 1.5% per 100 bonus AD) (+ 0.1% per 100 bonus health) of the target's maximum health bonus physical damage if used within 4 seconds. Udyr's next two basic attacks on-hit in any Stance within 4 seconds are each empowered to strike with lightning[ 6 times over 1 second, ][ every 0.2 seconds over 1 second, ]dealing bonus magic damage equal to 1.5% : 3% (based on level) (+ 0.6% per 100 AP) of the target's maximum health per hit, chaining to up to 3 nearby visible enemies and being able to hit the same target multiple times, for a total of 9% : 18% (based on level) (+ 3.6% per 100 AP) of the target's maximum health. Each lightning strike deals a minimum of 40 : 160 (based on level) against minions and is capped at 15 (+ 100% bonus AD) (+ 50% AP) against monsters.",
               "leveling": []
             }
           ],
@@ -328399,7 +328397,7 @@
           "projectile": "TRUE",
           "onHitEffects": null,
           "occurrence": null,
-          "notes": "Deals  spell damage to the primary target and applies  area damage on the lightning strikes.\nIf you have  Dusk and Dawn equipped, the second empowered attack loses it's damage type and is counted as an  on-hit effect.(unexpected)\nEach empowered attack is considered to belong to its own cast instance.\nApplies 1 stack to  Spear of Shojin while the temporary buff is ticking, but it applies 2 stacks while the permanent buff remains (after the temporary one has run out). (bug)\nAdditionally, while both buffs are active, the second empowered attack has a chance to cause this as well. (bug)\nThe lightning strikes can deal up to 9% : 19.06% (based on level) (+ 4.8% per 100 AP) of the target's maximum health bonus magic damage per empowered basic attack against an isolated target.\nIf both empowered attacks are used on the same isolated target, the lightning strikes can deal up to 18% : 38.12% (based on level) (+ 9.6% per 100 AP) of the target's maximum health bonus magic damage.\nThe lightning strikes from two separate empowered attacks can overlap with each other on the same target for additional damage.\n Spell shield will only block an empowered attack's application of the lightning strikes.\nThe empowered attacks will not trigger nor be consumed if they hit a structure or ward or are parried.",
+          "notes": "Deals  spell damage to the primary target and applies  area damage on the lightning strikes.\nIf you have  Dusk and Dawn equipped, the second empowered attack loses it's damage type and is counted as an  on-hit effect.(unexpected)\nEach empowered attack is considered to belong to its own cast instance.\nApplies 1 stack to  Spear of Shojin while the temporary buff is ticking, but it applies 2 stacks while the permanent buff remains (after the temporary one has run out). (bug)\nAdditionally, while both buffs are active, the second empowered attack has a chance to cause this as well. (bug)\nThe lightning strikes can deal up to 9% : 18% (based on level) (+ 4.8% per 100 AP) of the target's maximum health bonus magic damage per empowered basic attack against an isolated target.\nIf both empowered attacks are used on the same isolated target, the lightning strikes can deal up to 18% : 36% (based on level) (+ 9.6% per 100 AP) of the target's maximum health bonus magic damage.\nThe lightning strikes from two separate empowered attacks can overlap with each other on the same target for additional damage.\n Spell shield will only block an empowered attack's application of the lightning strikes.\nThe empowered attacks will not trigger nor be consumed if they hit a structure or ward or are parried.",
           "blurb": "Claw Stance:  Udyr first two basic attacks deal bonus physical damage equal to a portion of the target's maximum health. Additionally, he gains  attack speed and bonus on-hit physical damage for a few seconds.",
           "missileSpeed": null,
           "rechargeRate": null,
@@ -328539,23 +328537,23 @@
                     {
                       "values": [
                         20.0,
-                        28.546470588235294,
-                        37.09294117647059,
-                        45.63941176470588,
-                        54.18588235294118,
-                        62.73235294117647,
-                        71.27882352941177,
-                        79.82529411764706,
-                        88.37176470588236,
-                        96.91823529411765,
-                        105.46470588235294,
-                        114.01117647058824,
-                        122.55764705882353,
-                        131.10411764705884,
-                        139.65058823529412,
-                        148.1970588235294,
-                        156.7435294117647,
-                        165.29000000000002
+                        27.647058823529413,
+                        35.294117647058826,
+                        42.94117647058823,
+                        50.58823529411765,
+                        58.23529411764706,
+                        65.88235294117646,
+                        73.52941176470588,
+                        81.1764705882353,
+                        88.82352941176471,
+                        96.47058823529412,
+                        104.11764705882354,
+                        111.76470588235294,
+                        119.41176470588236,
+                        127.05882352941177,
+                        134.7058823529412,
+                        142.3529411764706,
+                        150.0
                       ],
                       "units": [
                         "",
@@ -328658,23 +328656,23 @@
                     {
                       "values": [
                         10.0,
-                        14.273529411764706,
-                        18.54705882352941,
-                        22.820588235294117,
-                        27.094117647058823,
-                        31.36764705882353,
-                        35.641176470588235,
-                        39.91470588235294,
-                        44.188235294117646,
-                        48.46176470588235,
-                        52.73529411764706,
-                        57.008823529411764,
-                        61.28235294117647,
-                        65.55588235294118,
-                        69.82941176470588,
-                        74.10294117647058,
-                        78.37647058823529,
-                        82.65
+                        13.823529411764707,
+                        17.647058823529413,
+                        21.470588235294116,
+                        25.294117647058826,
+                        29.11764705882353,
+                        32.94117647058823,
+                        36.76470588235294,
+                        40.58823529411765,
+                        44.411764705882355,
+                        48.23529411764706,
+                        52.05882352941177,
+                        55.88235294117647,
+                        59.70588235294118,
+                        63.529411764705884,
+                        67.3529411764706,
+                        71.1764705882353,
+                        75.0
                       ],
                       "units": [
                         "",
@@ -328777,23 +328775,23 @@
                     {
                       "values": [
                         0.63,
-                        0.8970588235294118,
-                        1.1641176470588235,
-                        1.4311764705882353,
-                        1.698235294117647,
-                        1.9652941176470589,
-                        2.2323529411764707,
-                        2.4994117647058824,
-                        2.7664705882352942,
-                        3.033529411764706,
-                        3.300588235294118,
-                        3.5676470588235296,
-                        3.8347058823529414,
-                        4.101764705882354,
-                        4.368823529411765,
-                        4.635882352941176,
-                        4.902941176470589,
-                        5.170000000000001
+                        0.8688235294117648,
+                        1.1076470588235294,
+                        1.3464705882352943,
+                        1.585294117647059,
+                        1.8241176470588236,
+                        2.0629411764705883,
+                        2.3017647058823534,
+                        2.540588235294118,
+                        2.7794117647058827,
+                        3.0182352941176473,
+                        3.257058823529412,
+                        3.4958823529411767,
+                        3.7347058823529413,
+                        3.9735294117647064,
+                        4.212352941176471,
+                        4.451176470588236,
+                        4.69
                       ],
                       "units": [
                         "",
@@ -328925,23 +328923,23 @@
               {
                 "values": [
                   40.0,
-                  38.88235294117647,
-                  37.76470588235294,
-                  36.64705882352941,
-                  35.529411764705884,
-                  34.411764705882355,
-                  33.294117647058826,
-                  32.17647058823529,
-                  31.058823529411764,
-                  29.941176470588236,
-                  28.823529411764707,
-                  27.705882352941174,
-                  26.588235294117645,
-                  25.470588235294116,
-                  24.352941176470587,
-                  23.235294117647058,
-                  22.11764705882353,
-                  21.0
+                  39.0,
+                  38.0,
+                  37.0,
+                  36.0,
+                  35.0,
+                  34.0,
+                  33.0,
+                  32.0,
+                  31.0,
+                  30.0,
+                  29.0,
+                  28.0,
+                  27.0,
+                  26.0,
+                  25.0,
+                  24.0,
+                  23.0
                 ],
                 "units": [
                   "",
@@ -329111,7 +329109,7 @@
               ]
             },
             {
-              "description": "Recast - Awaken: Udyr gains 75 bonus attack range and an additional 30% : 41.18% (based on level) (+ 10% per 100 bonus AD) bonus movement speed. He also gains immunity to crowd control for 1.5 seconds.",
+              "description": "Recast - Awaken: Udyr gains 75 bonus attack range and an additional 30% : 40% (based on level) (+ 10% per 100 bonus AD) bonus movement speed. He also gains immunity to crowd control for 1.5 seconds.",
               "leveling": []
             }
           ],
@@ -329120,23 +329118,23 @@
               {
                 "values": [
                   40.0,
-                  38.88235294117647,
-                  37.76470588235294,
-                  36.64705882352941,
-                  35.529411764705884,
-                  34.411764705882355,
-                  33.294117647058826,
-                  32.17647058823529,
-                  31.058823529411764,
-                  29.941176470588236,
-                  28.823529411764707,
-                  27.705882352941174,
-                  26.588235294117645,
-                  25.470588235294116,
-                  24.352941176470587,
-                  23.235294117647058,
-                  22.11764705882353,
-                  21.0
+                  39.0,
+                  38.0,
+                  37.0,
+                  36.0,
+                  35.0,
+                  34.0,
+                  33.0,
+                  32.0,
+                  31.0,
+                  30.0,
+                  29.0,
+                  28.0,
+                  27.0,
+                  26.0,
+                  25.0,
+                  24.0,
+                  23.0
                 ],
                 "units": [
                   "",
@@ -329215,7 +329213,7 @@
           "icon": "https://cdn.communitydragon.org/latest/champion/Udyr/ability-icon/r",
           "effects": [
             {
-              "description": "Active - Stance: Udyr enters Storm Stance, empowering his next two basic attacks on-hit to deal 10 : 43.53 (based on level) (+ 35% AP) magic damage to nearby enemies.",
+              "description": "Active - Stance: Udyr enters Storm Stance, empowering his next two basic attacks on-hit to deal 10 : 40 (based on level) (+ 35% AP) magic damage to nearby enemies.",
               "leveling": []
             },
             {
@@ -329329,7 +329327,7 @@
               ]
             },
             {
-              "description": "Recast - Awaken: Udyr ends the blizzard if it is active and unleashes a glacial storm for 4 seconds that is able to move on its own, as well as causes the empowered attacks to instead deal their damage to enemies within that storm. The storm applies the same effects as the blizzard but deals bonus magic damage equal to[ 1% : 1.84% (based on level) (+ 0.4375% per 100 AP) of the target's maximum health per tick ][ 8% : 14.71% (based on level) (+ 3.5% per 100 AP) of the target's maximum health over the duration ]and slows by an additional 5%. Against monsters, the damage based on the target's health ratio[ has a per tick minimum threshold of 5 : 38.53 (based on level) and is capped at 10 : 54.71 (based on level). ][ over the duration deals a minimum total of 40 : 308.24 (based on level) and maximum of 80 : 437.65 (based on level). ]",
+              "description": "Recast - Awaken: Udyr ends the blizzard if it is active and unleashes a glacial storm for 4 seconds that is able to move on its own, as well as causes the empowered attacks to instead deal their damage to enemies within that storm. The storm applies the same effects as the blizzard but deals bonus magic damage equal to[ 1% : 1.75% (based on level) (+ 0.4375% per 100 AP) of the target's maximum health per tick ][ 8% : 14% (based on level) (+ 3.5% per 100 AP) of the target's maximum health over the duration ]and slows by an additional 5%. Against monsters, the damage based on the target's health ratio[ has a per tick minimum threshold of 5 : 35 (based on level) and is capped at 10 : 50 (based on level). ][ over the duration deals a minimum total of 40 : 280 (based on level) and maximum of 80 : 400 (based on level). ]",
               "leveling": [
                 {
                   "attribute": "Increased Slow",
@@ -329366,23 +329364,23 @@
               {
                 "values": [
                   40.0,
-                  38.88235294117647,
-                  37.76470588235294,
-                  36.64705882352941,
-                  35.529411764705884,
-                  34.411764705882355,
-                  33.294117647058826,
-                  32.17647058823529,
-                  31.058823529411764,
-                  29.941176470588236,
-                  28.823529411764707,
-                  27.705882352941174,
-                  26.588235294117645,
-                  25.470588235294116,
-                  24.352941176470587,
-                  23.235294117647058,
-                  22.11764705882353,
-                  21.0
+                  39.0,
+                  38.0,
+                  37.0,
+                  36.0,
+                  35.0,
+                  34.0,
+                  33.0,
+                  32.0,
+                  31.0,
+                  30.0,
+                  29.0,
+                  28.0,
+                  27.0,
+                  26.0,
+                  25.0,
+                  24.0,
+                  23.0
                 ],
                 "units": [
                   "",
@@ -330047,7 +330045,7 @@
               "leveling": []
             },
             {
-              "description": "Urgot's next basic attack on-hit within the arc of a shotgun will cause it to fire in a cone, dealing 40% : 100% (based on level) AD (+ 2% : 6% (based on level) of target's maximum health) physical damage to enemies hit, capped at 100 : 390.59 (based on level) against monsters.",
+              "description": "Urgot's next basic attack on-hit within the arc of a shotgun will cause it to fire in a cone, dealing 40% : 100% (based on level) AD (+ 2% : 6% (based on level) of target's maximum health) physical damage to enemies hit, capped at 100 : 360 (based on level) against monsters.",
               "leveling": []
             }
           ],
@@ -341748,7 +341746,7 @@
               "leveling": []
             },
             {
-              "description": "Gloom's detonation deals 40 : 162.94 (based on level) (+ 25% AP) bonus magic damage and refunds 25% of Doom's cooldown. Against non-champions, this instead deals 40% / 45% / 50% / 55% / 60% (based on level) damage and refunds 10% of Doom's cooldown.",
+              "description": "Gloom's detonation deals 40 : 150 (based on level) (+ 25% AP) bonus magic damage and refunds 25% of Doom's cooldown. Against non-champions, this instead deals 40% / 45% / 50% / 55% / 60% (based on level) damage and refunds 10% of Doom's cooldown.",
               "leveling": []
             }
           ],
@@ -349347,7 +349345,7 @@
               "leveling": []
             },
             {
-              "description": "Casting Transfusion during the surge consumes all Crimson Rush to deal 85% increased damage and heal Vladimir for an additional 30 : 220 (based on level) (+ 5% (+ 4% per 100 AP) of his missing health). The additional healing is reduced to[ 35% ][ 10.5 : 77 (based on level) (+ 1.75% (+ 1.4% per 100 AP) of his missing health) ]against minions.",
+              "description": "Casting Transfusion during the surge consumes all Crimson Rush to deal 85% increased damage and heal Vladimir for an additional 30 : 200 (based on level) (+ 5% (+ 4% per 100 AP) of his missing health). The additional healing is reduced to[ 35% ][ 10.5 : 70 (based on level) (+ 1.75% (+ 1.4% per 100 AP) of his missing health) ]against minions.",
               "leveling": [
                 {
                   "attribute": "Increased Damage",
@@ -351662,7 +351660,7 @@
               "leveling": []
             },
             {
-              "description": "Lightning Claws: Volibear's claws ignite with lightning, empowering his basic attacks on-hit to deal 11 : 68 (based on level) (+ 20% bonus AD) (+ 45% AP) bonus magic damage to the target and the nearest visible enemy within 450 units of the target, chaining up to 4 subsequent targets.",
+              "description": "Lightning Claws: Volibear's claws ignite with lightning, empowering his basic attacks on-hit to deal 11 : 60 (based on level) (+ 20% bonus AD) (+ 45% AP) bonus magic damage to the target and the nearest visible enemy within 450 units of the target, chaining up to 4 subsequent targets.",
               "leveling": []
             }
           ],
@@ -360373,7 +360371,7 @@
           "icon": "https://cdn.communitydragon.org/latest/champion/Xerath/ability-icon/p",
           "effects": [
             {
-              "description": "Innate: Periodically, Xerath empowers his next basic attack on-hit to restore 30 : 225 (based on level) mana, doubled to 60 : 450 (based on level) against enemy champions.",
+              "description": "Innate: Periodically, Xerath empowers his next basic attack on-hit to restore 30 : 195 (based on level) mana, doubled to 60 : 390 (based on level) against enemy champions.",
               "leveling": []
             },
             {
@@ -364623,7 +364621,7 @@
               "leveling": []
             },
             {
-              "description": "Innate - Resolve: Yasuo generates a stack of Flow for every 59 / 52.5 / 46 (based on level) units he travels by any means. At[ 100 stacks ][ 5900 / 5250 / 4600 (based on level) units traveled ]and upon taking damage from an enemy champion or monster, Yasuo consumes all Flow to grant himself a shield for 125 : 674.46 (based on level) that lasts for 1 second.",
+              "description": "Innate - Resolve: Yasuo generates a stack of Flow for every 59 / 52.5 / 46 (based on level) units he travels by any means. At[ 100 stacks ][ 5900 / 5250 / 4600 (based on level) units traveled ]and upon taking damage from an enemy champion or monster, Yasuo consumes all Flow to grant himself a shield for 125 : 600 (based on level) that lasts for 1 second.",
               "leveling": []
             }
           ],
@@ -364638,7 +364636,7 @@
           "projectile": null,
           "onHitEffects": null,
           "occurrence": null,
-          "notes": "Yasuo gains the shield before the damage instance; the shield will mitigate the damage that triggered it.\nYasuo is able to reach 100% critical strike chance with Way of the Wanderer's multiplier after obtaining a total of  50% critical strike chance.\nYasuo's secondary resource bar will display the amount of shield stored as an equivalent percentage to his Flow stacks. (Each Flow stack will add 1.25 : 6.74 (based on level) to the bar)\nUpon taking damage, the bar will display his current shield strength.",
+          "notes": "Yasuo gains the shield before the damage instance; the shield will mitigate the damage that triggered it.\nYasuo is able to reach 100% critical strike chance with Way of the Wanderer's multiplier after obtaining a total of  50% critical strike chance.\nYasuo's secondary resource bar will display the amount of shield stored as an equivalent percentage to his Flow stacks. (Each Flow stack will add 1.25 : 6 (based on level) to the bar)\nUpon taking damage, the bar will display his current shield strength.",
           "blurb": "Innate - Intent:  Yasuo gains increased  critical strike chance. He also gains  attack damage from excess  critical strike chance. However, his critical strikes deal reduced damage.",
           "missileSpeed": null,
           "rechargeRate": null,
@@ -368146,7 +368144,7 @@
           "icon": "https://cdn.communitydragon.org/latest/champion/Yone/ability-icon/w",
           "effects": [
             {
-              "description": "Active: Yone cleaves with his Azakana Sword in a cone in the target direction, dealing equal parts physical and magic damage to enemies hit. The total mixed damage has a minimum threshold of 40 : 490 (based on level) against minions and a maximum threshold of 150 : 340 (based on level) against monsters.",
+              "description": "Active: Yone cleaves with his Azakana Sword in a cone in the target direction, dealing equal parts physical and magic damage to enemies hit. The total mixed damage has a minimum threshold of 40 : 410 (based on level) against minions and a maximum threshold of 150 : 320 (based on level) against monsters.",
               "leveling": [
                 {
                   "attribute": "Total Mixed Damage",
@@ -368262,7 +368260,7 @@
               ]
             },
             {
-              "description": "If this hits an enemy, Yone grants himself a shield for 40 : 95.88 (based on level) (+ 65% bonus AD) for 1.5 seconds, increased by 100% if it hits a champion and by 50% for each subsequent champion hit.",
+              "description": "If this hits an enemy, Yone grants himself a shield for 40 : 90 (based on level) (+ 65% bonus AD) for 1.5 seconds, increased by 100% if it hits a champion and by 50% for each subsequent champion hit.",
               "leveling": []
             }
           ],
@@ -370880,23 +370878,23 @@
                     {
                       "values": [
                         10.0,
-                        14.0,
-                        18.0,
-                        22.0,
-                        26.0,
-                        30.0,
-                        34.0,
-                        38.0,
-                        42.0,
-                        46.0,
-                        50.0,
-                        54.0,
-                        58.0,
-                        62.0,
-                        66.0,
-                        70.0,
-                        74.0,
-                        78.0
+                        13.411764705882353,
+                        16.823529411764707,
+                        20.235294117647058,
+                        23.647058823529413,
+                        27.058823529411764,
+                        30.470588235294116,
+                        33.88235294117647,
+                        37.294117647058826,
+                        40.705882352941174,
+                        44.11764705882353,
+                        47.529411764705884,
+                        50.94117647058823,
+                        54.35294117647059,
+                        57.76470588235294,
+                        61.17647058823529,
+                        64.58823529411765,
+                        68.0
                       ],
                       "units": [
                         "",
@@ -370943,23 +370941,23 @@
                     {
                       "values": [
                         5.0,
-                        7.0,
-                        9.0,
-                        11.0,
-                        13.0,
-                        15.0,
-                        17.0,
-                        19.0,
-                        21.0,
-                        23.0,
-                        25.0,
-                        27.0,
-                        29.0,
-                        31.0,
-                        33.0,
-                        35.0,
-                        37.0,
-                        39.0
+                        6.705882352941177,
+                        8.411764705882353,
+                        10.117647058823529,
+                        11.823529411764707,
+                        13.529411764705882,
+                        15.235294117647058,
+                        16.941176470588236,
+                        18.647058823529413,
+                        20.352941176470587,
+                        22.058823529411764,
+                        23.764705882352942,
+                        25.470588235294116,
+                        27.176470588235293,
+                        28.88235294117647,
+                        30.588235294117645,
+                        32.294117647058826,
+                        34.0
                       ],
                       "units": [
                         "",
@@ -374816,7 +374814,7 @@
           "icon": "https://cdn.communitydragon.org/latest/champion/Yuumi/ability-icon/p",
           "effects": [
             {
-              "description": "Innate: Periodically, Yuumi's next basic attack against an enemy champion is empowered to have an uncancellable windup, gain 50 bonus range and become non-projectile. Upon hitting them with the basic attack or Prowling Projectile, or upon a Final Chapter hit on ally champions while attached, the buff is consumed to heal her for 20 : 120.59 (based on level) (+ 30% AP). If she is attached to an ally or does so within 4 seconds, they are healed for the same amount.",
+              "description": "Innate: Periodically, Yuumi's next basic attack against an enemy champion is empowered to have an uncancellable windup, gain 50 bonus range and become non-projectile. Upon hitting them with the basic attack or Prowling Projectile, or upon a Final Chapter hit on ally champions while attached, the buff is consumed to heal her for 20 : 110 (based on level) (+ 30% AP). If she is attached to an ally or does so within 4 seconds, they are healed for the same amount.",
               "leveling": []
             },
             {
@@ -377801,7 +377799,7 @@
               "leveling": []
             },
             {
-              "description": "Determination: For each stack, Zaahen gains bonus attack damage equal to 1.5% : 2.95% (based on level) AD. At maximum stacks, Zaahen becomes filled with Determination, causing him to double the bonus to 36% : 70.87% (based on level) AD.Periodically, if Zaahen would take lethal damage while at maximum stacks of Determination, he refreshes its duration and enters resurrection for 4 seconds: becoming invulnerable, untargetable, and unable to act. Additionally, he restores[ 30% / 45% / 60% / 75% (based on level) of his maximum health ][ 0.94% / 1.41% / 1.88% / 2.34% (based on level) of his maximum health every 0.125 seconds ]over the duration. Afterwards, he revives himself and refreshes the duration of Determination.",
+              "description": "Determination: For each stack, Zaahen gains bonus attack damage equal to 1.5% : 2.8% (based on level) AD. At maximum stacks, Zaahen becomes filled with Determination, causing him to double the bonus to 36% : 67.2% (based on level) AD.Periodically, if Zaahen would take lethal damage while at maximum stacks of Determination, he refreshes its duration and enters resurrection for 4 seconds: becoming invulnerable, untargetable, and unable to act. Additionally, he restores[ 30% / 45% / 60% / 75% (based on level) of his maximum health ][ 0.94% / 1.41% / 1.88% / 2.34% (based on level) of his maximum health every 0.125 seconds ]over the duration. Afterwards, he revives himself and refreshes the duration of Determination.",
               "leveling": []
             }
           ],
@@ -379120,7 +379118,7 @@
               "leveling": []
             },
             {
-              "description": "Both Zac and enemy champions can interact with a chunk by being within 50 units of it: an enemy will destroy it, while Zac will consume it to heal for 4% : 8.47% (based on level) of his maximum health.",
+              "description": "Both Zac and enemy champions can interact with a chunk by being within 50 units of it: an enemy will destroy it, while Zac will consume it to heal for 4% : 8% (based on level) of his maximum health.",
               "leveling": []
             },
             {
@@ -383557,11 +383555,11 @@
               "leveling": []
             },
             {
-              "description": "Basic Attack: Zeri zaps the target, dealing 10 : 27.35 (based on level) (+ 3% AP) magic damage, applying spell effects as spell damage, triggering on-cast effects and executing the target if they are below 70 : 170.59 (based on level) (+ 20% AP) health. This cannot critically strike and does not apply nor trigger on-hit and on-attack effects.",
+              "description": "Basic Attack: Zeri zaps the target, dealing 10 : 25 (based on level) (+ 3% AP) magic damage, applying spell effects as spell damage, triggering on-cast effects and executing the target if they are below 70 : 160 (based on level) (+ 20% AP) health. This cannot critically strike and does not apply nor trigger on-hit and on-attack effects.",
               "leveling": []
             },
             {
-              "description": "At full charge, Zeri's next attack is empowered to consume all charge to deal 75 : 170 (based on level) (+ 110% AP) (+ 1% : 12.18% (based on level) of target's maximum health) magic damage. The damage based on the target's health ratio is capped at 300 against monsters.",
+              "description": "At full charge, Zeri's next attack is empowered to consume all charge to deal 75 : 160 (based on level) (+ 110% AP) (+ 1% : 11% (based on level) of target's maximum health) magic damage. The damage based on the target's health ratio is capped at 300 against monsters.",
               "leveling": []
             }
           ],
@@ -385770,7 +385768,7 @@
           "icon": "https://cdn.communitydragon.org/latest/champion/Ziggs/ability-icon/p",
           "effects": [
             {
-              "description": "Innate: Periodically, Ziggs empowers his next basic attack to deal 20 : 184 (based on level) (+ 50% AP) bonus magic damage,[ increased by 75% against structures. ][ increased to 35 : 322 (based on level) (+ 87.5% AP) against structures. ]",
+              "description": "Innate: Periodically, Ziggs empowers his next basic attack to deal 20 : 160 (based on level) (+ 50% AP) bonus magic damage,[ increased by 75% against structures. ][ increased to 35 : 280 (based on level) (+ 87.5% AP) against structures. ]",
               "leveling": []
             },
             {
@@ -389455,7 +389453,7 @@
           "icon": "https://cdn.communitydragon.org/latest/champion/Zoe/ability-icon/p",
           "effects": [
             {
-              "description": "Innate: After casting an ability, Zoe empowers her next basic attack or Spell Thief bolt within 5 seconds to become non-projectile and deal 16 : 150 (based on level) (+ 20% AP) bonus magic damage.",
+              "description": "Innate: After casting an ability, Zoe empowers her next basic attack or Spell Thief bolt within 5 seconds to become non-projectile and deal 16 : 130 (based on level) (+ 20% AP) bonus magic damage.",
               "leveling": []
             }
           ],
@@ -389500,23 +389498,23 @@
                     {
                       "values": [
                         2.0,
-                        5.294117647058823,
-                        8.588235294117647,
-                        11.882352941176471,
-                        15.176470588235293,
-                        18.470588235294116,
+                        4.8235294117647065,
+                        7.647058823529412,
+                        10.470588235294118,
+                        13.294117647058824,
+                        16.11764705882353,
+                        18.941176470588236,
                         21.764705882352942,
-                        25.058823529411764,
-                        28.352941176470587,
-                        31.64705882352941,
-                        34.94117647058823,
-                        38.23529411764706,
+                        24.58823529411765,
+                        27.411764705882355,
+                        30.23529411764706,
+                        33.05882352941177,
+                        35.88235294117647,
+                        38.70588235294118,
                         41.529411764705884,
-                        44.8235294117647,
-                        48.11764705882353,
-                        51.41176470588235,
-                        54.705882352941174,
-                        58.0
+                        44.352941176470594,
+                        47.1764705882353,
+                        50.0
                       ],
                       "units": [
                         "",
@@ -389579,23 +389577,23 @@
                     {
                       "values": [
                         5.0,
-                        13.235294117647058,
-                        21.470588235294116,
-                        29.705882352941174,
-                        37.94117647058823,
-                        46.17647058823529,
+                        12.058823529411764,
+                        19.11764705882353,
+                        26.176470588235293,
+                        33.23529411764706,
+                        40.294117647058826,
+                        47.35294117647059,
                         54.41176470588235,
-                        62.647058823529406,
-                        70.88235294117646,
-                        79.11764705882352,
-                        87.35294117647058,
-                        95.58823529411764,
+                        61.470588235294116,
+                        68.52941176470588,
+                        75.58823529411765,
+                        82.6470588235294,
+                        89.70588235294117,
+                        96.76470588235294,
                         103.8235294117647,
-                        112.05882352941175,
-                        120.29411764705881,
-                        128.52941176470586,
-                        136.76470588235293,
-                        145.0
+                        110.88235294117646,
+                        117.94117647058823,
+                        125.0
                       ],
                       "units": [
                         "",
@@ -391802,23 +391800,23 @@
               {
                 "values": [
                   13.6,
-                  13.300588235294118,
-                  13.001176470588234,
-                  12.701764705882352,
-                  12.40235294117647,
-                  12.102941176470589,
-                  11.803529411764705,
-                  11.504117647058823,
-                  11.204705882352942,
-                  10.90529411764706,
-                  10.605882352941176,
-                  10.306470588235294,
-                  10.007058823529412,
-                  9.707647058823529,
-                  9.408235294117647,
-                  9.108823529411765,
-                  8.809411764705882,
-                  8.51
+                  13.33235294117647,
+                  13.064705882352941,
+                  12.797058823529412,
+                  12.529411764705882,
+                  12.261764705882353,
+                  11.994117647058824,
+                  11.726470588235294,
+                  11.458823529411765,
+                  11.191176470588236,
+                  10.923529411764706,
+                  10.655882352941177,
+                  10.388235294117647,
+                  10.120588235294118,
+                  9.852941176470589,
+                  9.58529411764706,
+                  9.31764705882353,
+                  9.05
                 ],
                 "units": [
                   "",
