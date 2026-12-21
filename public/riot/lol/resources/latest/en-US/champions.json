@@ -58278,7 +58278,7 @@
         "name": "Divine God-King",
         "id": 122064,
         "isBase": false,
-        "availability": "Rare",
+        "availability": "Limited",
         "formatName": "Divine God-King",
         "lootEligible": true,
         "cost": "Special",
@@ -90989,7 +90989,7 @@
         "name": "Fallen God-King",
         "id": 86044,
         "isBase": false,
-        "availability": "Rare",
+        "availability": "Limited",
         "formatName": "Fallen God-King",
         "lootEligible": true,
         "cost": "Special",
@@ -164622,7 +164622,7 @@
         "name": "Divine Heavenscale",
         "id": 64052,
         "isBase": false,
-        "availability": "Rare",
+        "availability": "Limited",
         "formatName": "Divine Heavenscale",
         "lootEligible": false,
         "cost": "Special",
@@ -197076,12 +197076,12 @@
         "name": "MVP T1",
         "id": 21069,
         "isBase": false,
-        "availability": "Rare",
+        "availability": "Limited",
         "formatName": "MVP T1",
-        "lootEligible": true,
-        "cost": "Special",
+        "lootEligible": false,
+        "cost": 1820,
         "sale": 0,
-        "distribution": "150 Mythic Essence",
+        "distribution": null,
         "rarity": "Mythic",
         "chromas": [
           {
@@ -197224,7 +197224,7 @@
         "newEffects": true,
         "newAnimations": true,
         "newRecall": true,
-        "newVoice": false,
+        "newVoice": true,
         "newQuotes": false,
         "voiceActor": [
           "Laura Bailey"
@@ -241995,7 +241995,7 @@
         "name": "Redeemed Star Guardian",
         "id": 497036,
         "isBase": false,
-        "availability": "Legacy",
+        "availability": "Limited",
         "formatName": "Redeemed Star Guardian",
         "lootEligible": true,
         "cost": 1820,
@@ -283205,18 +283205,18 @@
               "leveling": []
             },
             {
-              "description": "Recast: Sion flails his axe in the direction he targeted at the time of cast, dealing physical damage to enemies hit and slowing them by 50% for 0.25 seconds. Decimating Smash deals 165% damage against monsters and 60% damage against minions.",
+              "description": "Recast: Sion flails his axe in the direction he targeted at the time of cast, dealing physical damage to enemies hit and slowing them by 50% for 0.25 seconds. Decimating Smash deals 125% damage against monsters and 60% damage against minions.",
               "leveling": [
                 {
                   "attribute": "Minimum Monster Damage",
                   "modifiers": [
                     {
                       "values": [
-                        49.5,
-                        74.25,
-                        99,
-                        123.75,
-                        148.5
+                        37.5,
+                        56.25,
+                        75,
+                        93.75,
+                        112.5
                       ],
                       "units": [
                         "",
@@ -283228,11 +283228,11 @@
                     },
                     {
                       "values": [
-                        66,
-                        82.5,
-                        99,
-                        115.5,
-                        132
+                        50,
+                        62.5,
+                        75,
+                        87.5,
+                        100
                       ],
                       "units": [
                         "% AD",
@@ -283249,11 +283249,11 @@
                   "modifiers": [
                     {
                       "values": [
-                        148.5,
-                        255.75,
-                        363,
-                        470.25,
-                        577.5
+                        112.5,
+                        193.75,
+                        275,
+                        356.25,
+                        437.5
                       ],
                       "units": [
                         "",
@@ -283265,11 +283265,11 @@
                     },
                     {
                       "values": [
-                        198,
-                        247.5,
-                        297,
-                        346.5,
-                        396
+                        150,
+                        187.5,
+                        225,
+                        262.5,
+                        300
                       ],
                       "units": [
                         "% AD",
@@ -283412,7 +283412,7 @@
           "projectile": "FALSE",
           "onHitEffects": null,
           "occurrence": null,
-          "notes": "For the target to be hit, their center needs to be inside the red or blue areas (based on charge time), and their edge must hit the yellow part of the cone. If their edge also hits the white part of the cone they will be excluded from being hit. Cone is at 16 degrees and starts 800 range behind Sion's center. White cone has a radius of 720, while yellow cone has a radius of 1550. Blue area has the radius of 855 units\nSion himself remains  locked out of all actions for 0.25 seconds when releasing Decimating Smash.\n Soul Furnace can be cast during this time, but  Roar of the Slayer and  Unstoppable Onslaught cannot and neither will they be buffered.\n Displacement immunity will also resist the application of the  stun.\nSince the  stun duration is longer than the  airborne duration, and both start at the same time,  Tenacity is still fully effective against Decimating Smash up to a cap.\nThis virtual cap is 60%-55.5%  Tenacity based on channel time beyond 1 second. Every value below this cap will lower the CC duration with no diminished returns.\nA flash of the axe and change in brightness of the indicator on the ground indicates when the 1 second time frame is reached.\nThe damage of Decimating Smash is calculated when it is released. Gaining AD or upgrading the ability during its channel will update the damage of the coming hit.\nEven though the cooldown starts when the ability is released, it will not be changed by gaining or losing AH, or upgrading the ability, during the cast time.\nThe indicator is visible to the enemy only if they  see Sion himself.\nIf the channel is released before 1 second, enemies may see a particle at the far end of the hitbox, if it itself isn't outside of their  vision.\nIf the channel is released after 1 second, the only remaining indication is the visual effects and audio that plays on any units the spell strikes (these play on-target), provided the enemy does have  vision on those.\nSome CC spells do not interact with the cooldown refund properly(bug):\n Ahri's  Charm,  Nautilus'  Dredge Line and  Zac's  Stretching Strikes will not cause the ability to be placed on the reduced cooldown when interrupted, but on full cooldown instead.\n Gragas'  Body Slam,  Shen's  Shadow Dash and  Vi's  Vault Breaker will set the ability cooldown to 2 seconds, even in a short window after the ability has sucessfully released.\nThere may be more than these examples currently not known. Each of these spells uses  knockdown or  Airborne effects, which may be related. The second list of spells may have the same underlying issue as the first list, but with a bandaid fix that does not work as intended. The cooldown reset triggering when Sion is hit by them during the release winddown suggest they trigger the effect when a certain internal buff is present rather than checking for the channeling time directly.\nForced movement without a  stun component (or the stun being  cleansed previously) will not stop Sion from starting or continuing to channel. Its direction will not change with Sion's travel, however the location will update with him.\nThe location of the indicator updates at the beginning of the ability, at 1 second and at release.\nThe indicator of the ability is slightly shorter at its front than the hitbox of the ability is for  Original Sion,  Mecha Zero Sion and related skins and chromas, while on  Worldbreaker Sion, the indicator is slightly thinner at the front than the hitbox is, instead.\nThe following table refers for interactions while Sion is  channeling:\n\n\nType\n\nCharge channel\n\n\nAttacking\n\nDisabled\n\n\nAbilities\n\n Soul Furnace and its  recast are usable.  Roar of the Slayer and  Unstoppable Onslaught are disabled. This ability recasts to end channel.\n\n\nMovement\n\nDisabled\n\n\nItems\n\nUsable\n\nN/A\n\n\nDisabled\n\nAll items are disabled\n\n\nInterrupted by\n\nN/A\n\n\nConsumables\n\nDisabled\n\n\nSpells\n\nUsable\n\n Barrier  Clarity  Cleanse  Exhaust  Ghost  Heal  Ignite  Smite\n\n\nDisabled\n\n Flash  Teleport  Recall\n\n\nInterrupted by\n\n Hexflash (Recasts)\n\n\nInterrupted by\n\nDeath Channel-interrupting effects",
+          "notes": "For the target to be hit, their center needs to be inside the red or blue areas (based on charge time), and their edge must hit the yellow part of the cone. If their edge also hits the white part of the cone they will be excluded from being hit. Cone is at 16 degrees and starts 800 range behind Sion's center. White cone has a radius of 720, while yellow cone has a radius of 1550. Blue area has the radius of 855 units\nSion himself remains  locked out of all actions for 0.25 seconds when releasing Decimating Smash.\n Soul Furnace can be cast during this time, but  Roar of the Slayer and  Unstoppable Onslaught cannot and neither will they be buffered.\n Displacement immunity will also resist the application of the  stun.\nSince the  stun duration is longer than the  airborne duration, and both start at the same time,  Tenacity is still fully effective against Decimating Smash up to a cap.\nThis virtual cap is 60%-55.5%  Tenacity based on channel time beyond 1 second. Every value below this cap will lower the CC duration with no diminished returns.\nA flash of the axe and change in brightness of the indicator on the ground indicates when the 1 second time frame is reached.\nThe damage of Decimating Smash is calculated when it is released. Gaining AD or upgrading the ability during its channel will update the damage of the coming hit.\nEven though the cooldown starts when the ability is released, it will not be changed by gaining or losing AH, or upgrading the ability, during the cast time.\nThe indicator is visible to the enemy only if they  see Sion himself.\nIf the channel is released before 1 second, enemies may see a particle at the far end of the hitbox, if it itself isn't outside of their  vision.\nIf the channel is released after 1 second, the only remaining indication is the visual effects and audio that plays on any units the spell strikes (these play on-target), provided the enemy does have  vision on those.\nSome CC spells do not interact with the cooldown refund properly(bug):\n Ahri's  Charm,  Nautilus'  Dredge Line[6] and  Zac's  Stretching Strikes[7] will not cause the ability to be placed on the reduced cooldown when interrupted, but on full cooldown instead.\n Gragas'  Body Slam[8],  Shen's  Shadow Dash[9] and  Vi's  Vault Breaker[10] will set the ability cooldown to 2 seconds, even in a short window after the ability has sucessfully released.\nThere may be more than these examples currently not known. Each of these spells uses  knockdown or  Airborne effects, which may be related. The second list of spells may have the same underlying issue as the first list, but with a bandaid fix that does not work as intended. The cooldown reset triggering when Sion is hit by them during the release winddown suggest they trigger the effect when a certain internal buff is present rather than checking for the channeling time directly.\nForced movement without a  stun component (or the stun being  cleansed previously) will not stop Sion from starting or continuing to channel. Its direction will not change with Sion's travel, however the location will update with him.\nThe location of the indicator updates at the beginning of the ability, at 1 second and at release.\nThe indicator of the ability is slightly shorter at its front than the hitbox of the ability is for  Original Sion,  Mecha Zero Sion and related skins and chromas, while on  Worldbreaker Sion, the indicator is slightly thinner at the front than the hitbox is, instead.\nThe following table refers for interactions while Sion is  channeling:\n\n\nType\n\nCharge channel\n\n\nAttacking\n\nDisabled\n\n\nAbilities\n\n Soul Furnace and its  recast are usable.  Roar of the Slayer and  Unstoppable Onslaught are disabled. This ability recasts to end channel.\n\n\nMovement\n\nDisabled\n\n\nItems\n\nUsable\n\nN/A\n\n\nDisabled\n\nAll items are disabled\n\n\nInterrupted by\n\nN/A\n\n\nConsumables\n\nDisabled\n\n\nSpells\n\nUsable\n\n Barrier  Clarity  Cleanse  Exhaust  Ghost  Heal  Ignite  Smite\n\n\nDisabled\n\n Flash  Teleport  Recall\n\n\nInterrupted by\n\n Hexflash (Recasts)\n\n\nInterrupted by\n\nDeath Channel-interrupting effects",
           "blurb": null,
           "missileSpeed": null,
           "rechargeRate": null,
@@ -359723,7 +359723,7 @@
         "name": "Redeemed Star Guardian",
         "id": 498038,
         "isBase": false,
-        "availability": "Legacy",
+        "availability": "Limited",
         "formatName": "Redeemed Star Guardian",
         "lootEligible": true,
         "cost": 1820,
@@ -367351,7 +367351,7 @@
         "name": "Genesis Nightbringer",
         "id": 157087,
         "isBase": false,
-        "availability": "Rare",
+        "availability": "Limited",
         "formatName": "Genesis Nightbringer",
         "lootEligible": true,
         "cost": "Special",
@@ -370061,7 +370061,7 @@
         "name": "Peacemaker High Noon",
         "id": 777058,
         "isBase": false,
-        "availability": "Rare",
+        "availability": "Limited",
         "formatName": "Peacemaker High Noon",
         "lootEligible": false,
         "cost": "Special",
@@ -370552,7 +370552,10 @@
         "voiceActor": [
           "Noshir Dalal"
         ],
-        "splashArtist": []
+        "splashArtist": [
+          "Jiunn Kuo",
+          "Kudos Productions"
+        ]
       }
     ]
   },
