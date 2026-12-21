@@ -212,26 +212,7 @@ class LolWikiDataHandler:
                 return False
 
     def get_champions(self) -> Iterator[Champion]:
-        # Download the page source
-        url = "https://wiki.leagueoflegends.com/en-us/Module:ChampionData/data"
-        html = download_soup(url, self.use_cache)
-        soup = BeautifulSoup(html, "lxml")
-
-        # Pull the relevant champData from the html tags
-        spans = soup.find("pre", {"class": "mw-code mw-script"})
-        start = None
-        spans = spans.text.split("\n")
-
-        for i, span in enumerate(spans):
-            if str(span) == "return {":
-                start = i
-                spans[i] = "{"
-                break
-        spans = spans[start:]
-        spans = strip_lua_comments(spans)
-        spans = "".join(spans)
-        
-        data = lua.decode(spans)
+        data = self._get_wiki_data("Champion")
 
         # Return the champData as a list of Champions
         if self.process_skins:
@@ -820,19 +801,22 @@ class LolWikiDataHandler:
             print(f"Chroma Mismatch: {id} not available in {available}")
 
     def _get_skins(self):
-        # Fetch the Lua source directly instead of relying on the wiki's HTML layout.
-        url = "https://wiki.leagueoflegends.com/en-us/Module:SkinData/data?action=raw"
+        return self._get_wiki_data("Skin")
+
+    @staticmethod
+    def _get_wiki_data(module: str) -> Dict:
+        url = f"https://wiki.leagueoflegends.com/en-us/Module:{module}Data/data?action=raw"
         response = requests.get(url, timeout=30)
         response.raise_for_status()
         source = "\n".join(strip_lua_comments(response.text.splitlines()))
         table = re.match(r"\s*return\s*(\{.*)", source, re.DOTALL)
         if table is None:
-            raise ValueError(f"Expected a Lua skin data table from {url}")
+            raise ValueError(f"Expected a Lua {module.lower()} data table from {url}")
 
-        skin_data = lua.decode(table.group(1))
-        if not isinstance(skin_data, dict) or not skin_data:
-            raise ValueError(f"Expected a non-empty Lua skin data table from {url}")
-        return skin_data
+        data = lua.decode(table.group(1))
+        if not isinstance(data, dict) or not data:
+            raise ValueError(f"Expected a non-empty Lua {module.lower()} data table from {url}")
+        return data
 
     def _get_skin_path(self, path):
         if "/assets/ASSETS" in path:
