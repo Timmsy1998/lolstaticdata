@@ -252244,7 +252244,7 @@
           "icon": "https://cdn.communitydragon.org/latest/champion/Rengar/ability-icon/p",
           "effects": [
             {
-              "description": "Innate: Upon casting a basic ability or using Savagery's first attack, Rengar generates a stack of Ferocity for 1 second, stacking up 4 times but not refreshing on subsequent triggers (unexpected). Generated Ferocity is prevented from expiring for 10 seconds after dealing damage, excluding periodic or proc damage, or upon taking any damage.At maximum stacks, his next basic ability consumes them all to become empowered with an additional effect and grant him an additional cast along with 30% / 40% / 50% (based on level) bonus movement speed for 1.5 seconds.",
+              "description": "Innate: Upon casting a basic ability or using Savagery's first attack, Rengar generates a stack of Ferocity for 1 second, stacking up to 4 times but not refreshing on subsequent triggers (unexpected). Generated Ferocity is prevented from expiring for 10 seconds after dealing damage, excluding periodic or proc damage, or upon taking any damage.At maximum stacks, his next basic ability consumes them all to become empowered with an additional effect and grant him an additional cast along with 30% / 40% / 50% (based on level) bonus movement speed for 1.5 seconds.",
               "leveling": []
             },
             {
@@ -274439,7 +274439,7 @@
               "leveling": []
             },
             {
-              "description": "The box will spring out upon enemy contact, fearing nearby enemies for a duration, modified to 2.2 seconds against non-champions, and rooting them for a duration, modified to a 1 second root against non-champions. After a 0.15-second delay of the box's activation, enemies hit also have their movement speed reduced. Enemy champions have their movement speed set to a static 100, while non-champions are set to a static 60. The movement speed reduction lasts for the same duration as the fear plus 0.3 seconds.",
+              "description": "The box will spring out upon enemy contact, fearing and rooting nearby enemies for a duration. The fear and root duration against non-champions are modified to 2.2 seconds and 1 second, respectively. After a 0.15-second delay of the box's activation, enemies hit also have their movement speed reduced. Enemy champions have their movement speed set to a static 100, while non-champions are set to a static 60. The movement speed reduction lasts for the same duration as the fear plus 0.3 seconds.",
               "leveling": [
                 {
                   "attribute": "Fear Duration",
@@ -274999,7 +274999,7 @@
               "leveling": []
             },
             {
-              "description": "The clone will explode upon dying or expiring to deal magic damage to nearby enemies and deploy three mini-boxes that activate instantly, fearing nearby enemies for 1 second, increased to 2.2 seconds against non-champions, and rooting them for 0.5 seconds, increased to 0.6 seconds against monsters and 1 second against minions. After a 0.15-second delay of the boxes' activation, enemies hit also have their movement speed reduced. Enemy champions have their movement speed set to a static 100, while non-champions are set to a static 60. The movement speed reduction lasts for the same duration as the fear plus 0.3 seconds.",
+              "description": "The clone will explode upon dying or expiring to deal magic damage to nearby enemies and deploy three mini-boxes that activate instantly, fearing nearby enemies for 1 second, increased to 2.2 seconds against non-champions, and rooting them for 0.5 seconds. The root duration against minions and monsters is increased to 1 second and 0.6 seconds, respectively. After a 0.15-second delay of the boxes' activation, enemies hit also have their movement speed reduced for 1.3 seconds. Enemy champions have their movement speed set to a static 100, while non-champions are set to a static 60.",
               "leveling": [
                 {
                   "attribute": "Magic Damage",
@@ -346130,7 +346130,7 @@
           "projectile": null,
           "onHitEffects": null,
           "occurrence": null,
-          "notes": "Heartbreaker will cast at the edge of its range if the target location is further beyond.\nHeartbreaker will cast at maximum range from the end of  Spectral Maw's dash if it is cast during the dash.\nThe knockback speed is 1000 units per second. The airborne is removed as soon as the displacement ends.\nThe maximum airborne duration is therefore 0.4 seconds. The minimum is 0.1 seconds.\nTo the struck champion deals  basic damage, but also triggers spell effects by also being tagged as  spell damage; to all other enemies, deals  area damage.\nViego will enter a 0.25-second cast time if he strikes an enemy champion.\nAfter this cast time, he will automatically receive an attack command against that enemy. Previous movement inputs from the player are ignored.(bug)\nHeartbreaker's strike to the champion can be  dodged and  blocked, but not  missed.\nViego will be ordered to basic attack the primary target afterwards.",
+          "notes": "PENDING FOR TEST: Upon gaining  Possession, Heartbreaker's cooldown is set to 1.5 seconds, with the previous remaining cooldown saved as a snapshot. When the possession ends, Heartbreaker will go on a cooldown equal to the snapshotted value minus the possession's elapsed time.\nConsequently, any current cooldown reductions that occur during possession (e.g.  Axiom Arcanist,  Ezreal's  Mystic Shot, and  Katarina's  Voracity) will have no effect on Heartbreaker's cooldown.\nHeartbreaker will cast at the edge of its range if the target location is further beyond.\nHeartbreaker will cast at maximum range from the end of  Spectral Maw's dash if it is cast during the dash.\nThe knockback speed is 1000 units per second. The airborne is removed as soon as the displacement ends.\nThe maximum airborne duration is therefore 0.4 seconds. The minimum is 0.1 seconds.\nTo the struck champion deals  basic damage, but also triggers spell effects by also being tagged as  spell damage; to all other enemies, deals  area damage.\nViego will enter a 0.25-second cast time if he strikes an enemy champion.\nAfter this cast time, he will automatically receive an attack command against that enemy. Previous movement inputs from the player are ignored.(bug)\nHeartbreaker's strike to the champion can be  dodged and  blocked, but not  missed.\nViego will be ordered to basic attack the primary target afterwards.",
           "blurb": "Active:  Viego  blinks with  displacement immunity to the target location, dealing physical damage based on his  critical strike chance to all nearby enemies upon arrival.",
           "missileSpeed": null,
           "rechargeRate": null,
