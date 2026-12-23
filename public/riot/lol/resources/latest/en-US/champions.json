@@ -49996,7 +49996,7 @@
           "icon": "https://cdn.communitydragon.org/latest/champion/Cassiopeia/ability-icon/p",
           "effects": [
             {
-              "description": "Innate: Cassiopeia increases the effectiveness of all movement speed bonuses by 5% : 36% (based on level).",
+              "description": "Innate: Cassiopeia increases the effectiveness of all movement speed bonuses by 5% : 35.6% (based on level).",
               "leveling": []
             }
           ],
@@ -129017,7 +129017,7 @@
           "projectile": null,
           "onHitEffects": null,
           "occurrence": null,
-          "notes": "Footwork's cast on allies has a  forgiveness radius of 150 units.\nDashing to the side or behind will cancel current move or attack orders. Exception when attack order was given at melee range from target.\nThe shield is granted instantly on cast for both K'Sante and the potential allied champion.\nThe shield will not refresh if K'sante casts Footwork while the shield is already active, nor will it always refresh for a short duration after the shield expires.(bug)",
+          "notes": "Footwork's cast on allies has a  forgiveness radius of 150 units.\nDashing to the side or behind will cancel current move or attack orders. Exception when attack order was given at melee range from target.\nThe shield is granted instantly on cast for both K'Sante and the potential allied champion.\nThe shield will not refresh if K'Sante casts Footwork while the shield is already active, nor will it always refresh for a short duration after the shield expires.(bug)",
           "blurb": "Active:  K'Sante  dashes, granting himself a  shield.",
           "missileSpeed": null,
           "rechargeRate": null,
@@ -274999,7 +274999,7 @@
               "leveling": []
             },
             {
-              "description": "The clone will explode upon dying or expiring to deal magic damage to nearby enemies and deploy three mini-boxes that activate instantly, fearing nearby enemies for 1 second, increased to 2.2 seconds against non-champions, and rooting them for 0.5 seconds. The root duration against minions and monsters is increased to 1 second and 0.6 seconds, respectively. After a 0.15-second delay of the boxes' activation, enemies hit also have their movement speed reduced for 1.3 seconds. Enemy champions have their movement speed set to a static 100, while non-champions are set to a static 60.",
+              "description": "The clone will explode upon dying or expiring to deal magic damage to nearby enemies and deploy three mini-boxes that activate instantly, fearing nearby enemies for 1 second, increased to 2.2 seconds against non-champions, and rooting them for 0.5 seconds. The root duration against minions and monsters is increased to 1 second and 0.6 seconds, respectively. After a 0.15-second delay of the boxes' activation, enemies hit also have their movement speed reduced. Enemy champions have their movement speed set to a static 100, while non-champions are set to a static 60. The movement speed reduction lasts for the same duration as the fear plus 0.3 seconds.",
               "leveling": [
                 {
                   "attribute": "Magic Damage",
