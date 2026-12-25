@@ -172734,7 +172734,7 @@
           "speed": null,
           "width": null,
           "angle": null,
-          "castTime": "0.5",
+          "castTime": "0.2",
           "effectRadius": null,
           "targetRange": "375"
         }
