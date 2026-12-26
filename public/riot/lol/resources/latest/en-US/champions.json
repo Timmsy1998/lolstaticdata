@@ -256727,7 +256727,7 @@
         "name": "Victorious",
         "id": 92073,
         "isBase": false,
-        "availability": "Limited",
+        "availability": "Upcoming",
         "formatName": "Victorious",
         "lootEligible": false,
         "cost": "Special",
@@ -256926,7 +256926,7 @@
           }
         ],
         "lore": "Victorious Riven was earned by players who accumulated enough split points in Ranked. Exiled for refusing to follow a ruthless dictator, Riven has returned home, wielding a blade bound in ancient magic. Whatever deal was struck to grant her this power, her task is clear: reforge her nation under a banner of strength and solidarity.",
-        "release": "2026-12-09",
+        "release": "0000-00-00",
         "set": [
           "Victorious"
         ],
@@ -330505,7 +330505,7 @@
           "projectile": null,
           "onHitEffects": null,
           "occurrence": null,
-          "notes": "Urgot turns around when tossing an enemy over him, always facing his victim.\nThe target will be  flung to the location behind Urgot over 0.5 seconds given that they do not move nor are moved from the position at which they collided with him while  stunned.\nDisdain prevents  Purge from firing for 1.25 seconds.\nThe range indicator length is 475 units, but the dash only moves Urgot 450 units.\nThis ability will cast from wherever the caster is at the end of the cast time.\nThe  shield is granted at the start of the cast time while the  dash begins after.\nThe  fling will occur after 0.25 seconds regardless of how far away the target is.\n Displacement immunity will not resist the application of the  stun.",
+          "notes": "Urgot turns around when tossing an enemy over him, always facing his victim.\nThe target will be  flung to the location behind Urgot over 0.5 seconds given that they do not move nor are moved from the position at which they collided with him while  stunned.\nDisdain prevents  Purge from firing for 1.25 seconds.\nThe range indicator length is 475 units, but the dash only moves Urgot 450 units.\nThis ability will cast from wherever the caster is at the end of the cast time.\nThe  shield is granted at the start of the cast time while the  dash begins after.\nThe  fling will occur after 0.25 seconds regardless of how far away the target is.\n Displacement immunity will not resist the application of the  stun.\nUrgot can cast Purge right after he starts the Disdain dash, even if the total mana cost is higher than his current mana. Because Disdain does not deduct its mana cost immediately, casting Purge during this brief delay instantly decreases his mana by its cost. Even if his remaining mana is not enough for Disdain, it will still be cast, reducing his total mana to 0.",
           "blurb": "Active:  Urgot  shields himself for a few seconds and  dashes in the target direction, dealing physical damage and briefly  stunning enemies hit,  knocking them aside.",
           "missileSpeed": null,
           "rechargeRate": null,
