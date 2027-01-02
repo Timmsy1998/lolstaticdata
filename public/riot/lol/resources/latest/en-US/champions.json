@@ -289069,11 +289069,11 @@
               "leveling": []
             },
             {
-              "description": "Skarner begins the charge at a static amount of 150 movement speed that increases by 100 every 0.264 seconds, up to 950 total movement speed by the end of the duration. If Skarner collides with an enemy champion or large monster, he grabs them with his claws for the time of the remaining charge, attaching them to himself, suppressing them, revealing them, increasing the charge's turn rate to the maximum, and gaining 300 bonus movement speed, with a minimum total of 650 and a maximum total of 1150. If a target has been grabbed before the first 1.75 seconds of the charge, the remaining duration is set to 1 second, and set to 0.5 seconds otherwise. The charge does not ramp up in speed while a target is grabbed.",
+              "description": "Skarner begins charging at a static amount of 150 movement speed, which increases by 100 every 0.264 seconds, up to a maximum of 950 total movement speed by the end of the duration. If Skarner collides with an enemy champion or large monster, he grabs them with his claws for the remainder of the charge, attaching them to himself, suppressing them, revealing them, increasing the charge's turn rate to its maximum, and gaining 300 bonus movement speed, with a minimum total of 650 and a maximum total of 1150. If a target is grabbed within the first 1.75 seconds of the charge, its remaining duration is set to 1 second; otherwise, it is set to 0.5 seconds. The charge no longer ramps up in speed while a target is grabbed.",
               "leveling": []
             },
             {
-              "description": "If Skarner's attached target collides with terrain, the charge ends, detaching them from him, dealing physical damage, stunning them for 1.1 seconds, and reducing Ixtal's Impact's cooldown by 35%.",
+              "description": "If Skarner's attached target collides with terrain, the charge ends, detaching the target from him, dealing physical damage, stunning them for 1.1 seconds, and reducing Ixtal's Impact's cooldown by 35%.",
               "leveling": [
                 {
                   "attribute": "Physical Damage",
